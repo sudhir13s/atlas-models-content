@@ -53,6 +53,12 @@ All 188 `model` records were converted by the consumer's `atlas migrate model-re
 conversion only moved, renamed, derived or deleted: no value was added that a record did not hold,
 and `updated` was left alone because no fact changed.
 
+- **Removed** the model, provider and prompt-version fields from the prose blocks. `review` is
+  `score` only, and `generated_by` is `job` and `run_id` only: `review.reviewed_by`,
+  `review.prompt_versions`, `generated_by.provider`, `generated_by.model` and
+  `generated_by.prompt_version` are gone. Breaking: a record that still holds one of them is
+  refused. The 3 `model` records that carry the blocks (`bloom-560m`, `bloomz-560m`,
+  `deepseek-coder-6-7b-instruct`) lost the five fields; no other value changed.
 - **Removed** `fingerprint.context_window_tokens` (109 copies of the top-level field; on
   `gemma-2-2b-it` and `gemma-2-27b-it` it was the only copy and moved up),
   `fingerprint.parameters_active_b` (8 copies), `filters.attention_type` (117 copies of

@@ -55,18 +55,9 @@ quotes:
   summary: deepseek-coder-6.7b-instruct is a 6.7B parameter model initialized from deepseek-coder-6.7b-base and fine-tuned on 2B tokens of instruction data.
 review:
   score: 10.0
-  reviewed_by:
-    provider: nvidia-gemma-4-31b
-    model: nvidia_nim/google/gemma-4-31b-it
-  prompt_versions:
-    writer: 2.0.0
-    critic: 1.2.0
 generated_by:
   job: backfill
   run_id: 7
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 2.0.0
 tags:
 - llama
 updated: '2026-11-22'

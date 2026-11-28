@@ -185,8 +185,7 @@ after the required ones. The `model` type is the example of a record whose whole
   and a `url` (outside page) or a `record` (`<type>/<slug>`, a library record that may live in another
   repository), plus an optional `source`, `note` and `group`. Code copies every list from the stores.
 - **The only body section is `## Introduction`, and it is optional** (`"sections": []`,
-  `"optional_sections": ["Introduction"]`). It is absent when no model text passed review, and
-  `generated_by` then names the job and run only.
+  `"optional_sections": ["Introduction"]`). It is absent when no model text passed review.
 - **One record per ISO week:** the flat file `issues/<YYYY>-w<WW>.md`; a week is written once.
 
 #### A record whose fields follow who wrote it: the `feed-item` type (schema 2.0)
@@ -198,7 +197,7 @@ type from one shared definition (`feed_item` in each repo's `_shared.schema.json
   and `generated_by`.
 - **Only a model's score is stored.** An item a model wrote states `relevance` (0 to 10), `quote`
   and `review`. An item code copied (a newsletter issue, a paper copied by code) states none of the
-  three, and its `generated_by` names the job and run only.
+  three.
 - **`fields` has one closed shape per `source_tool`:** `rss` (`categories`, and `author` when the
   feed names one), `huggingface-papers` (`arxiv_id`, `authors`, `upvotes`, `comments`) and `arxiv`.
   A value the source did not state is absent, never an empty text.
