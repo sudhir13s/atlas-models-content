@@ -358,9 +358,7 @@
       "type": "object",
       "description": "what the Critic concluded about the written prose; set by the prose queue",
       "required": [
-        "score",
-        "reviewed_by",
-        "prompt_versions"
+        "score"
       ],
       "additionalProperties": false,
       "properties": {
@@ -368,54 +366,15 @@
           "type": "number",
           "minimum": 0,
           "maximum": 10
-        },
-        "reviewed_by": {
-          "type": "object",
-          "required": [
-            "provider",
-            "model"
-          ],
-          "additionalProperties": false,
-          "properties": {
-            "provider": {
-              "type": "string",
-              "minLength": 1
-            },
-            "model": {
-              "type": "string",
-              "minLength": 1
-            }
-          }
-        },
-        "prompt_versions": {
-          "type": "object",
-          "required": [
-            "writer",
-            "critic"
-          ],
-          "additionalProperties": false,
-          "properties": {
-            "writer": {
-              "type": "string",
-              "minLength": 1
-            },
-            "critic": {
-              "type": "string",
-              "minLength": 1
-            }
-          }
         }
       }
     },
     "generated_by": {
       "type": "object",
-      "description": "which job run wrote the prose, with which model and prompt; set by the prose queue",
+      "description": "which job run wrote the prose; set by the prose queue",
       "required": [
         "job",
-        "run_id",
-        "provider",
-        "model",
-        "prompt_version"
+        "run_id"
       ],
       "additionalProperties": false,
       "properties": {
@@ -426,18 +385,6 @@
         "run_id": {
           "type": "integer",
           "minimum": 0
-        },
-        "provider": {
-          "type": "string",
-          "minLength": 1
-        },
-        "model": {
-          "type": "string",
-          "minLength": 1
-        },
-        "prompt_version": {
-          "type": "string",
-          "minLength": 1
         }
       }
     },

@@ -55,18 +55,9 @@ quotes:
   limitations: Using the model in high-stakes settings is out of scope for this model.  The model is not designed for critical decisions nor uses with any material consequences on an individual's livelihood or wellbeing.
 review:
   score: 7.5
-  reviewed_by:
-    provider: nvidia-gemma-4-31b
-    model: nvidia_nim/google/gemma-4-31b-it
-  prompt_versions:
-    writer: 2.0.0
-    critic: 1.2.0
 generated_by:
   job: backfill
   run_id: 7
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 2.0.0
 tags:
 - bloom
 updated: '2026-11-22'
