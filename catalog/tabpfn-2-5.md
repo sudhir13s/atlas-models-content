@@ -2,7 +2,7 @@
 id: model/tabpfn-2-5
 type: model
 slug: tabpfn-2-5
-schema_version: 3.0
+schema_version: 4.0
 title: tabpfn_2_5
 organization: organization/prior-labs
 release_date: '2025-11-03'
@@ -95,12 +95,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TabPFN-2.5 is a transformer-based foundation model that uses in-context-learning to solve tabular prediction problems in a forward pass.
-  intended_use: Regression and classification tasks with ≤50 000 samples and ≤2000 features in structured tabular format.
-  what_sets_it_apart: 'TabPFN-2.5: trained purely on synthetic tabular tasks'
-  running_it: the other available checkpoints are experimental and worse on average, and we recommend to always start with the defaults.
-  limitations: Performance can degrade when applied to >50000 data points and/or 2000 features.
+provenance:
+  quotes:
+    summary:
+    - TabPFN-2.5 is a transformer-based foundation model that uses in-context-learning to solve tabular prediction problems in a forward pass.
+    intended_use:
+    - Regression and classification tasks with ≤50 000 samples and ≤2000 features in structured tabular format.
+    what_sets_it_apart:
+    - 'TabPFN-2.5: trained purely on synthetic tabular tasks'
+    running_it:
+    - the other available checkpoints are experimental and worse on average, and we recommend to always start with the defaults.
+    limitations:
+    - Performance can degrade when applied to >50000 data points and/or 2000 features.
 tags: []
 updated: '2026-11-23'
 sources:

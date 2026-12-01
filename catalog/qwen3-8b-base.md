@@ -2,7 +2,7 @@
 id: model/qwen3-8b-base
 type: model
 slug: qwen3-8b-base
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-8B-Base
 organization: organization/qwen
 release_date: '2025-04-28'
@@ -52,9 +52,12 @@ lineage:
   children:
   - model/qwen3-8b
   - model/qwen3-reranker-8b
-quotes:
-  summary: Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.
-  what_sets_it_apart: Stage 1 focuses on broad language modeling and general knowledge acquisition, Stage 2 improves reasoning skills like STEM, coding, and logical reasoning, and Stage 3 enhances long-context comprehension by extending training sequence lengths up to 32k tokens.
+provenance:
+  quotes:
+    summary:
+    - Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.
+    what_sets_it_apart:
+    - Stage 1 focuses on broad language modeling and general knowledge acquisition, Stage 2 improves reasoning skills like STEM, coding, and logical reasoning, and Stage 3 enhances long-context comprehension by extending training sequence lengths up to 32k tokens.
 tags:
 - qwen3
 updated: '2026-11-23'

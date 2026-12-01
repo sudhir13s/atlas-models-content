@@ -2,7 +2,7 @@
 id: model/internlm2-5-7b-chat
 type: model
 slug: internlm2-5-7b-chat
-schema_version: 3.0
+schema_version: 4.0
 title: internlm2_5-7b-chat
 organization: organization/internlm
 release_date: '2024-06-27'
@@ -50,9 +50,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: InternLM2.5 has open-sourced a 7 billion parameter base model and a chat model tailored for practical scenarios.
-  what_sets_it_apart: InternLM2.5 supports gathering information from more than 100 web pages
+provenance:
+  quotes:
+    summary:
+    - InternLM2.5 has open-sourced a 7 billion parameter base model and a chat model tailored for practical scenarios.
+    what_sets_it_apart:
+    - InternLM2.5 supports gathering information from more than 100 web pages
 tags:
 - internlm2
 updated: '2026-11-23'

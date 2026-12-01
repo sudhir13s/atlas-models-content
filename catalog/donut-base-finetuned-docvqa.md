@@ -2,7 +2,7 @@
 id: model/donut-base-finetuned-docvqa
 type: model
 slug: donut-base-finetuned-docvqa
-schema_version: 3.0
+schema_version: 4.0
 title: donut-base-finetuned-docvqa
 organization: organization/naver-clova-ix
 release_date: '2022-07-19'
@@ -109,10 +109,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Donut model fine-tuned on DocVQA.
-  intended_use: This model is fine-tuned on DocVQA, a document visual question answering dataset.
-  what_sets_it_apart: Donut consists of a vision encoder (Swin Transformer) and a text decoder (BART).
+provenance:
+  quotes:
+    summary:
+    - Donut model fine-tuned on DocVQA.
+    intended_use:
+    - This model is fine-tuned on DocVQA, a document visual question answering dataset.
+    what_sets_it_apart:
+    - Donut consists of a vision encoder (Swin Transformer) and a text decoder (BART).
 tags:
 - vision-encoder-decoder
 updated: '2026-11-23'

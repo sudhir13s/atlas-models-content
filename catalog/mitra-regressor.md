@@ -2,7 +2,7 @@
 id: model/mitra-regressor
 type: model
 slug: mitra-regressor
-schema_version: 3.0
+schema_version: 4.0
 title: mitra-regressor
 organization: organization/autogluon
 release_date: '2025-06-22'
@@ -99,10 +99,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Mitra regressor is a tabular foundation model that is pre-trained on purely synthetic datasets sampled from a mix of random regressors.
-  what_sets_it_apart: Mitra is based on a 12-layer Transformer of 72 M parameters, pre-trained by incorporating an in-context learning paradigm.
-  running_it: 'To use Mitra regressor, install AutoGluon by running:'
+provenance:
+  quotes:
+    summary:
+    - Mitra regressor is a tabular foundation model that is pre-trained on purely synthetic datasets sampled from a mix of random regressors.
+    what_sets_it_apart:
+    - Mitra is based on a 12-layer Transformer of 72 M parameters, pre-trained by incorporating an in-context learning paradigm.
+    running_it:
+    - 'To use Mitra regressor, install AutoGluon by running:'
 tags: []
 updated: '2026-11-23'
 sources:

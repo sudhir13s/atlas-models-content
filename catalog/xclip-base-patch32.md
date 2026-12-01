@@ -2,7 +2,7 @@
 id: model/xclip-base-patch32
 type: model
 slug: xclip-base-patch32
-schema_version: 3.0
+schema_version: 4.0
 title: xclip-base-patch32
 organization: organization/microsoft
 release_date: '2022-08-25'
@@ -127,11 +127,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This model was trained using 8 frames per video, at a resolution of 224x224.
-  intended_use: You can use the raw model for determining how well text goes with a given video.
-  what_sets_it_apart: The model is trained in a contrastive way on (video, text) pairs.
-  running_it: During validation, one resizes the shorter edge of each frame, after which center cropping is performed to a fixed-size resolution (like 224x224).
+provenance:
+  quotes:
+    summary:
+    - This model was trained using 8 frames per video, at a resolution of 224x224.
+    intended_use:
+    - You can use the raw model for determining how well text goes with a given video.
+    what_sets_it_apart:
+    - The model is trained in a contrastive way on (video, text) pairs.
+    running_it:
+    - During validation, one resizes the shorter edge of each frame, after which center cropping is performed to a fixed-size resolution (like 224x224).
 tags:
 - xclip
 updated: '2026-11-23'

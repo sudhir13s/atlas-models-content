@@ -2,7 +2,7 @@
 id: model/deepseek-r1
 type: model
 slug: deepseek-r1
-schema_version: 3.0
+schema_version: 4.0
 title: DeepSeek-R1
 organization: organization/deepseek
 release_date: '2025-01-20'
@@ -56,10 +56,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: We introduce our first-generation reasoning models, DeepSeek-R1-Zero and DeepSeek-R1.
-  what_sets_it_apart: The pipeline incorporates two RL stages aimed at discovering improved reasoning patterns and aligning with human preferences, as well as two SFT stages that serve as the seed for the model's reasoning and non-reasoning capabilities.
-  running_it: Set the temperature within the range of 0.5-0.7 (0.6 is recommended) to prevent endless repetitions or incoherent outputs.
+provenance:
+  quotes:
+    summary:
+    - We introduce our first-generation reasoning models, DeepSeek-R1-Zero and DeepSeek-R1.
+    what_sets_it_apart:
+    - The pipeline incorporates two RL stages aimed at discovering improved reasoning patterns and aligning with human preferences, as well as two SFT stages that serve as the seed for the model's reasoning and non-reasoning capabilities.
+    running_it:
+    - Set the temperature within the range of 0.5-0.7 (0.6 is recommended) to prevent endless repetitions or incoherent outputs.
 locked:
 - context_window_tokens
 tags:

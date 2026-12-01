@@ -2,7 +2,7 @@
 id: model/privacy-filter
 type: model
 slug: privacy-filter
-schema_version: 3.0
+schema_version: 4.0
 title: privacy-filter
 organization: organization/openai
 release_date: '2026-04-17'
@@ -54,12 +54,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: OpenAI Privacy Filter is a bidirectional token-classification model for personally identifiable information (PII) detection and masking in text.
-  intended_use: It is intended for high-throughput data sanitization workflows where teams need a model that they can run on-premises that is fast, context-aware, and tunable.
-  what_sets_it_apart: Instead of generating text token-by-token, this model labels an input sequence in a single forward pass, then decodes coherent spans with a constrained Viterbi procedure.
-  running_it: 'Runtime control: configure precision/recall tradeoffs and detected span lengths through preset operating points.'
-  limitations: Privacy Filter is a redaction and data minimization aid, not an anonymization, compliance, or a safety guarantee.
+provenance:
+  quotes:
+    summary:
+    - OpenAI Privacy Filter is a bidirectional token-classification model for personally identifiable information (PII) detection and masking in text.
+    intended_use:
+    - It is intended for high-throughput data sanitization workflows where teams need a model that they can run on-premises that is fast, context-aware, and tunable.
+    what_sets_it_apart:
+    - Instead of generating text token-by-token, this model labels an input sequence in a single forward pass, then decodes coherent spans with a constrained Viterbi procedure.
+    running_it:
+    - 'Runtime control: configure precision/recall tradeoffs and detected span lengths through preset operating points.'
+    limitations:
+    - Privacy Filter is a redaction and data minimization aid, not an anonymization, compliance, or a safety guarantee.
 locked:
 - context_window_tokens
 tags:

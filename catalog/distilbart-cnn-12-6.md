@@ -2,7 +2,7 @@
 id: model/distilbart-cnn-12-6
 type: model
 slug: distilbart-cnn-12-6
-schema_version: 3.0
+schema_version: 4.0
 title: distilbart-cnn-12-6
 organization: organization/sshleifer
 license: license/apache-2-0
@@ -48,10 +48,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Metrics for DistilBART models
-  what_sets_it_apart: bart-large-cnn (baseline)
-  running_it: This checkpoint should be loaded into `BartForConditionalGeneration.from_pretrained`.
+provenance:
+  quotes:
+    summary:
+    - Metrics for DistilBART models
+    what_sets_it_apart:
+    - bart-large-cnn (baseline)
+    running_it:
+    - This checkpoint should be loaded into `BartForConditionalGeneration.from_pretrained`.
 tags:
 - bart
 updated: '2026-11-23'

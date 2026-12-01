@@ -2,7 +2,7 @@
 id: model/llama-guard-4-12b
 type: model
 slug: llama-guard-4-12b
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-Guard-4-12B
 organization: organization/meta
 release_date: '2025-04-23'
@@ -33,11 +33,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Llama Guard 4 is a natively multimodal safety classifier with 12 billion parameters trained jointly on text and multiple images.
-  intended_use: Similar to previous versions, it can be used to classify content in both LLM inputs (prompt classification) and in LLM responses (response classification).
-  what_sets_it_apart: Unlike Llama Guard 3-11B-vision, Llama Guard 4 now supports safety classification when multiple images are given in the prompt as input.
-  limitations: Note that the performance of Llama Guard 4 was tested mostly with prompts containing a few images (three, most frequently), so performance may vary if using it to classify safety with a much larger number of images.
+provenance:
+  quotes:
+    summary:
+    - Llama Guard 4 is a natively multimodal safety classifier with 12 billion parameters trained jointly on text and multiple images.
+    intended_use:
+    - Similar to previous versions, it can be used to classify content in both LLM inputs (prompt classification) and in LLM responses (response classification).
+    what_sets_it_apart:
+    - Unlike Llama Guard 3-11B-vision, Llama Guard 4 now supports safety classification when multiple images are given in the prompt as input.
+    limitations:
+    - Note that the performance of Llama Guard 4 was tested mostly with prompts containing a few images (three, most frequently), so performance may vary if using it to classify safety with a much larger number of images.
 tags: []
 updated: '2026-11-23'
 sources:

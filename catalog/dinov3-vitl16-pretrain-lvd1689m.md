@@ -2,7 +2,7 @@
 id: model/dinov3-vitl16-pretrain-lvd1689m
 type: model
 slug: dinov3-vitl16-pretrain-lvd1689m
-schema_version: 3.0
+schema_version: 4.0
 title: dinov3-vitl16-pretrain-lvd1689m
 organization: organization/meta
 release_date: '2025-08-06'
@@ -73,10 +73,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The models are vision backbones providing multi-purpose features for downstream tasks.
-  intended_use: The models can be used without fine-tuning, with downstream classifiers as simple as linear layers
-  what_sets_it_apart: DINOv3 produces high-quality dense features
+provenance:
+  quotes:
+    summary:
+    - The models are vision backbones providing multi-purpose features for downstream tasks.
+    intended_use:
+    - The models can be used without fine-tuning, with downstream classifiers as simple as linear layers
+    what_sets_it_apart:
+    - DINOv3 produces high-quality dense features
 tags: []
 updated: '2026-11-23'
 sources:

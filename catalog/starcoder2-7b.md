@@ -2,7 +2,7 @@
 id: model/starcoder2-7b
 type: model
 slug: starcoder2-7b
-schema_version: 3.0
+schema_version: 4.0
 title: starcoder2-7b
 organization: organization/bigcode
 release_date: '2024-02-20'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: StarCoder2-7B model is a 7B parameter model trained on 17 programming languages
-  intended_use: As such it is _not_ an instruction model
-  what_sets_it_apart: on 3.5+ trillion tokens.
-  limitations: the generated code is not guaranteed to work as intended
+provenance:
+  quotes:
+    summary:
+    - StarCoder2-7B model is a 7B parameter model trained on 17 programming languages
+    intended_use:
+    - As such it is _not_ an instruction model
+    what_sets_it_apart:
+    - on 3.5+ trillion tokens.
+    limitations:
+    - the generated code is not guaranteed to work as intended
 tags:
 - starcoder2
 updated: '2026-11-23'

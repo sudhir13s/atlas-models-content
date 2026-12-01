@@ -2,7 +2,7 @@
 id: model/metatron-v1
 type: model
 slug: metatron-v1
-schema_version: 3.0
+schema_version: 4.0
 title: Metatron-v1
 organization: organization/nvidia
 release_date: '2026-10-27'
@@ -74,11 +74,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: ONNX inference exports of the unified Metatron G1 scene/recovery policy
-  intended_use: Interactive humanoid control, locomotion and recovery evaluation with the
-  what_sets_it_apart: scene interaction and recovery share one policy, with no separate recovery adapter.
-  limitations: the ONNX files alone are not complete demos
+provenance:
+  quotes:
+    summary:
+    - ONNX inference exports of the unified Metatron G1 scene/recovery policy
+    intended_use:
+    - Interactive humanoid control, locomotion and recovery evaluation with the
+    what_sets_it_apart:
+    - scene interaction and recovery share one policy, with no separate recovery adapter.
+    limitations:
+    - the ONNX files alone are not complete demos
 tags: []
 updated: '2026-11-23'
 sources:

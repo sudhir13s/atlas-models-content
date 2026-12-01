@@ -2,7 +2,7 @@
 id: model/gemma-4-e4b-it
 type: model
 slug: gemma-4-e4b-it
-schema_version: 3.0
+schema_version: 4.0
 title: gemma-4-E4B-it
 organization: organization/google-deepmind
 release_date: '2026-03-02'
@@ -131,10 +131,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Gemma 4 models are multimodal, handling text and image input (with audio supported on E2B, E4B, and 12B) and generating text output.
-  intended_use: Gemma 4 is well-suited for tasks like text generation, coding, and reasoning.
-  what_sets_it_apart: The "E" in E2B and E4B stands for "effective" parameters.
+provenance:
+  quotes:
+    summary:
+    - Gemma 4 models are multimodal, handling text and image input (with audio supported on E2B, E4B, and 12B) and generating text output.
+    intended_use:
+    - Gemma 4 is well-suited for tasks like text generation, coding, and reasoning.
+    what_sets_it_apart:
+    - The "E" in E2B and E4B stands for "effective" parameters.
 tags:
 - gemma4
 updated: '2026-11-23'

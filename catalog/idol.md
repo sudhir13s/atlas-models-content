@@ -2,7 +2,7 @@
 id: model/idol
 type: model
 slug: idol
-schema_version: 3.0
+schema_version: 4.0
 title: idol
 organization: organization/speridlabs
 release_date: '2026-10-28'
@@ -107,10 +107,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: It runs on consumer GPUs, using 7.2 GB of VRAM and can run in under 2 seconds.
-  intended_use: 'Give it a render, a generated image or a photo: it removes the background, frames the object'
-  what_sets_it_apart: Idol reads its input through two gated models on Hugging Face.
+provenance:
+  quotes:
+    summary:
+    - It runs on consumer GPUs, using 7.2 GB of VRAM and can run in under 2 seconds.
+    intended_use:
+    - 'Give it a render, a generated image or a photo: it removes the background, frames the object'
+    what_sets_it_apart:
+    - Idol reads its input through two gated models on Hugging Face.
 tags: []
 updated: '2026-11-23'
 sources:

@@ -2,7 +2,7 @@
 id: model/janus-pro-7b
 type: model
 slug: janus-pro-7b
-schema_version: 3.0
+schema_version: 4.0
 title: Janus-Pro-7B
 organization: organization/deepseek
 release_date: '2025-01-26'
@@ -118,10 +118,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Janus-Pro is a novel autoregressive framework that unifies multimodal understanding and generation.
-  what_sets_it_apart: It addresses the limitations of previous approaches by decoupling visual encoding into separate pathways, while still utilizing a single, unified transformer architecture for processing.
-  running_it: Please refer to [**Github Repository**](https://github.com/deepseek-ai/Janus)
+provenance:
+  quotes:
+    summary:
+    - Janus-Pro is a novel autoregressive framework that unifies multimodal understanding and generation.
+    what_sets_it_apart:
+    - It addresses the limitations of previous approaches by decoupling visual encoding into separate pathways, while still utilizing a single, unified transformer architecture for processing.
+    running_it:
+    - Please refer to [**Github Repository**](https://github.com/deepseek-ai/Janus)
 tags:
 - multi-modality
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/<slug>
 type: model
 slug: <slug>
-schema_version: 3.0              # the model schema's current version; the schema refuses any other
+schema_version: 4.0              # the model schema's current version; the schema refuses any other
 title: "<Human Readable Model Name>"
 organization: organization/<organization-slug>
 release_date: "<YYYY-MM-DD>"     # the year and month are read from it, never stored beside it
@@ -23,12 +23,15 @@ what_sets_it_apart: "<1-3 sentences: the design choice, training approach or rep
 running_it: "<1-2 sentences: recommended settings, prompt format, hardware, what must or must not be done>"
 limitations: "<1-2 sentences: what the source says the model does badly, does not cover, or risks>"
 why_it_matters: "<one sentence on why this model matters>"   # hand-written records only; the prose queue does not write it
-quotes:                          # set by the prose queue: one span of the source per written passage
-  summary: "<span of the source text>"
-  intended_use: "<span of the source text>"
-  what_sets_it_apart: "<span of the source text>"
-  running_it: "<span of the source text>"
-  limitations: "<span of the source text>"
+provenance:                      # only when a model wrote the passages; omit for prose a person wrote
+  generated_by: { job: models-sync, run_id: <int> }   # with review: set by the job that wrote the text; omit both for text written outside a job
+  review: { score: <0-10> }
+  quotes:                        # one span of the source per written passage, keyed by its field
+    summary: ["<span of the source text>"]
+    intended_use: ["<span of the source text>"]
+    what_sets_it_apart: ["<span of the source text>"]
+    running_it: ["<span of the source text>"]
+    limitations: ["<span of the source text>"]
 fingerprint:                     # a transformer stack; not on a convolutional model
   attention_type: <MHA | GQA | MQA | MLA>   # stored here only; `filters` has no copy
   num_layers: <int>

@@ -2,7 +2,7 @@
 id: model/deepseek-v2-lite-chat
 type: model
 slug: deepseek-v2-lite-chat
-schema_version: 3.0
+schema_version: 4.0
 title: DeepSeek-V2-Lite-Chat
 organization: organization/deepseek
 release_date: '2024-05-15'
@@ -54,10 +54,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 16B total params, 2.4B active params, scratch training with 5.7T tokens
-  intended_use: Many in the community suggested open-sourcing a smaller MoE model for in-depth research.
-  what_sets_it_apart: MLA guarantees efficient inference through significantly compressing the Key-Value (KV) cache into a latent vector
+provenance:
+  quotes:
+    summary:
+    - 16B total params, 2.4B active params, scratch training with 5.7T tokens
+    intended_use:
+    - Many in the community suggested open-sourcing a smaller MoE model for in-depth research.
+    what_sets_it_apart:
+    - MLA guarantees efficient inference through significantly compressing the Key-Value (KV) cache into a latent vector
 locked:
 - context_window_tokens
 tags:

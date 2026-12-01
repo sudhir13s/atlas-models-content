@@ -2,7 +2,7 @@
 id: model/pythia-70m-deduped
 type: model
 slug: pythia-70m-deduped
-schema_version: 3.0
+schema_version: 4.0
 title: pythia-70m-deduped
 organization: organization/eleutherai
 release_date: '2023-02-13'
@@ -52,10 +52,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The Pythia model suite was designed to promote scientific research on large language models, especially interpretability research.
-  intended_use: The primary intended use of Pythia is research on the behavior, functionality, and limitations of large language models.
-  what_sets_it_apart: All 8 model sizes are trained on the exact same data, in the exact same order.
+provenance:
+  quotes:
+    summary:
+    - The Pythia model suite was designed to promote scientific research on large language models, especially interpretability research.
+    intended_use:
+    - The primary intended use of Pythia is research on the behavior, functionality, and limitations of large language models.
+    what_sets_it_apart:
+    - All 8 model sizes are trained on the exact same data, in the exact same order.
 tags:
 - gpt-neox
 updated: '2026-11-23'

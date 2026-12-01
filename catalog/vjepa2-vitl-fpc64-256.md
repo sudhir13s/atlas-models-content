@@ -2,7 +2,7 @@
 id: model/vjepa2-vitl-fpc64-256
 type: model
 slug: vjepa2-vitl-fpc64-256
-schema_version: 3.0
+schema_version: 4.0
 title: vjepa2-vitl-fpc64-256
 organization: organization/meta
 release_date: '2025-05-31'
@@ -91,10 +91,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: developed by FAIR, Meta
-  intended_use: V-JEPA 2 is intended to represent any video (and image) to perform video classification, retrieval, or as a video encoder for VLMs.
-  running_it: To load a video, sample the number of frames according to the model. For this model, we use 64.
+provenance:
+  quotes:
+    summary:
+    - developed by FAIR, Meta
+    intended_use:
+    - V-JEPA 2 is intended to represent any video (and image) to perform video classification, retrieval, or as a video encoder for VLMs.
+    running_it:
+    - To load a video, sample the number of frames according to the model. For this model, we use 64.
 tags:
 - vjepa2
 updated: '2026-11-23'

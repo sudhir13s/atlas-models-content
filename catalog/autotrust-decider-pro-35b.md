@@ -2,7 +2,7 @@
 id: model/autotrust-decider-pro-35b
 type: model
 slug: autotrust-decider-pro-35b
-schema_version: 3.0
+schema_version: 4.0
 title: AutoTrust-Decider-Pro-35B
 organization: organization/autotrust
 release_date: '2026-10-11'
@@ -54,11 +54,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: A System 1 decision model on Qwen3.5-35B-A3B (35 B parameters, about 3 B active per token), up to 256 options in one pass
-  intended_use: 'JEV-35B is a decision model only: it does not chat or generate text.'
-  what_sets_it_apart: A 264-slot decision head gives one logit per slot
-  limitations: English-centric; not for high-stakes decisions without confidence gating.
+provenance:
+  quotes:
+    summary:
+    - A System 1 decision model on Qwen3.5-35B-A3B (35 B parameters, about 3 B active per token), up to 256 options in one pass
+    intended_use:
+    - 'JEV-35B is a decision model only: it does not chat or generate text.'
+    what_sets_it_apart:
+    - A 264-slot decision head gives one logit per slot
+    limitations:
+    - English-centric; not for high-stakes decisions without confidence gating.
 tags:
 - qwen3-5-moe
 updated: '2026-11-23'

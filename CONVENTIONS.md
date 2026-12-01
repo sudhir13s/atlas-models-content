@@ -31,8 +31,8 @@ numeric config) so it stays machine-parseable.
 - `tags`: lowercase, hyphen-separated.
 - `updated`: ISO date (`YYYY-MM-DD`).
 - `sources[]`: `{ url, title, trust }` — `trust` in `[0,1]`. Open-source-first; cite, do not copy.
-- `schema_version`: the version of the type's schema (the repo is at `3.1`). Every schema fixes
-  the value (`model`: `3.0`, every other type: `3.1`) and a record with any other is refused, so
+- `schema_version`: the version of the type's schema (the repo is at `4.0`). Every schema fixes
+  the value (`model`: `4.0`, every other type: `3.1`) and a record with any other is refused, so
   every record carries the current version; a breaking change raises it and converts every record.
 - **No unknown fields** on any type, at the top level or inside a block of fixed shape.
 - **No stored reverse link.** A record names what it points at; the list of what points at it is
@@ -211,9 +211,11 @@ numeric config) so it stays machine-parseable.
   - **`tags` hold only what no field states** (the model type, such as `bert` or `vit`): never the
     pipeline tag, the attention type, `llm`, `moe` or `dense`. A consumer that shows tags adds
     those from the fields.
-  - **Prose lives in the frontmatter only.** A record without `summary` has none yet. The prose
-    queue writes up to five passages (`summary`, `intended_use`, `what_sets_it_apart`,
-    `running_it`, `limitations`), with the span of the source behind each in `quotes`. The body
+  - **Prose lives in the frontmatter only.** A record without `summary` has none yet.
+    `models-sync` writes up to five passages (`summary`, `intended_use`, `what_sets_it_apart`,
+    `running_it`, `limitations`), with their evidence in the one `provenance` block every
+    repository shares (`schema/_shared.schema.json`): the span of the source behind each passage
+    in `quotes`, and the Critic's `review` and the `generated_by` run on text a job wrote. The body
     never repeats a passage: most records have no body. A hand-written record may keep its own
     long-form sections (Summary → Why It Matters → Notes), which no job writes.
   - **`model_category` says what the model is for; `model_kind` says how it is built**, and

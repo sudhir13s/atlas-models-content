@@ -2,7 +2,7 @@
 id: model/moss-transcribe-diarize
 type: model
 slug: moss-transcribe-diarize
-schema_version: 3.0
+schema_version: 4.0
 title: MOSS-Transcribe-Diarize
 organization: organization/openmoss-team
 release_date: '2026-05-19'
@@ -118,11 +118,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: an end-to-end audio understanding model for long-form multi-speaker transcription, diarization, timestamps, and acoustic event awareness
-  intended_use: The model is built for meetings, calls, podcasts, interviews, lectures, videos, and other long or messy multi-speaker recordings.
-  what_sets_it_apart: Instead of stitching together separate ASR and diarization systems
-  running_it: includes the custom Transformers remote code required to load the model with `trust_remote_code=True`
+provenance:
+  quotes:
+    summary:
+    - an end-to-end audio understanding model for long-form multi-speaker transcription, diarization, timestamps, and acoustic event awareness
+    intended_use:
+    - The model is built for meetings, calls, podcasts, interviews, lectures, videos, and other long or messy multi-speaker recordings.
+    what_sets_it_apart:
+    - Instead of stitching together separate ASR and diarization systems
+    running_it:
+    - includes the custom Transformers remote code required to load the model with `trust_remote_code=True`
 tags:
 - moss-transcribe-diarize
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/mdeberta-v3-base-xnli-multilingual-nli-2mil7
 type: model
 slug: mdeberta-v3-base-xnli-multilingual-nli-2mil7
-schema_version: 3.0
+schema_version: 4.0
 title: mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
 organization: organization/moritzlaurer
 release_date: '2022-08-22'
@@ -50,11 +50,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This multilingual model can perform natural language inference (NLI) on 100 languages and is therefore also suitable for multilingual zero-shot classification.
-  intended_use: This mix of languages in the text pairs should enable users to formulate a hypothesis in English for a target text in another language.
-  what_sets_it_apart: was created using the latest open-source machine translation models
-  limitations: which reduces the quality of the data for a complex task like NLI
+provenance:
+  quotes:
+    summary:
+    - This multilingual model can perform natural language inference (NLI) on 100 languages and is therefore also suitable for multilingual zero-shot classification.
+    intended_use:
+    - This mix of languages in the text pairs should enable users to formulate a hypothesis in English for a target text in another language.
+    what_sets_it_apart:
+    - was created using the latest open-source machine translation models
+    limitations:
+    - which reduces the quality of the data for a complex task like NLI
 tags:
 - deberta-v2
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/deepseek-v3-2
 type: model
 slug: deepseek-v3-2
-schema_version: 3.0
+schema_version: 4.0
 title: DeepSeek-V3.2
 organization: organization/deepseek
 release_date: '2025-12-01'
@@ -59,10 +59,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: We introduce **DeepSeek-V3.2**, a model that harmonizes high computational efficiency with superior reasoning and agent performance.
-  what_sets_it_apart: We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance, specifically optimized for long-context scenarios.
-  running_it: DeepSeek-V3.2 introduces significant updates to its chat template compared to prior versions.
+provenance:
+  quotes:
+    summary:
+    - We introduce **DeepSeek-V3.2**, a model that harmonizes high computational efficiency with superior reasoning and agent performance.
+    what_sets_it_apart:
+    - We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance, specifically optimized for long-context scenarios.
+    running_it:
+    - DeepSeek-V3.2 introduces significant updates to its chat template compared to prior versions.
 tags:
 - deepseek-v32
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/deepseek-r1-0528
 type: model
 slug: deepseek-r1-0528
-schema_version: 3.0
+schema_version: 4.0
 title: DeepSeek-R1-0528
 organization: organization/deepseek
 release_date: '2025-05-28'
@@ -56,10 +56,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The DeepSeek R1 model has undergone a minor version upgrade, with the current version being DeepSeek-R1-0528.
-  what_sets_it_apart: this version also offers a reduced hallucination rate, enhanced support for function calling, and better experience for vibe coding.
-  running_it: System prompt is supported now.
+provenance:
+  quotes:
+    summary:
+    - The DeepSeek R1 model has undergone a minor version upgrade, with the current version being DeepSeek-R1-0528.
+    what_sets_it_apart:
+    - this version also offers a reduced hallucination rate, enhanced support for function calling, and better experience for vibe coding.
+    running_it:
+    - System prompt is supported now.
 tags:
 - deepseek-v3
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/t5gemma-s-s-prefixlm
 type: model
 slug: t5gemma-s-s-prefixlm
-schema_version: 3.0
+schema_version: 4.0
 title: t5gemma-s-s-prefixlm
 organization: organization/google-deepmind
 release_date: '2025-06-19'
@@ -31,10 +31,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: T5Gemma is a family of lightweight yet powerful encoder-decoder research models from Google.
-  intended_use: T5Gemma models are well-suited for a variety of generative tasks, including question answering, summarization, and reasoning.
-  what_sets_it_apart: These models are created by adapting pretrained decoder-only models into a encoder-decoder.
+provenance:
+  quotes:
+    summary:
+    - T5Gemma is a family of lightweight yet powerful encoder-decoder research models from Google.
+    intended_use:
+    - T5Gemma models are well-suited for a variety of generative tasks, including question answering, summarization, and reasoning.
+    what_sets_it_apart:
+    - These models are created by adapting pretrained decoder-only models into a encoder-decoder.
 tags: []
 updated: '2026-11-23'
 sources:

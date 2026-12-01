@@ -2,7 +2,7 @@
 id: model/minimax-h3
 type: model
 slug: minimax-h3
-schema_version: 3.0
+schema_version: 4.0
 title: MiniMax-H3
 organization: organization/minimaxai
 release_date: '2026-07-28'
@@ -104,10 +104,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: MiniMax H3 is a general-purpose, omni-modal generative system.
-  what_sets_it_apart: Thanks to its task-generalization-oriented system design
-  running_it: H3-Context-IR is critical to the quality of the final output, so we strongly recommend incorporating it into your generation pipeline
+provenance:
+  quotes:
+    summary:
+    - MiniMax H3 is a general-purpose, omni-modal generative system.
+    what_sets_it_apart:
+    - Thanks to its task-generalization-oriented system design
+    running_it:
+    - H3-Context-IR is critical to the quality of the final output, so we strongly recommend incorporating it into your generation pipeline
 tags: []
 updated: '2026-11-23'
 sources:

@@ -2,7 +2,7 @@
 id: model/layoutlm-document-qa
 type: model
 slug: layoutlm-document-qa
-schema_version: 3.0
+schema_version: 4.0
 title: layoutlm-document-qa
 organization: organization/impira
 release_date: '2022-08-07'
@@ -84,11 +84,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This is a fine-tuned version of the multi-modal
-  intended_use: model for the task of question answering on documents
-  what_sets_it_apart: It has been fine-tuned using both the
-  running_it: you'll need to use a recent version of transformers
+provenance:
+  quotes:
+    summary:
+    - This is a fine-tuned version of the multi-modal
+    intended_use:
+    - model for the task of question answering on documents
+    what_sets_it_apart:
+    - It has been fine-tuned using both the
+    running_it:
+    - you'll need to use a recent version of transformers
 tags:
 - layoutlm
 updated: '2026-11-23'

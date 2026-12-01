@@ -2,7 +2,7 @@
 id: model/flux-1-kontext-dev
 type: model
 slug: flux-1-kontext-dev
-schema_version: 3.0
+schema_version: 4.0
 title: FLUX.1-Kontext-dev
 organization: organization/black-forest-labs
 release_date: '2025-05-28'
@@ -115,10 +115,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: is a 12 billion parameter rectified flow transformer capable of editing images based on text instructions.
-  what_sets_it_apart: Robust consistency allows users to refine an image through multiple successive edits with minimal visual drift.
-  running_it: Filters or manual review must be used with the model under the terms of the FLUX.1 [dev] Non-Commercial License.
+provenance:
+  quotes:
+    summary:
+    - is a 12 billion parameter rectified flow transformer capable of editing images based on text instructions.
+    what_sets_it_apart:
+    - Robust consistency allows users to refine an image through multiple successive edits with minimal visual drift.
+    running_it:
+    - Filters or manual review must be used with the model under the terms of the FLUX.1 [dev] Non-Commercial License.
 tags: []
 updated: '2026-11-23'
 sources:

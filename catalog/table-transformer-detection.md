@@ -2,7 +2,7 @@
 id: model/table-transformer-detection
 type: model
 slug: table-transformer-detection
-schema_version: 3.0
+schema_version: 4.0
 title: table-transformer-detection
 organization: organization/microsoft
 release_date: '2022-10-14'
@@ -109,10 +109,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Table Transformer (DETR) model trained on PubTables1M.
-  intended_use: You can use the raw model for detecting tables in documents.
-  what_sets_it_apart: the authors decided to use the "normalize before" setting of DETR
+provenance:
+  quotes:
+    summary:
+    - Table Transformer (DETR) model trained on PubTables1M.
+    intended_use:
+    - You can use the raw model for detecting tables in documents.
+    what_sets_it_apart:
+    - the authors decided to use the "normalize before" setting of DETR
 tags:
 - table-transformer
 updated: '2026-11-23'

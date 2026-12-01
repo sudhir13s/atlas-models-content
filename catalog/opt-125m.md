@@ -2,7 +2,7 @@
 id: model/opt-125m
 type: model
 slug: opt-125m
-schema_version: 3.0
+schema_version: 4.0
 title: opt-125m
 organization: organization/meta
 release_date: '2022-05-11'
@@ -47,11 +47,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The pretrained-only model can be used for prompting for evaluation of downstream tasks as well as text generation.
-  intended_use: In addition, the model can be fine-tuned on a downstream task using the
-  what_sets_it_apart: OPT was predominantly pretrained with English text, but a small amount of non-English data is still present within the training corpus via CommonCrawl.
-  limitations: 'given that the training data used for this model contains a lot of unfiltered content from the internet, which is far from neutral the model is strongly biased :'
+provenance:
+  quotes:
+    summary:
+    - The pretrained-only model can be used for prompting for evaluation of downstream tasks as well as text generation.
+    intended_use:
+    - In addition, the model can be fine-tuned on a downstream task using the
+    what_sets_it_apart:
+    - OPT was predominantly pretrained with English text, but a small amount of non-English data is still present within the training corpus via CommonCrawl.
+    limitations:
+    - 'given that the training data used for this model contains a lot of unfiltered content from the internet, which is far from neutral the model is strongly biased :'
 tags:
 - opt
 updated: '2026-11-23'

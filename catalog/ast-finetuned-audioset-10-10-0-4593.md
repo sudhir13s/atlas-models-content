@@ -2,7 +2,7 @@
 id: model/ast-finetuned-audioset-10-10-0-4593
 type: model
 slug: ast-finetuned-audioset-10-10-0-4593
-schema_version: 3.0
+schema_version: 4.0
 title: ast-finetuned-audioset-10-10-0.4593
 organization: organization/mit
 release_date: '2022-11-14'
@@ -48,10 +48,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Audio Spectrogram Transformer (AST) model fine-tuned on AudioSet.
-  intended_use: You can use the raw model for classifying audio into one of the AudioSet classes.
-  what_sets_it_apart: Audio is first turned into an image (as a spectrogram), after which a Vision Transformer is applied.
+provenance:
+  quotes:
+    summary:
+    - Audio Spectrogram Transformer (AST) model fine-tuned on AudioSet.
+    intended_use:
+    - You can use the raw model for classifying audio into one of the AudioSet classes.
+    what_sets_it_apart:
+    - Audio is first turned into an image (as a spectrogram), after which a Vision Transformer is applied.
 tags:
 - audio-spectrogram-transformer
 updated: '2026-11-23'

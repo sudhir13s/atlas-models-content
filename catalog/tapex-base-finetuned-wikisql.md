@@ -2,7 +2,7 @@
 id: model/tapex-base-finetuned-wikisql
 type: model
 slug: tapex-base-finetuned-wikisql
-schema_version: 3.0
+schema_version: 4.0
 title: tapex-base-finetuned-wikisql
 organization: organization/microsoft
 license: license/mit
@@ -48,11 +48,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This model is the `tapex-base` model fine-tuned on the
-  intended_use: You can use the model for table question answering on relatively simple questions.
-  what_sets_it_apart: TAPEX realizes table pre-training by learning a neural SQL executor over a synthetic corpus
-  running_it: tapex accepts uncased input since it is pre-trained on the uncased corpus
+provenance:
+  quotes:
+    summary:
+    - This model is the `tapex-base` model fine-tuned on the
+    intended_use:
+    - You can use the model for table question answering on relatively simple questions.
+    what_sets_it_apart:
+    - TAPEX realizes table pre-training by learning a neural SQL executor over a synthetic corpus
+    running_it:
+    - tapex accepts uncased input since it is pre-trained on the uncased corpus
 tags:
 - bart
 updated: '2026-11-23'

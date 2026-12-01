@@ -2,7 +2,7 @@
 id: model/hy-mt2-1-8b
 type: model
 slug: hy-mt2-1-8b
-schema_version: 3.0
+schema_version: 4.0
 title: Hy-MT2-1.8B
 organization: organization/tencent
 release_date: '2026-05-11'
@@ -51,11 +51,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Hy-MT2 is a family of “fast-thinking” multilingual translation models designed for complex real-world scenarios.
-  intended_use: Hy-MT2 Translation Task Instruction Examples
-  what_sets_it_apart: all of which support translation among 33 languages and effectively follow translation instructions in multiple languages.
-  running_it: Note that our models do not have a default system_prompt.
+provenance:
+  quotes:
+    summary:
+    - Hy-MT2 is a family of “fast-thinking” multilingual translation models designed for complex real-world scenarios.
+    intended_use:
+    - Hy-MT2 Translation Task Instruction Examples
+    what_sets_it_apart:
+    - all of which support translation among 33 languages and effectively follow translation instructions in multiple languages.
+    running_it:
+    - Note that our models do not have a default system_prompt.
 tags:
 - hunyuan-v1-dense
 updated: '2026-11-23'

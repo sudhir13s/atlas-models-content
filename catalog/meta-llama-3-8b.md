@@ -2,7 +2,7 @@
 id: model/meta-llama-3-8b
 type: model
 slug: meta-llama-3-8b
-schema_version: 3.0
+schema_version: 4.0
 title: Meta-Llama-3-8B
 organization: organization/meta
 release_date: '2024-04-17'
@@ -45,10 +45,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Llama 3 is an auto-regressive language model that uses an optimized transformer architecture.
-  intended_use: Llama 3 is intended for commercial and research use in English.
-  what_sets_it_apart: Both the 8 and 70B versions use Grouped-Query Attention (GQA) for improved inference scalability.
+provenance:
+  quotes:
+    summary:
+    - Llama 3 is an auto-regressive language model that uses an optimized transformer architecture.
+    intended_use:
+    - Llama 3 is intended for commercial and research use in English.
+    what_sets_it_apart:
+    - Both the 8 and 70B versions use Grouped-Query Attention (GQA) for improved inference scalability.
 tags: []
 updated: '2026-11-23'
 sources:

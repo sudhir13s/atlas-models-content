@@ -2,7 +2,7 @@
 id: model/nvidia-nemotron-3-nano-30b-a3b-bf16
 type: model
 slug: nvidia-nemotron-3-nano-30b-a3b-bf16
-schema_version: 3.0
+schema_version: 4.0
 title: NVIDIA-Nemotron-3-Nano-30B-A3B-BF16
 organization: organization/nvidia
 release_date: '2025-12-04'
@@ -69,11 +69,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: a large language model (LLM) trained from scratch by NVIDIA
-  intended_use: This model is ready for commercial use.
-  what_sets_it_apart: The model employs a hybrid Mixture-of-Experts (MoE) architecture, consisting of 23 Mamba-2 and MoE layers, along with 6 Attention layers.
-  running_it: '`temperature=1.0` and `top_p=1.0` are recommended for reasoning tasks'
+provenance:
+  quotes:
+    summary:
+    - a large language model (LLM) trained from scratch by NVIDIA
+    intended_use:
+    - This model is ready for commercial use.
+    what_sets_it_apart:
+    - The model employs a hybrid Mixture-of-Experts (MoE) architecture, consisting of 23 Mamba-2 and MoE layers, along with 6 Attention layers.
+    running_it:
+    - '`temperature=1.0` and `top_p=1.0` are recommended for reasoning tasks'
 tags:
 - nemotron-h
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/text-summarization
 type: model
 slug: text-summarization
-schema_version: 3.0
+schema_version: 4.0
 title: text_summarization
 organization: organization/falconsai
 release_date: '2023-10-21'
@@ -49,10 +49,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: is a variant of the T5 transformer model, designed for the task of text summarization.
-  intended_use: The primary intended use of this model is to generate concise and coherent text summaries.
-  what_sets_it_apart: a batch size of 8 is chosen for efficient computation and learning.
+provenance:
+  quotes:
+    summary:
+    - is a variant of the T5 transformer model, designed for the task of text summarization.
+    intended_use:
+    - The primary intended use of this model is to generate concise and coherent text summaries.
+    what_sets_it_apart:
+    - a batch size of 8 is chosen for efficient computation and learning.
 tags:
 - t5
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/qwen2-5-14b-instruct
 type: model
 slug: qwen2-5-14b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen2.5-14B-Instruct
 organization: organization/qwen
 release_date: '2024-09-16'
@@ -61,10 +61,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'Number of Parameters: 14.7B'
-  what_sets_it_apart: Significantly **more knowledge** and has greatly improved capabilities in **coding** and **mathematics**, thanks to our specialized expert models in these domains.
-  running_it: The current `config.json` is set for context length up to 32,768 tokens.
+provenance:
+  quotes:
+    summary:
+    - 'Number of Parameters: 14.7B'
+    what_sets_it_apart:
+    - Significantly **more knowledge** and has greatly improved capabilities in **coding** and **mathematics**, thanks to our specialized expert models in these domains.
+    running_it:
+    - The current `config.json` is set for context length up to 32,768 tokens.
 tags:
 - qwen2
 updated: '2026-11-23'

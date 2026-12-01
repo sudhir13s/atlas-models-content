@@ -2,7 +2,7 @@
 id: model/jina-reranker-v2-base-multilingual
 type: model
 slug: jina-reranker-v2-base-multilingual
-schema_version: 3.0
+schema_version: 4.0
 title: jina-reranker-v2-base-multilingual
 organization: organization/jinaai
 release_date: '2024-06-19'
@@ -50,10 +50,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: It is a cross-encoder model that takes a query and a document pair as input and outputs a score indicating the relevance of the document to the query.
-  intended_use: is a transformer-based model that has been fine-tuned for text reranking task, which is a crucial component in many information retrieval systems.
-  what_sets_it_apart: To enable the model to handle long texts that exceed 1024 tokens, the model uses a sliding window approach to chunk the input text into smaller pieces and rerank each chunk separately.
+provenance:
+  quotes:
+    summary:
+    - It is a cross-encoder model that takes a query and a document pair as input and outputs a score indicating the relevance of the document to the query.
+    intended_use:
+    - is a transformer-based model that has been fine-tuned for text reranking task, which is a crucial component in many information retrieval systems.
+    what_sets_it_apart:
+    - To enable the model to handle long texts that exceed 1024 tokens, the model uses a sliding window approach to chunk the input text into smaller pieces and rerank each chunk separately.
 locked:
 - context_window_tokens
 tags: []

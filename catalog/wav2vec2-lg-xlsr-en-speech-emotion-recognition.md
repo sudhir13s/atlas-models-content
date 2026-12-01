@@ -2,7 +2,7 @@
 id: model/wav2vec2-lg-xlsr-en-speech-emotion-recognition
 type: model
 slug: wav2vec2-lg-xlsr-en-speech-emotion-recognition
-schema_version: 3.0
+schema_version: 4.0
 title: wav2vec2-lg-xlsr-en-speech-emotion-recognition
 organization: organization/ehcalabres
 license: license/apache-2-0
@@ -46,8 +46,10 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: for a Speech Emotion Recognition (SER) task.
+provenance:
+  quotes:
+    summary:
+    - for a Speech Emotion Recognition (SER) task.
 tags:
 - wav2vec2
 updated: '2026-11-23'

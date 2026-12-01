@@ -2,7 +2,7 @@
 id: model/paddleocr-vl
 type: model
 slug: paddleocr-vl
-schema_version: 3.0
+schema_version: 4.0
 title: PaddleOCR-VL
 organization: organization/paddlepaddle
 release_date: '2025-10-16'
@@ -116,10 +116,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: integrates a NaViT-style dynamic resolution visual encoder with the ERNIE-4.5-0.3B language model
-  intended_use: model tailored for document parsing
-  what_sets_it_apart: specifically designed for resource-efficient inference
+provenance:
+  quotes:
+    summary:
+    - integrates a NaViT-style dynamic resolution visual encoder with the ERNIE-4.5-0.3B language model
+    intended_use:
+    - model tailored for document parsing
+    what_sets_it_apart:
+    - specifically designed for resource-efficient inference
 tags:
 - paddleocr-vl
 updated: '2026-11-23'

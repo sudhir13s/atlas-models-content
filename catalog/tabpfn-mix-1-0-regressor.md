@@ -2,7 +2,7 @@
 id: model/tabpfn-mix-1-0-regressor
 type: model
 slug: tabpfn-mix-1-0-regressor
-schema_version: 3.0
+schema_version: 4.0
 title: tabpfn-mix-1.0-regressor
 organization: organization/autogluon
 release_date: '2024-11-26'
@@ -83,10 +83,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TabPFNMix regressor is a tabular foundation model that is pre-trained on purely synthetic datasets
-  intended_use: A minimal example showing how to perform fine-tuning and inference using TabPFNMix regressor
-  what_sets_it_apart: We use a pre-training strategy incorporating in-context learning, similar to that used by TabPFN and TabForestPFN.
+provenance:
+  quotes:
+    summary:
+    - TabPFNMix regressor is a tabular foundation model that is pre-trained on purely synthetic datasets
+    intended_use:
+    - A minimal example showing how to perform fine-tuning and inference using TabPFNMix regressor
+    what_sets_it_apart:
+    - We use a pre-training strategy incorporating in-context learning, similar to that used by TabPFN and TabForestPFN.
 tags: []
 updated: '2026-11-23'
 sources:

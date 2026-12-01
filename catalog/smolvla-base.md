@@ -2,7 +2,7 @@
 id: model/smolvla-base
 type: model
 slug: smolvla-base
-schema_version: 3.0
+schema_version: 4.0
 title: smolvla_base
 organization: organization/lerobot
 release_date: '2025-06-01'
@@ -119,11 +119,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: SmolVLA is a compact, efficient Vision-Language-Action (VLA) model designed for affordable robotics, trainable on a single GPU and deployable on consumer hardware
-  intended_use: Base model to fine tune on your specific use case
-  what_sets_it_apart: while matching the performance of much larger VLAs through community-driven data.
-  running_it: Use your trainer script (`lerobot-train`) for full training loops.
+provenance:
+  quotes:
+    summary:
+    - SmolVLA is a compact, efficient Vision-Language-Action (VLA) model designed for affordable robotics, trainable on a single GPU and deployable on consumer hardware
+    intended_use:
+    - Base model to fine tune on your specific use case
+    what_sets_it_apart:
+    - while matching the performance of much larger VLAs through community-driven data.
+    running_it:
+    - Use your trainer script (`lerobot-train`) for full training loops.
 tags: []
 updated: '2026-11-23'
 sources:

@@ -2,7 +2,7 @@
 id: model/gemma-2-27b-it
 type: model
 slug: gemma-2-27b-it
-schema_version: 3.0
+schema_version: 4.0
 title: gemma-2-27b-it
 organization: organization/google-deepmind
 release_date: '2024-06-24'
@@ -47,10 +47,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: They are text-to-text, decoder-only large language models, available in English,
-  intended_use: 'Text Generation: These models can be used to generate creative text formats such as poems, scripts, code, marketing copy, and email drafts.'
-  limitations: The scope of the training dataset determines the subject areas the model can handle effectively.
+provenance:
+  quotes:
+    summary:
+    - They are text-to-text, decoder-only large language models, available in English,
+    intended_use:
+    - 'Text Generation: These models can be used to generate creative text formats such as poems, scripts, code, marketing copy, and email drafts.'
+    limitations:
+    - The scope of the training dataset determines the subject areas the model can handle effectively.
 tags: []
 updated: '2026-11-23'
 sources:

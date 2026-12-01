@@ -2,7 +2,7 @@
 id: model/kimi-k2-5
 type: model
 slug: kimi-k2-5
-schema_version: 3.0
+schema_version: 4.0
 title: Kimi-K2.5
 organization: organization/moonshot-ai
 release_date: '2026-01-01'
@@ -150,11 +150,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: built through continual pretraining on approximately 15 trillion mixed visual and text tokens atop Kimi-K2-Base
-  intended_use: K2.5 generates code from visual specifications (UI designs, video workflows)
-  what_sets_it_apart: It decomposes complex tasks into parallel sub-tasks executed by dynamically instantiated, domain-specific agents.
-  running_it: The recommended `temperature` will be `1.0` for Thinking mode and `0.6` for Instant mode.
+provenance:
+  quotes:
+    summary:
+    - built through continual pretraining on approximately 15 trillion mixed visual and text tokens atop Kimi-K2-Base
+    intended_use:
+    - K2.5 generates code from visual specifications (UI designs, video workflows)
+    what_sets_it_apart:
+    - It decomposes complex tasks into parallel sub-tasks executed by dynamically instantiated, domain-specific agents.
+    running_it:
+    - The recommended `temperature` will be `1.0` for Thinking mode and `0.6` for Instant mode.
 tags:
 - llm
 - kimi-k25

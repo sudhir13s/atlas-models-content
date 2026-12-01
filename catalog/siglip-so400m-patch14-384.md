@@ -2,7 +2,7 @@
 id: model/siglip-so400m-patch14-384
 type: model
 slug: siglip-so400m-patch14-384
-schema_version: 3.0
+schema_version: 4.0
 title: siglip-so400m-patch14-384
 organization: organization/google-deepmind
 release_date: '2024-01-08'
@@ -110,11 +110,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: SigLIP model pre-trained on WebLi at resolution 384x384.
-  intended_use: You can use the raw model for tasks like zero-shot image classification and image-text retrieval.
-  what_sets_it_apart: The sigmoid loss operates solely on image-text pairs and does not require a global view of the pairwise similarities for normalization.
-  running_it: Texts are tokenized and padded to the same length (64 tokens).
+provenance:
+  quotes:
+    summary:
+    - SigLIP model pre-trained on WebLi at resolution 384x384.
+    intended_use:
+    - You can use the raw model for tasks like zero-shot image classification and image-text retrieval.
+    what_sets_it_apart:
+    - The sigmoid loss operates solely on image-text pairs and does not require a global view of the pairwise similarities for normalization.
+    running_it:
+    - Texts are tokenized and padded to the same length (64 tokens).
 tags:
 - siglip
 updated: '2026-11-23'

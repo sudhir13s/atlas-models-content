@@ -2,7 +2,7 @@
 id: model/llama-3-1-70b-instruct
 type: model
 slug: llama-3-1-70b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-3.1-70B-Instruct
 organization: organization/meta
 release_date: '2024-07-16'
@@ -49,10 +49,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Llama 3.1 is an auto-regressive language model that uses an optimized transformer architecture.
-  intended_use: Instruction tuned text only models are intended for assistant-like chat, whereas pretrained models can be adapted for a variety of natural language generation tasks.
-  what_sets_it_apart: The tuned versions use supervised fine-tuning (SFT) and reinforcement learning with human feedback (RLHF) to align with human preferences for helpfulness and safety.
+provenance:
+  quotes:
+    summary:
+    - Llama 3.1 is an auto-regressive language model that uses an optimized transformer architecture.
+    intended_use:
+    - Instruction tuned text only models are intended for assistant-like chat, whereas pretrained models can be adapted for a variety of natural language generation tasks.
+    what_sets_it_apart:
+    - The tuned versions use supervised fine-tuning (SFT) and reinforcement learning with human feedback (RLHF) to align with human preferences for helpfulness and safety.
 tags: []
 updated: '2026-11-23'
 sources:

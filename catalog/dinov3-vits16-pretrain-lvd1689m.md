@@ -2,7 +2,7 @@
 id: model/dinov3-vits16-pretrain-lvd1689m
 type: model
 slug: dinov3-vits16-pretrain-lvd1689m
-schema_version: 3.0
+schema_version: 4.0
 title: dinov3-vits16-pretrain-lvd1689m
 organization: organization/meta
 release_date: '2025-08-05'
@@ -73,10 +73,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The models are vision backbones providing multi-purpose features for downstream tasks.
-  intended_use: While fine-tuning the models can yield some gains, it is recommended to keep this option as a last resort
-  what_sets_it_apart: 5 ViT-S/S+/B/L/H+ models distilled from the ViT-7B
+provenance:
+  quotes:
+    summary:
+    - The models are vision backbones providing multi-purpose features for downstream tasks.
+    intended_use:
+    - While fine-tuning the models can yield some gains, it is recommended to keep this option as a last resort
+    what_sets_it_apart:
+    - 5 ViT-S/S+/B/L/H+ models distilled from the ViT-7B
 tags: []
 updated: '2026-11-23'
 sources:

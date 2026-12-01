@@ -2,7 +2,7 @@
 id: model/qwen3-4b-thinking-2507
 type: model
 slug: qwen3-4b-thinking-2507
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-4B-Thinking-2507
 organization: organization/qwen
 release_date: '2025-08-05'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Over the past three months, we have continued to scale the **thinking capability** of Qwen3-4B, improving both the **quality and depth** of reasoning.
-  intended_use: This version has an increased thinking length.
-  what_sets_it_apart: Additionally, to enforce model thinking, the default chat template automatically includes `<think>`.
-  running_it: We suggest using `Temperature=0.6`, `TopP=0.95`, `TopK=20`, and `MinP=0`.
+provenance:
+  quotes:
+    summary:
+    - Over the past three months, we have continued to scale the **thinking capability** of Qwen3-4B, improving both the **quality and depth** of reasoning.
+    intended_use:
+    - This version has an increased thinking length.
+    what_sets_it_apart:
+    - Additionally, to enforce model thinking, the default chat template automatically includes `<think>`.
+    running_it:
+    - We suggest using `Temperature=0.6`, `TopP=0.95`, `TopK=20`, and `MinP=0`.
 tags:
 - qwen3
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/timesfm-3-0-pytorch
 type: model
 slug: timesfm-3-0-pytorch
-schema_version: 3.0
+schema_version: 4.0
 title: timesfm-3.0-pytorch
 organization: organization/google-deepmind
 release_date: '2026-08-24'
@@ -90,9 +90,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
-  what_sets_it_apart: Stacked Mixing Transformer with Variate Attention and CPM Iterative RevIN.
+provenance:
+  quotes:
+    summary:
+    - TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
+    what_sets_it_apart:
+    - Stacked Mixing Transformer with Variate Attention and CPM Iterative RevIN.
 tags: []
 updated: '2026-11-23'
 sources:

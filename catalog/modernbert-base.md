@@ -2,7 +2,7 @@
 id: model/modernbert-base
 type: model
 slug: modernbert-base
-schema_version: 3.0
+schema_version: 4.0
 title: ModernBERT-base
 organization: organization/answerdotai
 release_date: '2024-12-11'
@@ -50,11 +50,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: ModernBERT is a modernized bidirectional encoder-only Transformer model (BERT-style) pre-trained on 2 trillion tokens of English and code data with a native context length of up to 8,192 tokens.
-  intended_use: To use ModernBERT for downstream tasks like classification, retrieval, or QA, fine-tune it following standard BERT fine-tuning recipes.
-  what_sets_it_apart: 'Sequence Length: Pre-trained up to 1,024 tokens, then extended to 8,192 tokens.'
-  limitations: ModernBERT’s training data is primarily English and code, so performance may be lower for other languages.
+provenance:
+  quotes:
+    summary:
+    - ModernBERT is a modernized bidirectional encoder-only Transformer model (BERT-style) pre-trained on 2 trillion tokens of English and code data with a native context length of up to 8,192 tokens.
+    intended_use:
+    - To use ModernBERT for downstream tasks like classification, retrieval, or QA, fine-tune it following standard BERT fine-tuning recipes.
+    what_sets_it_apart:
+    - 'Sequence Length: Pre-trained up to 1,024 tokens, then extended to 8,192 tokens.'
+    limitations:
+    - ModernBERT’s training data is primarily English and code, so performance may be lower for other languages.
 tags:
 - modernbert
 updated: '2026-11-23'

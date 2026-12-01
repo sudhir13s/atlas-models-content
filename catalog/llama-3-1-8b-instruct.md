@@ -2,7 +2,7 @@
 id: model/llama-3-1-8b-instruct
 type: model
 slug: llama-3-1-8b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Llama 3.1 8B Instruct
 organization: organization/meta
 release_date: '2024-07-23'

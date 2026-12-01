@@ -305,7 +305,7 @@
     },
     "summary": {
       "type": "string",
-      "description": "what the model is: its kind, its family or base model, what it was built to do; absent means the record has no prose yet, the prose queue writes it"
+      "description": "what the model is: its kind, its family or base model, what it was built to do; absent means the record has no prose yet, the write stage of models-sync writes it"
     },
     "intended_use": {
       "type": "string",
@@ -325,66 +325,22 @@
     },
     "why_it_matters": {
       "type": "string",
-      "description": "hand-written reason the model matters; the prose queue no longer writes it, and it stays absent when the source states none"
+      "description": "hand-written reason the model matters; no job writes it, and it stays absent when the source states none"
     },
-    "quotes": {
-      "type": "object",
-      "description": "one span of the source text for each passage the prose queue wrote, keyed by the passage's field name; a passage that is absent has no quote",
-      "additionalProperties": false,
+    "provenance": {
+      "$ref": "_shared.schema.json#/$defs/provenance",
+      "description": "the evidence of the model-written passages: one span of the source text for each passage written; a passage that is absent has no quote",
       "properties": {
-        "summary": {
-          "type": "string",
-          "minLength": 1
-        },
-        "intended_use": {
-          "type": "string",
-          "minLength": 1
-        },
-        "what_sets_it_apart": {
-          "type": "string",
-          "minLength": 1
-        },
-        "running_it": {
-          "type": "string",
-          "minLength": 1
-        },
-        "limitations": {
-          "type": "string",
-          "minLength": 1
-        }
-      }
-    },
-    "review": {
-      "type": "object",
-      "description": "what the Critic concluded about the written prose; set by the prose queue",
-      "required": [
-        "score"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "score": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 10
-        }
-      }
-    },
-    "generated_by": {
-      "type": "object",
-      "description": "which job run wrote the prose; set by the prose queue",
-      "required": [
-        "job",
-        "run_id"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "job": {
-          "type": "string",
-          "minLength": 1
-        },
-        "run_id": {
-          "type": "integer",
-          "minimum": 0
+        "quotes": {
+          "propertyNames": {
+            "enum": [
+              "summary",
+              "intended_use",
+              "what_sets_it_apart",
+              "running_it",
+              "limitations"
+            ]
+          }
         }
       }
     },
@@ -852,7 +808,7 @@
       "unevaluatedProperties": false
     },
     "schema_version": {
-      "const": 3.0,
+      "const": 4.0,
       "description": "the version of this schema a model record is written against; every model record carries the current one, and a breaking change raises it with a conversion of every record"
     }
   },

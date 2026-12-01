@@ -2,7 +2,7 @@
 id: model/deepseek-ocr
 type: model
 slug: deepseek-ocr
-schema_version: 3.0
+schema_version: 4.0
 title: DeepSeek-OCR
 organization: organization/deepseek
 release_date: '2025-10-17'
@@ -134,11 +134,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: initial investigation into the feasibility of compressing long contexts via optical 2D mapping
-  intended_use: Convert the document to markdown.
-  what_sets_it_apart: DeepEncoder serves as the core engine, designed to maintain low activations under high-resolution input while achieving high compression ratios
-  running_it: Inference using Huggingface transformers on NVIDIA GPUs.
+provenance:
+  quotes:
+    summary:
+    - initial investigation into the feasibility of compressing long contexts via optical 2D mapping
+    intended_use:
+    - Convert the document to markdown.
+    what_sets_it_apart:
+    - DeepEncoder serves as the core engine, designed to maintain low activations under high-resolution input while achieving high compression ratios
+    running_it:
+    - Inference using Huggingface transformers on NVIDIA GPUs.
 tags:
 - deepseek-vl-v2
 updated: '2026-11-23'

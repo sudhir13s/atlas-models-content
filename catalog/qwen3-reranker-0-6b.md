@@ -2,7 +2,7 @@
 id: model/qwen3-reranker-0-6b
 type: model
 slug: qwen3-reranker-0-6b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-Reranker-0.6B
 organization: organization/qwen
 release_date: '2025-05-29'
@@ -54,11 +54,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'Model Type: Text Reranking'
-  intended_use: including text retrieval, code retrieval, text classification, text clustering, and bitext mining.
-  what_sets_it_apart: using instructions (instruct) typically yields an improvement of 1% to 5% compared to not using them.
-  running_it: In multilingual contexts, we also advise users to write their instructions in English, as most instructions utilized during the model training process were originally written in English.
+provenance:
+  quotes:
+    summary:
+    - 'Model Type: Text Reranking'
+    intended_use:
+    - including text retrieval, code retrieval, text classification, text clustering, and bitext mining.
+    what_sets_it_apart:
+    - using instructions (instruct) typically yields an improvement of 1% to 5% compared to not using them.
+    running_it:
+    - In multilingual contexts, we also advise users to write their instructions in English, as most instructions utilized during the model training process were originally written in English.
 locked:
 - context_window_tokens
 tags:

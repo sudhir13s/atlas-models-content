@@ -2,7 +2,7 @@
 id: model/smollm2-135m
 type: model
 slug: smollm2-135m
-schema_version: 3.0
+schema_version: 4.0
 title: SmolLM2-135M
 organization: organization/hugging-face
 release_date: '2024-10-31'
@@ -52,11 +52,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.'
-  intended_use: lightweight enough to run on-device
-  what_sets_it_apart: 'The 135M model was trained on 2 trillion tokens using a diverse dataset combination: FineWeb-Edu, DCLM, The Stack'
-  limitations: These models should be used as assistive tools rather than definitive sources of information.
+provenance:
+  quotes:
+    summary:
+    - 'SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.'
+    intended_use:
+    - lightweight enough to run on-device
+    what_sets_it_apart:
+    - 'The 135M model was trained on 2 trillion tokens using a diverse dataset combination: FineWeb-Edu, DCLM, The Stack'
+    limitations:
+    - These models should be used as assistive tools rather than definitive sources of information.
 tags:
 - llama
 updated: '2026-11-23'

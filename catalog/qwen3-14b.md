@@ -2,7 +2,7 @@
 id: model/qwen3-14b
 type: model
 slug: qwen3-14b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-14B
 organization: organization/qwen
 release_date: '2025-04-27'
@@ -60,10 +60,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.
-  what_sets_it_apart: Uniquely support of seamless switching between thinking mode
-  running_it: '**DO NOT use greedy decoding**, as it can lead to performance degradation and endless repetitions.'
+provenance:
+  quotes:
+    summary:
+    - Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.
+    what_sets_it_apart:
+    - Uniquely support of seamless switching between thinking mode
+    running_it:
+    - '**DO NOT use greedy decoding**, as it can lead to performance degradation and endless repetitions.'
 locked:
 - context_window_tokens
 tags:

@@ -2,7 +2,7 @@
 id: model/yolov8
 type: model
 slug: yolov8
-schema_version: 3.0
+schema_version: 4.0
 title: YOLOv8
 organization: organization/ultralytics
 release_date: '2024-01-31'
@@ -80,9 +80,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: They excel at [object detection](https://docs.ultralytics.com/tasks/detect)
-  running_it: Request an Enterprise License for commercial use at
+provenance:
+  quotes:
+    summary:
+    - They excel at [object detection](https://docs.ultralytics.com/tasks/detect)
+    running_it:
+    - Request an Enterprise License for commercial use at
 tags: []
 updated: '2026-11-23'
 sources:

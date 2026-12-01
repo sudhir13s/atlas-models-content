@@ -2,7 +2,7 @@
 id: model/qwen3-0-6b
 type: model
 slug: qwen3-0-6b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-0.6B
 organization: organization/qwen
 release_date: '2025-04-27'
@@ -61,10 +61,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: offering a comprehensive suite of dense and mixture-of-experts (MoE) models
-  what_sets_it_apart: Uniquely support of seamless switching between thinking mode
-  running_it: For thinking mode (`enable_thinking=True`), use `Temperature=0.6`, `TopP=0.95`, `TopK=20`, and `MinP=0`.
+provenance:
+  quotes:
+    summary:
+    - offering a comprehensive suite of dense and mixture-of-experts (MoE) models
+    what_sets_it_apart:
+    - Uniquely support of seamless switching between thinking mode
+    running_it:
+    - For thinking mode (`enable_thinking=True`), use `Temperature=0.6`, `TopP=0.95`, `TopK=20`, and `MinP=0`.
 locked:
 - context_window_tokens
 tags:

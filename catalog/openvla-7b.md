@@ -2,7 +2,7 @@
 id: model/openvla-7b
 type: model
 slug: openvla-7b
-schema_version: 3.0
+schema_version: 4.0
 title: openvla-7b
 organization: organization/openvla
 release_date: '2024-06-10'
@@ -100,11 +100,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: is an open vision-language-action model trained on 970K robot manipulation episodes
-  intended_use: OpenVLA models can be used zero-shot to control robots for specific combinations of embodiments and domains seen in the Open-X pretraining mixture
-  what_sets_it_apart: It supports controlling multiple robots out-of-the-box, and can be quickly adapted for new robot domains via (parameter-efficient) fine-tuning.
-  running_it: actions need to be *un-normalized* subject to statistics computed on a per-robot,
+provenance:
+  quotes:
+    summary:
+    - is an open vision-language-action model trained on 970K robot manipulation episodes
+    intended_use:
+    - OpenVLA models can be used zero-shot to control robots for specific combinations of embodiments and domains seen in the Open-X pretraining mixture
+    what_sets_it_apart:
+    - It supports controlling multiple robots out-of-the-box, and can be quickly adapted for new robot domains via (parameter-efficient) fine-tuning.
+    running_it:
+    - actions need to be *un-normalized* subject to statistics computed on a per-robot,
 tags:
 - openvla
 updated: '2026-11-23'

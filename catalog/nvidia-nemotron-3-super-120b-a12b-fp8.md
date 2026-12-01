@@ -2,7 +2,7 @@
 id: model/nvidia-nemotron-3-super-120b-a12b-fp8
 type: model
 slug: nvidia-nemotron-3-super-120b-a12b-fp8
-schema_version: 3.0
+schema_version: 4.0
 title: NVIDIA-Nemotron-3-Super-120B-A12B-FP8
 organization: organization/nvidia
 release_date: '2026-03-10'
@@ -64,11 +64,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The model's reasoning capabilities can be configured through a flag in the chat template.
-  intended_use: It is intended to be used by developers designing AI Agent systems, chatbots, RAG systems, and other AI-powered applications.
-  what_sets_it_apart: tokens are projected into a smaller latent dimension for expert routing and computation
-  running_it: Use `temperature=1.0` and `top_p=0.95` across
+provenance:
+  quotes:
+    summary:
+    - The model's reasoning capabilities can be configured through a flag in the chat template.
+    intended_use:
+    - It is intended to be used by developers designing AI Agent systems, chatbots, RAG systems, and other AI-powered applications.
+    what_sets_it_apart:
+    - tokens are projected into a smaller latent dimension for expert routing and computation
+    running_it:
+    - Use `temperature=1.0` and `top_p=0.95` across
 locked:
 - context_window_tokens
 tags:

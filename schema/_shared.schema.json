@@ -45,6 +45,41 @@
           "description": "field paths (for example `summary`, `fingerprint.num_layers`) no job may change; a human edits them"
         }
       }
+    },
+    "provenance": {
+      "type": "object",
+      "description": "agent-owned: the evidence of a record's model-written text, one block of the same shape in every type and repository. Present only on a record whose text a model wrote; a record written by hand has none. `quotes` names, for each written text field, the spans of the source the text rests on. `generated_by` and `review` are stated together on text a job wrote and the Critic passed, and are absent on text written outside a job. A type that refers to this block lists the text fields its `quotes` may name. Identical in every atlas-*-content repository",
+      "required": ["quotes"],
+      "additionalProperties": false,
+      "dependentRequired": { "generated_by": ["review"], "review": ["generated_by"] },
+      "properties": {
+        "generated_by": {
+          "type": "object",
+          "description": "the job run that wrote the text",
+          "required": ["job", "run_id"],
+          "additionalProperties": false,
+          "properties": {
+            "job": { "type": "string", "minLength": 1 },
+            "run_id": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "review": {
+          "type": "object",
+          "description": "what the Critic concluded about the text",
+          "required": ["score"],
+          "additionalProperties": false,
+          "properties": {
+            "score": { "type": "number", "minimum": 0, "maximum": 10, "description": "0 to 10, worked out by code from the Critic's verdicts" }
+          }
+        },
+        "quotes": {
+          "type": "object",
+          "description": "the text field (a frontmatter field, or a body section's heading in snake_case) -> the spans of the source it rests on, word for word: one span for a passage or a summary, one per sentence when each sentence is checked against its own span",
+          "minProperties": 1,
+          "propertyNames": { "pattern": "^[a-z]+(?:_[a-z]+)*$" },
+          "additionalProperties": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+        }
+      }
     }
   }
 }

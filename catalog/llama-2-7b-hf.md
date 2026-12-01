@@ -2,7 +2,7 @@
 id: model/llama-2-7b-hf
 type: model
 slug: llama-2-7b-hf
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-2-7b-hf
 organization: organization/meta
 release_date: '2023-07-13'
@@ -33,12 +33,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This is the repository for the 7B pretrained model, converted for the Hugging Face Transformers format.
-  intended_use: Llama 2 is intended for commercial and research use in English.
-  what_sets_it_apart: Llama 2 is an auto-regressive language model that uses an optimized transformer architecture.
-  running_it: Use of this model is governed by the Meta license.
-  limitations: the model may in some instances produce inaccurate, biased or other objectionable responses to user prompts.
+provenance:
+  quotes:
+    summary:
+    - This is the repository for the 7B pretrained model, converted for the Hugging Face Transformers format.
+    intended_use:
+    - Llama 2 is intended for commercial and research use in English.
+    what_sets_it_apart:
+    - Llama 2 is an auto-regressive language model that uses an optimized transformer architecture.
+    running_it:
+    - Use of this model is governed by the Meta license.
+    limitations:
+    - the model may in some instances produce inaccurate, biased or other objectionable responses to user prompts.
 tags: []
 updated: '2026-11-23'
 sources:

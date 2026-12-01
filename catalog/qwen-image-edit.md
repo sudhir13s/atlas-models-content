@@ -2,7 +2,7 @@
 id: model/qwen-image-edit
 type: model
 slug: qwen-image-edit
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen-Image-Edit
 organization: organization/qwen
 release_date: '2025-08-17'
@@ -98,11 +98,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image.
-  intended_use: Qwen-Image-Edit supports bilingual (Chinese and English) text editing, allowing direct addition, deletion, and modification of text in images while preserving the original font, size, and style.
-  what_sets_it_apart: Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control)
-  running_it: Install the latest version of diffusers
+provenance:
+  quotes:
+    summary:
+    - We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image.
+    intended_use:
+    - Qwen-Image-Edit supports bilingual (Chinese and English) text editing, allowing direct addition, deletion, and modification of text in images while preserving the original font, size, and style.
+    what_sets_it_apart:
+    - Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control)
+    running_it:
+    - Install the latest version of diffusers
 tags: []
 updated: '2026-11-23'
 sources:

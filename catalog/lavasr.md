@@ -2,7 +2,7 @@
 id: model/lavasr
 type: model
 slug: lavasr
-schema_version: 3.0
+schema_version: 4.0
 title: LavaSR
 organization: organization/yatharths
 release_date: '2026-02-11'
@@ -87,10 +87,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: LavaSR(v2) is a novel 50MB BWE(bandwidth extension) model along with the UL-UNAS denoiser.
-  intended_use: Restore low quality audio datasets
-  what_sets_it_apart: It can enhance nearly 5000 seconds of audio in just 1 second while exceeding the quality of 6gb large diffusion models.
+provenance:
+  quotes:
+    summary:
+    - LavaSR(v2) is a novel 50MB BWE(bandwidth extension) model along with the UL-UNAS denoiser.
+    intended_use:
+    - Restore low quality audio datasets
+    what_sets_it_apart:
+    - It can enhance nearly 5000 seconds of audio in just 1 second while exceeding the quality of 6gb large diffusion models.
 tags: []
 updated: '2026-11-23'
 sources:

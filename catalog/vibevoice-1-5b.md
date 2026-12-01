@@ -2,7 +2,7 @@
 id: model/vibevoice-1-5b
 type: model
 slug: vibevoice-1-5b
-schema_version: 3.0
+schema_version: 4.0
 title: VibeVoice-1.5B
 organization: organization/microsoft
 release_date: '2025-08-25'
@@ -113,10 +113,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: generating expressive, long-form, multi-speaker conversational audio, such as podcasts, from text.
-  intended_use: The VibeVoice model is limited to research purpose use exploring highly realistic audio dialogue generation
-  what_sets_it_apart: VibeVoice employs a next-token diffusion framework, leveraging a Large Language Model (LLM) to understand textual context and dialogue flow, and a diffusion head to generate high-fidelity acoustic details.
+provenance:
+  quotes:
+    summary:
+    - generating expressive, long-form, multi-speaker conversational audio, such as podcasts, from text.
+    intended_use:
+    - The VibeVoice model is limited to research purpose use exploring highly realistic audio dialogue generation
+    what_sets_it_apart:
+    - VibeVoice employs a next-token diffusion framework, leveraging a Large Language Model (LLM) to understand textual context and dialogue flow, and a diffusion head to generate high-fidelity acoustic details.
 tags:
 - vibevoice
 updated: '2026-11-23'

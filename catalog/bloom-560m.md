@@ -2,7 +2,7 @@
 id: model/bloom-560m
 type: model
 slug: bloom-560m
-schema_version: 3.0
+schema_version: 4.0
 title: bloom-560m
 organization: organization/bigscience
 release_date: '2022-05-19'
@@ -48,16 +48,21 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'Model Type: Transformer-based Language Model'
-  intended_use: This model is being created in order to enable public research on large language models (LLMs). LLMs are intended to be used for language generation or as a pretrained base model that can be further fine-tuned for specific tasks.
-  what_sets_it_apart: 'Model Architecture: Modified from Megatron-LM GPT2 (see paper, BLOOM Megatron code):'
-  limitations: Using the model in high-stakes settings is out of scope for this model.  The model is not designed for critical decisions nor uses with any material consequences on an individual's livelihood or wellbeing.
-review:
-  score: 7.5
-generated_by:
-  job: backfill
-  run_id: 7
+provenance:
+  generated_by:
+    job: models-sync
+    run_id: 7
+  review:
+    score: 7.5
+  quotes:
+    summary:
+    - 'Model Type: Transformer-based Language Model'
+    intended_use:
+    - This model is being created in order to enable public research on large language models (LLMs). LLMs are intended to be used for language generation or as a pretrained base model that can be further fine-tuned for specific tasks.
+    what_sets_it_apart:
+    - 'Model Architecture: Modified from Megatron-LM GPT2 (see paper, BLOOM Megatron code):'
+    limitations:
+    - Using the model in high-stakes settings is out of scope for this model.  The model is not designed for critical decisions nor uses with any material consequences on an individual's livelihood or wellbeing.
 tags:
 - bloom
 updated: '2026-11-22'

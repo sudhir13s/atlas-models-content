@@ -2,7 +2,7 @@
 id: model/llama-prompt-guard-2-22m
 type: model
 slug: llama-prompt-guard-2-22m
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-Prompt-Guard-2-22M
 organization: organization/meta
 release_date: '2025-04-28'
@@ -32,10 +32,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: A smaller, faster version based on DeBERTa-xsmall.
-  intended_use: to help developers reduce prompt attack risks with a straightforward yet highly customizable solution
-  what_sets_it_apart: Both Prompt Guard 2 models focus on detecting explicit, known attack patterns
+provenance:
+  quotes:
+    summary:
+    - A smaller, faster version based on DeBERTa-xsmall.
+    intended_use:
+    - to help developers reduce prompt attack risks with a straightforward yet highly customizable solution
+    what_sets_it_apart:
+    - Both Prompt Guard 2 models focus on detecting explicit, known attack patterns
 tags: []
 updated: '2026-11-23'
 sources:

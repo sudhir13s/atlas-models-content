@@ -2,7 +2,7 @@
 id: model/stable-audio-open-1-0
 type: model
 slug: stable-audio-open-1-0
-schema_version: 3.0
+schema_version: 4.0
 title: stable-audio-open-1.0
 organization: organization/stabilityai
 release_date: '2024-05-24'
@@ -99,11 +99,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: generates variable-length (up to 47s) stereo audio at 44.1kHz from text prompts.
-  intended_use: 'The primary use of Stable Audio Open is research and experimentation on AI-based music and audio generation, including:'
-  what_sets_it_apart: 'It comprises three components: an autoencoder that compresses waveforms into a manageable sequence length, a T5-based text embedding for text conditioning, and a transformer-based diffusion (DiT) model that operates in the latent space of the autoencoder.'
-  limitations: The model is not able to generate realistic vocals.
+provenance:
+  quotes:
+    summary:
+    - generates variable-length (up to 47s) stereo audio at 44.1kHz from text prompts.
+    intended_use:
+    - 'The primary use of Stable Audio Open is research and experimentation on AI-based music and audio generation, including:'
+    what_sets_it_apart:
+    - 'It comprises three components: an autoencoder that compresses waveforms into a manageable sequence length, a T5-based text embedding for text conditioning, and a transformer-based diffusion (DiT) model that operates in the latent space of the autoencoder.'
+    limitations:
+    - The model is not able to generate realistic vocals.
 tags: []
 updated: '2026-11-23'
 sources:

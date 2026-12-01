@@ -2,7 +2,7 @@
 id: model/gemma-3-1b-it
 type: model
 slug: gemma-3-1b-it
-schema_version: 3.0
+schema_version: 4.0
 title: gemma-3-1b-it
 organization: organization/google-deepmind
 release_date: '2025-03-10'
@@ -35,11 +35,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Total input context of 128K tokens for the 4B, 12B, and 27B sizes, and 32K tokens for the 1B and 270M sizes.
-  intended_use: 'Text Summarization: Generate concise summaries of a text corpus, research papers, or reports.'
-  what_sets_it_apart: the 1B with 2 trillion tokens, and the 270M with 6 trillion tokens.
-  limitations: They may generate incorrect or outdated factual statements.
+provenance:
+  quotes:
+    summary:
+    - Total input context of 128K tokens for the 4B, 12B, and 27B sizes, and 32K tokens for the 1B and 270M sizes.
+    intended_use:
+    - 'Text Summarization: Generate concise summaries of a text corpus, research papers, or reports.'
+    what_sets_it_apart:
+    - the 1B with 2 trillion tokens, and the 270M with 6 trillion tokens.
+    limitations:
+    - They may generate incorrect or outdated factual statements.
 tags: []
 updated: '2026-11-23'
 sources:

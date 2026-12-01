@@ -2,7 +2,7 @@
 id: model/tapas-base-finetuned-sqa
 type: model
 slug: tapas-base-finetuned-sqa
-schema_version: 3.0
+schema_version: 4.0
 title: tapas-base-finetuned-sqa
 organization: organization/google-deepmind
 license: license/apache-2-0
@@ -48,11 +48,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TAPAS is a BERT-like transformers model pretrained on a large corpus of English data from Wikipedia in a self-supervised fashion.
-  intended_use: You can use this model for answering questions related to a table in a conversational set-up.
-  what_sets_it_apart: 'Intermediate pre-training: to encourage numerical reasoning on tables, the authors additionally pre-trained the model by creating'
-  running_it: '[CLS] Question [SEP] Flattened table [SEP]'
+provenance:
+  quotes:
+    summary:
+    - TAPAS is a BERT-like transformers model pretrained on a large corpus of English data from Wikipedia in a self-supervised fashion.
+    intended_use:
+    - You can use this model for answering questions related to a table in a conversational set-up.
+    what_sets_it_apart:
+    - 'Intermediate pre-training: to encourage numerical reasoning on tables, the authors additionally pre-trained the model by creating'
+    running_it:
+    - '[CLS] Question [SEP] Flattened table [SEP]'
 tags:
 - tapas
 updated: '2026-11-23'

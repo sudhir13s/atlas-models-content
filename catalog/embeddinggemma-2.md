@@ -2,7 +2,7 @@
 id: model/embeddinggemma-2
 type: model
 slug: embeddinggemma-2
-schema_version: 3.0
+schema_version: 4.0
 title: embeddinggemma-2
 organization: organization/google-deepmind
 release_date: '2026-09-14'
@@ -128,11 +128,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: is an open multimodal embedding model built by Google DeepMind
-  intended_use: Designed to run on consumer hardware such as mobile devices and laptops
-  what_sets_it_apart: allowing developers to load only the modalities required for their use case
-  running_it: Using the right prefix improves quality; omitting it still works but reduces precision.
+provenance:
+  quotes:
+    summary:
+    - is an open multimodal embedding model built by Google DeepMind
+    intended_use:
+    - Designed to run on consumer hardware such as mobile devices and laptops
+    what_sets_it_apart:
+    - allowing developers to load only the modalities required for their use case
+    running_it:
+    - Using the right prefix improves quality; omitting it still works but reduces precision.
 locked:
 - context_window_tokens
 tags:

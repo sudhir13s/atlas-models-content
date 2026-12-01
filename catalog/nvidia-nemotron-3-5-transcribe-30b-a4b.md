@@ -2,7 +2,7 @@
 id: model/nvidia-nemotron-3-5-transcribe-30b-a4b
 type: model
 slug: nvidia-nemotron-3-5-transcribe-30b-a4b
-schema_version: 3.0
+schema_version: 4.0
 title: NVIDIA-Nemotron-3.5-Transcribe-30B-A4B
 organization: organization/nvidia
 release_date: '2026-10-07'
@@ -129,11 +129,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: NVIDIA Nemotron-3.5-Transcribe is an offline speech and audio model that processes recordings, together with text instructions and optional context, into text responses.
-  intended_use: Intended users are developers and researchers building speech interfaces, transcription and translation tools, meeting and media processing, customer-service analytics, and audio-understanding applications.
-  what_sets_it_apart: Audio features are combined with the text prompt for text generation.
-  running_it: Choose the transcription style with the instruction in the user message; keep the system prompt empty for transcription and translation.
+provenance:
+  quotes:
+    summary:
+    - NVIDIA Nemotron-3.5-Transcribe is an offline speech and audio model that processes recordings, together with text instructions and optional context, into text responses.
+    intended_use:
+    - Intended users are developers and researchers building speech interfaces, transcription and translation tools, meeting and media processing, customer-service analytics, and audio-understanding applications.
+    what_sets_it_apart:
+    - Audio features are combined with the text prompt for text generation.
+    running_it:
+    - Choose the transcription style with the instruction in the user message; keep the system prompt empty for transcription and translation.
 tags:
 - nemo-speechlm
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/sam3
 type: model
 slug: sam3
-schema_version: 3.0
+schema_version: 4.0
 title: sam3
 organization: organization/meta
 release_date: '2025-11-07'
@@ -98,9 +98,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: SAM 3 is a unified foundation model for promptable segmentation in images and videos.
-  what_sets_it_apart: SAM 3 introduces the ability to exhaustively segment all instances of an open-vocabulary concept specified by a short text phrase or exemplars.
+provenance:
+  quotes:
+    summary:
+    - SAM 3 is a unified foundation model for promptable segmentation in images and videos.
+    what_sets_it_apart:
+    - SAM 3 introduces the ability to exhaustively segment all instances of an open-vocabulary concept specified by a short text phrase or exemplars.
 tags: []
 updated: '2026-11-23'
 sources:

@@ -2,7 +2,7 @@
 id: model/flux-1-dev
 type: model
 slug: flux-1-dev
-schema_version: 3.0
+schema_version: 4.0
 title: FLUX.1-dev
 organization: organization/black-forest-labs
 release_date: '2024-07-31'
@@ -105,12 +105,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: FLUX.1 [dev] is a 12 billion parameter rectified flow transformer capable of generating images from text descriptions.
-  intended_use: Open weights to drive new scientific research, and empower artists to develop innovative workflows.
-  what_sets_it_apart: Trained using guidance distillation, making FLUX.1 [dev] more efficient.
-  running_it: 'pipe.enable_model_cpu_offload() #save some VRAM by offloading the model to CPU.'
-  limitations: This model is not intended or able to provide factual information.
+provenance:
+  quotes:
+    summary:
+    - FLUX.1 [dev] is a 12 billion parameter rectified flow transformer capable of generating images from text descriptions.
+    intended_use:
+    - Open weights to drive new scientific research, and empower artists to develop innovative workflows.
+    what_sets_it_apart:
+    - Trained using guidance distillation, making FLUX.1 [dev] more efficient.
+    running_it:
+    - 'pipe.enable_model_cpu_offload() #save some VRAM by offloading the model to CPU.'
+    limitations:
+    - This model is not intended or able to provide factual information.
 tags: []
 updated: '2026-11-23'
 sources:

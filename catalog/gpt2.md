@@ -2,7 +2,7 @@
 id: model/gpt2
 type: model
 slug: gpt2
-schema_version: 3.0
+schema_version: 4.0
 title: gpt2
 organization: organization/openai
 license: license/mit
@@ -48,10 +48,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: version of GPT-2, with 124M parameters.
-  intended_use: You can use the raw model for text generation or fine-tune it to a downstream task.
-  what_sets_it_apart: was trained to guess the next word in sentences
+provenance:
+  quotes:
+    summary:
+    - version of GPT-2, with 124M parameters.
+    intended_use:
+    - You can use the raw model for text generation or fine-tune it to a downstream task.
+    what_sets_it_apart:
+    - was trained to guess the next word in sentences
 tags:
 - gpt2
 updated: '2026-11-23'

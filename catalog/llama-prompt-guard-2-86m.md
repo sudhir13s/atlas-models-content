@@ -2,7 +2,7 @@
 id: model/llama-prompt-guard-2-86m
 type: model
 slug: llama-prompt-guard-2-86m
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-Prompt-Guard-2-86M
 organization: organization/meta
 release_date: '2025-04-28'
@@ -33,11 +33,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Both Llama Prompt Guard 2 models detect both prompt injection and jailbreaking attacks, trained on a large corpus of known vulnerabilities.
-  intended_use: We’re releasing Prompt Guard as an open-source tool to help developers reduce prompt attack risks with a straightforward yet highly customizable solution.
-  what_sets_it_apart: We refined the tokenization strategy to mitigate adversarial tokenization attacks, such as whitespace manipulations and fragmented tokens.
-  running_it: For longer inputs, split prompts into segments and scan them in parallel to ensure violations are detected.
+provenance:
+  quotes:
+    summary:
+    - Both Llama Prompt Guard 2 models detect both prompt injection and jailbreaking attacks, trained on a large corpus of known vulnerabilities.
+    intended_use:
+    - We’re releasing Prompt Guard as an open-source tool to help developers reduce prompt attack risks with a straightforward yet highly customizable solution.
+    what_sets_it_apart:
+    - We refined the tokenization strategy to mitigate adversarial tokenization attacks, such as whitespace manipulations and fragmented tokens.
+    running_it:
+    - For longer inputs, split prompts into segments and scan them in parallel to ensure violations are detected.
 tags: []
 updated: '2026-11-23'
 sources:

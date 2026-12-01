@@ -2,7 +2,7 @@
 id: model/qwen2-5-omni-7b
 type: model
 slug: qwen2-5-omni-7b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen2.5-Omni-7B
 organization: organization/qwen
 release_date: '2025-03-22'
@@ -123,10 +123,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Qwen2.5-Omni is an end-to-end multimodal model designed to perceive diverse modalities, including text, images, audio, and video, while simultaneously generating text and natural speech responses in a streaming manner.
-  intended_use: Architecture designed for fully real-time interactions, supporting chunked input and immediate output.
-  what_sets_it_apart: We propose a novel position embedding, named TMRoPE (Time-aligned Multimodal RoPE), to synchronize the timestamps of video inputs with audio.
+provenance:
+  quotes:
+    summary:
+    - Qwen2.5-Omni is an end-to-end multimodal model designed to perceive diverse modalities, including text, images, audio, and video, while simultaneously generating text and natural speech responses in a streaming manner.
+    intended_use:
+    - Architecture designed for fully real-time interactions, supporting chunked input and immediate output.
+    what_sets_it_apart:
+    - We propose a novel position embedding, named TMRoPE (Time-aligned Multimodal RoPE), to synchronize the timestamps of video inputs with audio.
 tags:
 - qwen2-5-omni
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/dia-1-6b
 type: model
 slug: dia-1-6b
-schema_version: 3.0
+schema_version: 4.0
 title: Dia-1.6B
 organization: organization/nari-labs
 release_date: '2025-04-20'
@@ -114,12 +114,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Dia **directly generates highly realistic dialogue from a transcript**
-  intended_use: intended for research and educational use
-  what_sets_it_apart: The model can also produce nonverbal communications like laughter, coughing, clearing throat, etc.
-  running_it: The full version of Dia requires around 10GB of VRAM to run.
-  limitations: The model only supports English generation at the moment.
+provenance:
+  quotes:
+    summary:
+    - Dia **directly generates highly realistic dialogue from a transcript**
+    intended_use:
+    - intended for research and educational use
+    what_sets_it_apart:
+    - The model can also produce nonverbal communications like laughter, coughing, clearing throat, etc.
+    running_it:
+    - The full version of Dia requires around 10GB of VRAM to run.
+    limitations:
+    - The model only supports English generation at the moment.
 tags: []
 updated: '2026-11-23'
 sources:

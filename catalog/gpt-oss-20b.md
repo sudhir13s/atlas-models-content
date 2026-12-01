@@ -2,7 +2,7 @@
 id: model/gpt-oss-20b
 type: model
 slug: gpt-oss-20b
-schema_version: 3.0
+schema_version: 4.0
 title: gpt-oss-20b
 organization: organization/openai
 release_date: '2025-08-04'
@@ -57,11 +57,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: '`gpt-oss-20b` — for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)'
-  intended_use: Both models were trained on our [harmony response format](https://github.com/openai/harmony) and should only be used with the harmony format as it will not work correctly otherwise.
-  what_sets_it_apart: Easily adjust the reasoning effort (low, medium, high) based on your specific use case and latency needs.
-  running_it: If you use the Transformers chat template, it will automatically apply the [harmony response format](https://github.com/openai/harmony).
+provenance:
+  quotes:
+    summary:
+    - '`gpt-oss-20b` — for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)'
+    intended_use:
+    - Both models were trained on our [harmony response format](https://github.com/openai/harmony) and should only be used with the harmony format as it will not work correctly otherwise.
+    what_sets_it_apart:
+    - Easily adjust the reasoning effort (low, medium, high) based on your specific use case and latency needs.
+    running_it:
+    - If you use the Transformers chat template, it will automatically apply the [harmony response format](https://github.com/openai/harmony).
 tags:
 - gpt-oss
 updated: '2026-11-23'

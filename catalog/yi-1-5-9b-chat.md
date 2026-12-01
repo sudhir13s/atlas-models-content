@@ -2,7 +2,7 @@
 id: model/yi-1-5-9b-chat
 type: model
 slug: yi-1-5-9b-chat
-schema_version: 3.0
+schema_version: 4.0
 title: Yi-1.5-9B-Chat
 organization: organization/01-ai
 release_date: '2024-05-10'
@@ -51,9 +51,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Yi-1.5 is an upgraded version of Yi.
-  what_sets_it_apart: Compared with Yi, Yi-1.5 delivers stronger performance in coding, math, reasoning, and instruction-following capability
+provenance:
+  quotes:
+    summary:
+    - Yi-1.5 is an upgraded version of Yi.
+    what_sets_it_apart:
+    - Compared with Yi, Yi-1.5 delivers stronger performance in coding, math, reasoning, and instruction-following capability
 tags:
 - llama
 updated: '2026-11-23'

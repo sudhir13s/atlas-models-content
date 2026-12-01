@@ -2,7 +2,7 @@
 id: model/mistral-7b-v0-1
 type: model
 slug: mistral-7b-v0-1
-schema_version: 3.0
+schema_version: 4.0
 title: Mistral-7B-v0.1
 organization: organization/mistral-ai
 release_date: '2023-09-20'
@@ -55,11 +55,16 @@ lineage:
   children:
   - model/openchat-3-5-0106
   - model/zephyr-7b-beta
-quotes:
-  summary: is a pretrained generative text model with 7 billion parameters
-  what_sets_it_apart: 'Mistral-7B-v0.1 is a transformer model, with the following architecture choices:'
-  running_it: Ensure you are utilizing a stable version of Transformers, 4.34.0 or newer.
-  limitations: does not have any moderation mechanisms
+provenance:
+  quotes:
+    summary:
+    - is a pretrained generative text model with 7 billion parameters
+    what_sets_it_apart:
+    - 'Mistral-7B-v0.1 is a transformer model, with the following architecture choices:'
+    running_it:
+    - Ensure you are utilizing a stable version of Transformers, 4.34.0 or newer.
+    limitations:
+    - does not have any moderation mechanisms
 tags:
 - mistral
 updated: '2026-11-23'

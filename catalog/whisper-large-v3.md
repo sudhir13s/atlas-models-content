@@ -2,7 +2,7 @@
 id: model/whisper-large-v3
 type: model
 slug: whisper-large-v3
-schema_version: 3.0
+schema_version: 4.0
 title: whisper-large-v3
 organization: organization/openai
 release_date: '2023-11-07'
@@ -53,11 +53,16 @@ lineage:
   parents: []
   children:
   - model/whisper-large-v3-turbo
-quotes:
-  summary: Whisper large-v3 has the same architecture as the previous
-  intended_use: The primary intended users of these models are AI researchers studying robustness, generalization, capabilities, biases, and constraints of the current model.
-  what_sets_it_apart: The spectrogram input uses 128 Mel frequency bins instead of 80
-  running_it: Additional Speed & Memory Improvements
+provenance:
+  quotes:
+    summary:
+    - Whisper large-v3 has the same architecture as the previous
+    intended_use:
+    - The primary intended users of these models are AI researchers studying robustness, generalization, capabilities, biases, and constraints of the current model.
+    what_sets_it_apart:
+    - The spectrogram input uses 128 Mel frequency bins instead of 80
+    running_it:
+    - Additional Speed & Memory Improvements
 tags:
 - whisper
 updated: '2026-11-23'
