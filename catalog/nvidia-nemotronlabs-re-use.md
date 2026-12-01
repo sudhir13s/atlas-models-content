@@ -2,7 +2,7 @@
 id: model/nvidia-nemotronlabs-re-use
 type: model
 slug: nvidia-nemotronlabs-re-use
-schema_version: 3.0
+schema_version: 4.0
 title: NVIDIA-NemotronLabs-RE-USE
 organization: organization/nvidia
 release_date: '2026-07-22'
@@ -90,11 +90,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: NVIDIA NemotronLabs RE-USE is a 9.6-million-parameter
-  intended_use: For overlapping speech, this model is trained to preserve the main speaker while suppressing other speakers.
-  what_sets_it_apart: Support for **multiple input sampling rates**, including 8, 16, 22.05, 24, 32, 44.1, and 48 kHz.
-  running_it: 'or cause GPU out-of-memory (OOM) errors, please use the following procedure instead:'
+provenance:
+  quotes:
+    summary:
+    - NVIDIA NemotronLabs RE-USE is a 9.6-million-parameter
+    intended_use:
+    - For overlapping speech, this model is trained to preserve the main speaker while suppressing other speakers.
+    what_sets_it_apart:
+    - Support for **multiple input sampling rates**, including 8, 16, 22.05, 24, 32, 44.1, and 48 kHz.
+    running_it:
+    - 'or cause GPU out-of-memory (OOM) errors, please use the following procedure instead:'
 tags: []
 updated: '2026-11-23'
 sources:

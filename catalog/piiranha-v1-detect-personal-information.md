@@ -2,7 +2,7 @@
 id: model/piiranha-v1-detect-personal-information
 type: model
 slug: piiranha-v1-detect-personal-information
-schema_version: 3.0
+schema_version: 4.0
 title: piiranha-v1-detect-personal-information
 organization: organization/iiiorg
 release_date: '2024-09-12'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Piiranha is a fine-tuned version of [microsoft/mdeberta-v3-base](https://huggingface.co/microsoft/mdeberta-v3-base).
-  intended_use: Piiranha can be used to assist with redacting PII from texts.
-  what_sets_it_apart: The model sometimes misclassifies one PII type for another, but at the end of the day, it still recognizes the token as PII.
-  running_it: The context length is 256 Deberta tokens. If your text is longer than that, just split it up.
+provenance:
+  quotes:
+    summary:
+    - Piiranha is a fine-tuned version of [microsoft/mdeberta-v3-base](https://huggingface.co/microsoft/mdeberta-v3-base).
+    intended_use:
+    - Piiranha can be used to assist with redacting PII from texts.
+    what_sets_it_apart:
+    - The model sometimes misclassifies one PII type for another, but at the end of the day, it still recognizes the token as PII.
+    running_it:
+    - The context length is 256 Deberta tokens. If your text is longer than that, just split it up.
 locked:
 - context_window_tokens
 tags:

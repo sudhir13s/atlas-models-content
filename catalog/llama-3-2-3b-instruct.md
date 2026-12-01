@@ -2,7 +2,7 @@
 id: model/llama-3-2-3b-instruct
 type: model
 slug: llama-3-2-3b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-3.2-3B-Instruct
 organization: organization/meta
 release_date: '2024-09-18'
@@ -33,11 +33,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The Llama 3.2 collection of multilingual large language models (LLMs) is a collection of pretrained and instruction-tuned generative models in 1B and 3B sizes (text in/text out).
-  intended_use: Llama 3.2 is intended for commercial and research use in multiple languages.
-  what_sets_it_apart: Knowledge distillation was used after pruning to recover performance.
-  running_it: This repository contains two versions of Llama-3.2-3B-Instruct, for use with transformers and with the original llama codebase.
+provenance:
+  quotes:
+    summary:
+    - The Llama 3.2 collection of multilingual large language models (LLMs) is a collection of pretrained and instruction-tuned generative models in 1B and 3B sizes (text in/text out).
+    intended_use:
+    - Llama 3.2 is intended for commercial and research use in multiple languages.
+    what_sets_it_apart:
+    - Knowledge distillation was used after pruning to recover performance.
+    running_it:
+    - This repository contains two versions of Llama-3.2-3B-Instruct, for use with transformers and with the original llama codebase.
 tags: []
 updated: '2026-11-23'
 sources:

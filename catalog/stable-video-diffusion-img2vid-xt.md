@@ -2,7 +2,7 @@
 id: model/stable-video-diffusion-img2vid-xt
 type: model
 slug: stable-video-diffusion-img2vid-xt
-schema_version: 3.0
+schema_version: 4.0
 title: stable-video-diffusion-img2vid-xt
 organization: organization/stabilityai
 release_date: '2023-11-20'
@@ -87,11 +87,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Stable Video Diffusion (SVD) Image-to-Video is a diffusion model that takes in a still image as a conditioning frame, and generates a video from it.
-  intended_use: Generation of artworks and use in design and other artistic processes.
-  what_sets_it_apart: We also finetune the widely used
-  limitations: The generated videos are rather short (<= 4sec), and the model does not achieve perfect photorealism.
+provenance:
+  quotes:
+    summary:
+    - Stable Video Diffusion (SVD) Image-to-Video is a diffusion model that takes in a still image as a conditioning frame, and generates a video from it.
+    intended_use:
+    - Generation of artworks and use in design and other artistic processes.
+    what_sets_it_apart:
+    - We also finetune the widely used
+    limitations:
+    - The generated videos are rather short (<= 4sec), and the model does not achieve perfect photorealism.
 tags: []
 updated: '2026-11-23'
 sources:

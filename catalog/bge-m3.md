@@ -2,7 +2,7 @@
 id: model/bge-m3
 type: model
 slug: bge-m3
-schema_version: 3.0
+schema_version: 4.0
 title: bge-m3
 organization: organization/baai
 release_date: '2024-01-27'
@@ -58,10 +58,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: In this project, we introduce BGE-M3, which is distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.
-  intended_use: 'We recommend to use the following pipeline: hybrid retrieval + re-ranking.'
-  what_sets_it_apart: 'It can simultaneously perform the three common retrieval functionalities of embedding model: dense retrieval, multi-vector retrieval, and sparse retrieval.'
+provenance:
+  quotes:
+    summary:
+    - In this project, we introduce BGE-M3, which is distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.
+    intended_use:
+    - 'We recommend to use the following pipeline: hybrid retrieval + re-ranking.'
+    what_sets_it_apart:
+    - 'It can simultaneously perform the three common retrieval functionalities of embedding model: dense retrieval, multi-vector retrieval, and sparse retrieval.'
 locked:
 - context_window_tokens
 tags:

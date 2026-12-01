@@ -2,7 +2,7 @@
 id: model/mixtral-8x7b-instruct-v0-1
 type: model
 slug: mixtral-8x7b-instruct-v0-1
-schema_version: 3.0
+schema_version: 4.0
 title: Mixtral 8x7B Instruct v0.1
 organization: organization/mistral-ai
 release_date: '2023-12-11'

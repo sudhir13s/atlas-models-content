@@ -2,7 +2,7 @@
 id: model/phi-3-mini-4k-instruct
 type: model
 slug: phi-3-mini-4k-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Phi-3 Mini 4K Instruct
 organization: organization/microsoft
 release_date: '2024-04-23'

@@ -2,7 +2,7 @@
 id: model/rmbg-1-4
 type: model
 slug: rmbg-1-4
-schema_version: 3.0
+schema_version: 4.0
 title: RMBG-1.4
 organization: organization/briaai
 release_date: '2023-12-12'
@@ -75,11 +75,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: BRIA RMBG 1.4 is a saliency segmentation model trained exclusively on a professional-grade dataset.
-  intended_use: Developed by BRIA AI, RMBG v1.4 is available as a source-available model for non-commercial use.
-  what_sets_it_apart: RMBG v1.4 is developed on the [IS-Net](https://github.com/xuebinqin/DIS) enhanced with our unique training scheme and proprietary dataset.
-  running_it: model_input_size = [1024, 1024]
+provenance:
+  quotes:
+    summary:
+    - BRIA RMBG 1.4 is a saliency segmentation model trained exclusively on a professional-grade dataset.
+    intended_use:
+    - Developed by BRIA AI, RMBG v1.4 is available as a source-available model for non-commercial use.
+    what_sets_it_apart:
+    - RMBG v1.4 is developed on the [IS-Net](https://github.com/xuebinqin/DIS) enhanced with our unique training scheme and proprietary dataset.
+    running_it:
+    - model_input_size = [1024, 1024]
 tags:
 - SegformerForSemanticSegmentation
 updated: '2026-11-23'

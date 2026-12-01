@@ -2,7 +2,7 @@
 id: model/layoutlm-invoices
 type: model
 slug: layoutlm-invoices
-schema_version: 3.0
+schema_version: 4.0
 title: layoutlm-invoices
 organization: organization/impira
 release_date: '2022-09-06'
@@ -83,10 +83,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This is a fine-tuned version of the multi-modal [LayoutLM](https://aka.ms/layoutlm) model for the task of question answering on invoices and other documents.
-  intended_use: The best way to use this model is via [DocQuery](https://github.com/impira/docquery).
-  what_sets_it_apart: this model can predict longer-range, non-consecutive sequences with an additional classifier head.
+provenance:
+  quotes:
+    summary:
+    - This is a fine-tuned version of the multi-modal [LayoutLM](https://aka.ms/layoutlm) model for the task of question answering on invoices and other documents.
+    intended_use:
+    - The best way to use this model is via [DocQuery](https://github.com/impira/docquery).
+    what_sets_it_apart:
+    - this model can predict longer-range, non-consecutive sequences with an additional classifier head.
 tags:
 - layoutlm
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/bart-large-mnli
 type: model
 slug: bart-large-mnli
-schema_version: 3.0
+schema_version: 4.0
 title: bart-large-mnli
 organization: organization/meta
 license: license/mit
@@ -53,10 +53,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This is the checkpoint for [bart-large](https://huggingface.co/facebook/bart-large) after being trained on the [MultiNLI (MNLI)](https://huggingface.co/datasets/multi_nli) dataset.
-  intended_use: 'If more than one candidate label can be correct, pass `multi_label=True` to calculate each class independently:'
-  what_sets_it_apart: The method works by posing the sequence to be classified as the NLI premise and to construct a hypothesis from each candidate label.
+provenance:
+  quotes:
+    summary:
+    - This is the checkpoint for [bart-large](https://huggingface.co/facebook/bart-large) after being trained on the [MultiNLI (MNLI)](https://huggingface.co/datasets/multi_nli) dataset.
+    intended_use:
+    - 'If more than one candidate label can be correct, pass `multi_label=True` to calculate each class independently:'
+    what_sets_it_apart:
+    - The method works by posing the sequence to be classified as the NLI premise and to construct a hypothesis from each candidate label.
 tags:
 - bart
 updated: '2026-11-23'

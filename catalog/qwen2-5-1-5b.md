@@ -2,7 +2,7 @@
 id: model/qwen2-5-1-5b
 type: model
 slug: qwen2-5-1-5b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen2.5-1.5B
 organization: organization/qwen
 release_date: '2024-09-15'
@@ -59,11 +59,16 @@ lineage:
   parents: []
   children:
   - model/qwen2-5-1-5b-instruct
-quotes:
-  summary: This repo contains the base 1.5B Qwen2.5 model
-  intended_use: We do not recommend using base language models for conversations.
-  what_sets_it_apart: Significantly **more knowledge** and has greatly improved capabilities in **coding** and **mathematics**, thanks to our specialized expert models in these domains.
-  running_it: 'With `transformers<4.37.0`, you will encounter the following error:'
+provenance:
+  quotes:
+    summary:
+    - This repo contains the base 1.5B Qwen2.5 model
+    intended_use:
+    - We do not recommend using base language models for conversations.
+    what_sets_it_apart:
+    - Significantly **more knowledge** and has greatly improved capabilities in **coding** and **mathematics**, thanks to our specialized expert models in these domains.
+    running_it:
+    - 'With `transformers<4.37.0`, you will encounter the following error:'
 locked:
 - context_window_tokens
 tags:

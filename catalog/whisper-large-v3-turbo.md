@@ -2,7 +2,7 @@
 id: model/whisper-large-v3-turbo
 type: model
 slug: whisper-large-v3-turbo
-schema_version: 3.0
+schema_version: 4.0
 title: whisper-large-v3-turbo
 organization: organization/openai
 release_date: '2024-10-01'
@@ -53,11 +53,16 @@ lineage:
   parents:
   - model/whisper-large-v3
   children: []
-quotes:
-  summary: Whisper large-v3-turbo is a finetuned version of a pruned
-  intended_use: The models are primarily trained and evaluated on ASR and speech translation to English tasks.
-  what_sets_it_apart: the number of decoding layers have reduced from 32 to 4
-  limitations: the predictions may include texts that are not actually spoken in the audio input
+provenance:
+  quotes:
+    summary:
+    - Whisper large-v3-turbo is a finetuned version of a pruned
+    intended_use:
+    - The models are primarily trained and evaluated on ASR and speech translation to English tasks.
+    what_sets_it_apart:
+    - the number of decoding layers have reduced from 32 to 4
+    limitations:
+    - the predictions may include texts that are not actually spoken in the audio input
 tags:
 - whisper
 updated: '2026-11-23'

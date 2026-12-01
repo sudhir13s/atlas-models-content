@@ -2,7 +2,7 @@
 id: model/phi-2
 type: model
 slug: phi-2
-schema_version: 3.0
+schema_version: 4.0
 title: phi-2
 organization: organization/microsoft
 release_date: '2023-12-13'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Our model hasn't been fine-tuned through reinforcement learning from human feedback.
-  intended_use: Direct adoption for production tasks without evaluation is out of scope of this project.
-  what_sets_it_apart: augmented with a new data source that consists of various NLP synthetic texts and filtered websites (for safety and educational value)
-  running_it: Phi-2 is known for having an attention overflow issue (with FP16).
+provenance:
+  quotes:
+    summary:
+    - Our model hasn't been fine-tuned through reinforcement learning from human feedback.
+    intended_use:
+    - Direct adoption for production tasks without evaluation is out of scope of this project.
+    what_sets_it_apart:
+    - augmented with a new data source that consists of various NLP synthetic texts and filtered websites (for safety and educational value)
+    running_it:
+    - Phi-2 is known for having an attention overflow issue (with FP16).
 tags:
 - phi
 updated: '2026-11-23'

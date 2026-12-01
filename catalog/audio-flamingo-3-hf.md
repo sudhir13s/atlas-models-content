@@ -2,7 +2,7 @@
 id: model/audio-flamingo-3-hf
 type: model
 slug: audio-flamingo-3-hf
-schema_version: 3.0
+schema_version: 4.0
 title: audio-flamingo-3-hf
 organization: organization/nvidia
 release_date: '2025-10-24'
@@ -114,11 +114,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: advances reasoning and understanding across speech, sounds, and music
-  intended_use: 'Intended for researchers and developers to explore:'
-  what_sets_it_apart: Unified audio representation learning (speech, sound, music)
-  running_it: AF3 processes audio in 30-second windows with a **10-minute** total cap per sample.
+provenance:
+  quotes:
+    summary:
+    - advances reasoning and understanding across speech, sounds, and music
+    intended_use:
+    - 'Intended for researchers and developers to explore:'
+    what_sets_it_apart:
+    - Unified audio representation learning (speech, sound, music)
+    running_it:
+    - AF3 processes audio in 30-second windows with a **10-minute** total cap per sample.
 tags:
 - audioflamingo3
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/qwen3-8-flash-next
 type: model
 slug: qwen3-8-flash-next
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3.8-Flash-Next
 organization: organization/qwen
 release_date: '2026-08-24'
@@ -111,10 +111,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This experimental preview of the architecture that will underpin Qwen4 is built around a fundamental rethinking of how the core components of modern large language models (LLMs) interact at scale.
-  what_sets_it_apart: Rather than selecting individual tokens for processing, QSA operates at the micro-block level.
-  running_it: Qwen3.8-Flash-Next will think by default before responding.
+provenance:
+  quotes:
+    summary:
+    - This experimental preview of the architecture that will underpin Qwen4 is built around a fundamental rethinking of how the core components of modern large language models (LLMs) interact at scale.
+    what_sets_it_apart:
+    - Rather than selecting individual tokens for processing, QSA operates at the micro-block level.
+    running_it:
+    - Qwen3.8-Flash-Next will think by default before responding.
 tags:
 - qwen4-exp
 updated: '2026-11-23'

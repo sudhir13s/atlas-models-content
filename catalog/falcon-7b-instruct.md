@@ -2,7 +2,7 @@
 id: model/falcon-7b-instruct
 type: model
 slug: falcon-7b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: falcon-7b-instruct
 organization: organization/technology-innovation-institute
 release_date: '2023-04-25'
@@ -52,11 +52,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Falcon-7B-Instruct is a 7B parameters causal decoder-only model built by [TII](https://www.tii.ae) based on [Falcon-7B](https://huggingface.co/tiiuae/falcon-7b) and finetuned on a mixture of chat/instruct datasets.
-  intended_use: Production use without adequate assessment of risks and mitigation; any use cases which may be considered irresponsible or harmful.
-  what_sets_it_apart: It features an architecture optimized for inference
-  running_it: You will need **at least 16GB of memory** to swiftly run inference with Falcon-7B-Instruct.
+provenance:
+  quotes:
+    summary:
+    - Falcon-7B-Instruct is a 7B parameters causal decoder-only model built by [TII](https://www.tii.ae) based on [Falcon-7B](https://huggingface.co/tiiuae/falcon-7b) and finetuned on a mixture of chat/instruct datasets.
+    intended_use:
+    - Production use without adequate assessment of risks and mitigation; any use cases which may be considered irresponsible or harmful.
+    what_sets_it_apart:
+    - It features an architecture optimized for inference
+    running_it:
+    - You will need **at least 16GB of memory** to swiftly run inference with Falcon-7B-Instruct.
 tags:
 - falcon
 updated: '2026-11-23'

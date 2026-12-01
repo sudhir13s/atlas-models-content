@@ -2,7 +2,7 @@
 id: model/emotion-recognition-wav2vec2-iemocap
 type: model
 slug: emotion-recognition-wav2vec2-iemocap
-schema_version: 3.0
+schema_version: 4.0
 title: emotion-recognition-wav2vec2-IEMOCAP
 organization: organization/speechbrain
 license: license/apache-2-0
@@ -76,10 +76,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: It is trained on IEMOCAP training data.
-  intended_use: This repository provides all the necessary tools to perform emotion recognition with a fine-tuned wav2vec2 (base) model using SpeechBrain.
-  running_it: The system is trained with recordings sampled at 16kHz (single channel).
+provenance:
+  quotes:
+    summary:
+    - It is trained on IEMOCAP training data.
+    intended_use:
+    - This repository provides all the necessary tools to perform emotion recognition with a fine-tuned wav2vec2 (base) model using SpeechBrain.
+    running_it:
+    - The system is trained with recordings sampled at 16kHz (single channel).
 tags: []
 updated: '2026-11-23'
 sources:

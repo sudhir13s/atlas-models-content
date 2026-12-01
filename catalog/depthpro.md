@@ -2,7 +2,7 @@
 id: model/depthpro
 type: model
 slug: depthpro
-schema_version: 3.0
+schema_version: 4.0
 title: DepthPro
 organization: organization/apple
 release_date: '2024-10-03'
@@ -98,11 +98,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: a foundation model for zero-shot metric monocular depth estimation
-  intended_use: without relying on the availability of metadata such as camera intrinsics
-  what_sets_it_apart: an efficient multi-scale vision transformer for dense prediction
-  limitations: Its performance is close to the model reported in the paper but does not match it exactly.
+provenance:
+  quotes:
+    summary:
+    - a foundation model for zero-shot metric monocular depth estimation
+    intended_use:
+    - without relying on the availability of metadata such as camera intrinsics
+    what_sets_it_apart:
+    - an efficient multi-scale vision transformer for dense prediction
+    limitations:
+    - Its performance is close to the model reported in the paper but does not match it exactly.
 tags: []
 updated: '2026-11-23'
 sources:

@@ -2,7 +2,7 @@
 id: model/stable-fast-3d
 type: model
 slug: stable-fast-3d
-schema_version: 3.0
+schema_version: 4.0
 title: stable-fast-3d
 organization: organization/stabilityai
 release_date: '2024-07-17'
@@ -105,11 +105,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Stable Fast 3D (SF3D) is a large reconstruction model which takes in a single image of an object and generates a textured UV-unwrapped 3D mesh asset.
-  intended_use: Generation of artworks and use in design and other artistic processes.
-  what_sets_it_apart: The model also predicts per-object material parameters (roughness, metallic), enhancing reflective behaviors during rendering.
-  running_it: The model expects an input size of 512x512 pixels.
+provenance:
+  quotes:
+    summary:
+    - Stable Fast 3D (SF3D) is a large reconstruction model which takes in a single image of an object and generates a textured UV-unwrapped 3D mesh asset.
+    intended_use:
+    - Generation of artworks and use in design and other artistic processes.
+    what_sets_it_apart:
+    - The model also predicts per-object material parameters (roughness, metallic), enhancing reflective behaviors during rendering.
+    running_it:
+    - The model expects an input size of 512x512 pixels.
 tags: []
 updated: '2026-11-23'
 sources:

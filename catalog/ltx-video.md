@@ -2,7 +2,7 @@
 id: model/ltx-video
 type: model
 slug: ltx-video
-schema_version: 3.0
+schema_version: 4.0
 title: LTX-Video
 organization: organization/lightricks
 release_date: '2024-10-31'
@@ -104,10 +104,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: It produces 30 FPS videos at a 1216×704 resolution faster than they can be watched.
-  what_sets_it_apart: Trained on a large-scale dataset of diverse videos, the model generates high-resolution videos with realistic and varied content.
-  running_it: The model works on resolutions that are divisible by 32 and number of frames that are divisible by 8 + 1 (e.g. 257).
+provenance:
+  quotes:
+    summary:
+    - It produces 30 FPS videos at a 1216×704 resolution faster than they can be watched.
+    what_sets_it_apart:
+    - Trained on a large-scale dataset of diverse videos, the model generates high-resolution videos with realistic and varied content.
+    running_it:
+    - The model works on resolutions that are divisible by 32 and number of frames that are divisible by 8 + 1 (e.g. 257).
 tags: []
 updated: '2026-11-23'
 sources:

@@ -2,7 +2,7 @@
 id: model/flux-2-dev
 type: model
 slug: flux-2-dev
-schema_version: 3.0
+schema_version: 4.0
 title: FLUX.2-dev
 organization: organization/black-forest-labs
 release_date: '2025-11-22'
@@ -85,10 +85,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: a 32 billion parameter rectified flow transformer capable of generating, editing and combining images based on text instructions
-  intended_use: Open weights to drive new scientific research, and empower artists to develop innovative workflows.
-  what_sets_it_apart: Trained using guidance distillation, making FLUX.2 [dev] more efficient.
+provenance:
+  quotes:
+    summary:
+    - a 32 billion parameter rectified flow transformer capable of generating, editing and combining images based on text instructions
+    intended_use:
+    - Open weights to drive new scientific research, and empower artists to develop innovative workflows.
+    what_sets_it_apart:
+    - Trained using guidance distillation, making FLUX.2 [dev] more efficient.
 tags: []
 updated: '2026-11-23'
 sources:

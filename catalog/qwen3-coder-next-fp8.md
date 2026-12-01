@@ -2,7 +2,7 @@
 id: model/qwen3-coder-next-fp8
 type: model
 slug: qwen3-coder-next-fp8
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-Coder-Next-FP8
 organization: organization/qwen
 release_date: '2026-02-01'
@@ -65,11 +65,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This repository contains the **FP8-quantized Qwen3-Coder-Next** model checkpoint for convenience and performance.
-  intended_use: an open-weight language model designed specifically for coding agents and local development
-  what_sets_it_apart: With only 3B activated parameters (80B total parameters), it achieves performance comparable to models with 10–20x more active parameters
-  running_it: If you encounter out-of-memory (OOM) issues, consider reducing the context length to a shorter value, such as `32,768`.
+provenance:
+  quotes:
+    summary:
+    - This repository contains the **FP8-quantized Qwen3-Coder-Next** model checkpoint for convenience and performance.
+    intended_use:
+    - an open-weight language model designed specifically for coding agents and local development
+    what_sets_it_apart:
+    - With only 3B activated parameters (80B total parameters), it achieves performance comparable to models with 10–20x more active parameters
+    running_it:
+    - If you encounter out-of-memory (OOM) issues, consider reducing the context length to a shorter value, such as `32,768`.
 tags:
 - qwen3-next
 updated: '2026-11-23'

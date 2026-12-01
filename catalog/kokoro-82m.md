@@ -2,7 +2,7 @@
 id: model/kokoro-82m
 type: model
 slug: kokoro-82m
-schema_version: 3.0
+schema_version: 4.0
 title: Kokoro-82M
 organization: organization/hexgrad
 release_date: '2024-12-26'
@@ -108,11 +108,16 @@ hub_signals:
 aliases:
 - hexgrad/Kokoro-82M
 - Kokoro
-quotes:
-  summary: is an open-weight TTS model with 82 million parameters.
-  intended_use: With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects.
-  what_sets_it_apart: Kokoro was trained exclusively on **permissive/non-copyrighted audio data** and IPA phoneme labels.
-  running_it: pipeline = KPipeline(lang_code='a')
+provenance:
+  quotes:
+    summary:
+    - is an open-weight TTS model with 82 million parameters.
+    intended_use:
+    - With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects.
+    what_sets_it_apart:
+    - Kokoro was trained exclusively on **permissive/non-copyrighted audio data** and IPA phoneme labels.
+    running_it:
+    - pipeline = KPipeline(lang_code='a')
 tags: []
 updated: '2026-11-23'
 sources:

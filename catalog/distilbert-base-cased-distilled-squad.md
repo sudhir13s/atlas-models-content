@@ -2,7 +2,7 @@
 id: model/distilbert-base-cased-distilled-squad
 type: model
 slug: distilbert-base-cased-distilled-squad
-schema_version: 3.0
+schema_version: 4.0
 title: distilbert-base-cased-distilled-squad
 organization: organization/distilbert
 license: license/apache-2-0
@@ -45,10 +45,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: DistilBERT is a small, fast, cheap and light Transformer model trained by distilling BERT base.
-  intended_use: This model can be used for question answering.
-  what_sets_it_apart: runs 60% faster while preserving over 95% of BERT's performances as measured on the GLUE language understanding benchmark.
+provenance:
+  quotes:
+    summary:
+    - DistilBERT is a small, fast, cheap and light Transformer model trained by distilling BERT base.
+    intended_use:
+    - This model can be used for question answering.
+    what_sets_it_apart:
+    - runs 60% faster while preserving over 95% of BERT's performances as measured on the GLUE language understanding benchmark.
 tags:
 - distilbert
 updated: '2026-11-23'

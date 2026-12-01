@@ -2,7 +2,7 @@
 id: model/dpt-large
 type: model
 slug: dpt-large
-schema_version: 3.0
+schema_version: 4.0
 title: dpt-large
 organization: organization/intel
 license: license/apache-2-0
@@ -88,10 +88,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Dense Prediction Transformer (DPT) model trained on 1.4 million images for monocular depth estimation.
-  intended_use: This model in most cases will need to be fine-tuned for your particular task.
-  what_sets_it_apart: DPT uses the Vision Transformer (ViT) as backbone and adds a neck + head on top for monocular depth estimation.
+provenance:
+  quotes:
+    summary:
+    - Dense Prediction Transformer (DPT) model trained on 1.4 million images for monocular depth estimation.
+    intended_use:
+    - This model in most cases will need to be fine-tuned for your particular task.
+    what_sets_it_apart:
+    - DPT uses the Vision Transformer (ViT) as backbone and adds a neck + head on top for monocular depth estimation.
 tags:
 - dpt
 updated: '2026-11-23'

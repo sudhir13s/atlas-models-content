@@ -2,7 +2,7 @@
 id: model/dinov3-vitb16-pretrain-lvd1689m
 type: model
 slug: dinov3-vitb16-pretrain-lvd1689m
-schema_version: 3.0
+schema_version: 4.0
 title: dinov3-vitb16-pretrain-lvd1689m
 organization: organization/meta
 release_date: '2025-08-05'
@@ -74,11 +74,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The models are vision backbones providing multi-purpose features for downstream tasks.
-  intended_use: 'The models can be used without fine-tuning, with downstream classifiers as simple as linear layers, to obtain competitive results:'
-  what_sets_it_apart: 5 ViT-S/S+/B/L/H+ models distilled from the ViT-7B,
-  limitations: Fine-tuning is expected to increase the biases in the features produced by the model as they will be tuned to the fine-tuning labels.
+provenance:
+  quotes:
+    summary:
+    - The models are vision backbones providing multi-purpose features for downstream tasks.
+    intended_use:
+    - 'The models can be used without fine-tuning, with downstream classifiers as simple as linear layers, to obtain competitive results:'
+    what_sets_it_apart:
+    - 5 ViT-S/S+/B/L/H+ models distilled from the ViT-7B,
+    limitations:
+    - Fine-tuning is expected to increase the biases in the features produced by the model as they will be tuned to the fine-tuning labels.
 tags: []
 updated: '2026-11-23'
 sources:

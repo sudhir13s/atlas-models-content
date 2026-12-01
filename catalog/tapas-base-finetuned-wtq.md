@@ -2,7 +2,7 @@
 id: model/tapas-base-finetuned-wtq
 type: model
 slug: tapas-base-finetuned-wtq
-schema_version: 3.0
+schema_version: 4.0
 title: tapas-base-finetuned-wtq
 organization: organization/google-deepmind
 license: license/apache-2-0
@@ -47,10 +47,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TAPAS is a BERT-like transformers model pretrained on a large corpus of English data from Wikipedia in a self-supervised fashion.
-  intended_use: You can use this model for answering questions related to a table.
-  what_sets_it_apart: It uses relative position embeddings (i.e. resetting the position index at every cell of the table).
+provenance:
+  quotes:
+    summary:
+    - TAPAS is a BERT-like transformers model pretrained on a large corpus of English data from Wikipedia in a self-supervised fashion.
+    intended_use:
+    - You can use this model for answering questions related to a table.
+    what_sets_it_apart:
+    - It uses relative position embeddings (i.e. resetting the position index at every cell of the table).
 tags:
 - tapas
 updated: '2026-11-23'

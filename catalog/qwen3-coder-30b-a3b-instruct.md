@@ -2,7 +2,7 @@
 id: model/qwen3-coder-30b-a3b-instruct
 type: model
 slug: qwen3-coder-30b-a3b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-Coder-30B-A3B-Instruct
 organization: organization/qwen
 release_date: '2025-07-31'
@@ -56,11 +56,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This model supports only non-thinking mode
-  intended_use: optimized for repository-scale understanding.
-  what_sets_it_apart: featuring a specially designed function call format.
-  running_it: We suggest using `temperature=0.7`, `top_p=0.8`, `top_k=20`, `repetition_penalty=1.05`.
+provenance:
+  quotes:
+    summary:
+    - This model supports only non-thinking mode
+    intended_use:
+    - optimized for repository-scale understanding.
+    what_sets_it_apart:
+    - featuring a specially designed function call format.
+    running_it:
+    - We suggest using `temperature=0.7`, `top_p=0.8`, `top_k=20`, `repetition_penalty=1.05`.
 tags:
 - qwen3-moe
 updated: '2026-11-23'

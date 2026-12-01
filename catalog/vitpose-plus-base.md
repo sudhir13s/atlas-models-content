@@ -2,7 +2,7 @@
 id: model/vitpose-plus-base
 type: model
 slug: vitpose-plus-base
-schema_version: 3.0
+schema_version: 4.0
 title: vitpose-plus-base
 organization: organization/usyd-community
 release_date: '2025-01-08'
@@ -91,11 +91,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The ViTPose model, developed by the ViTAE-Transformer team, is primarily designed for pose estimation tasks.
-  intended_use: 'Human Pose Estimation: The model can be used to estimate the poses of humans in images or videos.'
-  what_sets_it_apart: It can be scaled up from 100M to 1B
-  limitations: However, the potential of ViTPose is not fully explored with more
+provenance:
+  quotes:
+    summary:
+    - The ViTPose model, developed by the ViTAE-Transformer team, is primarily designed for pose estimation tasks.
+    intended_use:
+    - 'Human Pose Estimation: The model can be used to estimate the poses of humans in images or videos.'
+    what_sets_it_apart:
+    - It can be scaled up from 100M to 1B
+    limitations:
+    - However, the potential of ViTPose is not fully explored with more
 tags:
 - vitpose
 updated: '2026-11-23'

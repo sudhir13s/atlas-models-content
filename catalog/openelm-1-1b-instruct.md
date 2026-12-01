@@ -2,7 +2,7 @@
 id: model/openelm-1-1b-instruct
 type: model
 slug: openelm-1-1b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: OpenELM-1_1B-Instruct
 organization: organization/apple
 release_date: '2024-04-12'
@@ -45,10 +45,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: We release both pretrained and instruction tuned models with 270M, 450M, 1.1B and 3B parameters.
-  what_sets_it_apart: OpenELM uses a layer-wise scaling strategy to efficiently allocate parameters within each layer of the transformer model, leading to enhanced accuracy.
-  running_it: Additional arguments to the hugging face generate function can be passed via `generate_kwargs`.
+provenance:
+  quotes:
+    summary:
+    - We release both pretrained and instruction tuned models with 270M, 450M, 1.1B and 3B parameters.
+    what_sets_it_apart:
+    - OpenELM uses a layer-wise scaling strategy to efficiently allocate parameters within each layer of the transformer model, leading to enhanced accuracy.
+    running_it:
+    - Additional arguments to the hugging face generate function can be passed via `generate_kwargs`.
 tags:
 - openelm
 updated: '2026-11-23'

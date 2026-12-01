@@ -2,7 +2,7 @@
 id: model/qwen3-reranker-8b
 type: model
 slug: qwen3-reranker-8b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-Reranker-8B
 organization: organization/qwen
 release_date: '2025-05-29'
@@ -52,11 +52,16 @@ lineage:
   parents:
   - model/qwen3-8b-base
   children: []
-quotes:
-  summary: 'Model Type: Text Reranking'
-  intended_use: specifically designed for text embedding and ranking tasks
-  what_sets_it_apart: both embedding and reranking models support user-defined instructions to enhance performance for specific tasks, languages, or scenarios
-  running_it: we also advise users to write their instructions in English
+provenance:
+  quotes:
+    summary:
+    - 'Model Type: Text Reranking'
+    intended_use:
+    - specifically designed for text embedding and ranking tasks
+    what_sets_it_apart:
+    - both embedding and reranking models support user-defined instructions to enhance performance for specific tasks, languages, or scenarios
+    running_it:
+    - we also advise users to write their instructions in English
 locked:
 - context_window_tokens
 tags:

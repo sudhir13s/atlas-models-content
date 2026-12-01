@@ -2,7 +2,7 @@
 id: model/nvidia-nemotron-3-super-120b-a12b-nvfp4
 type: model
 slug: nvidia-nemotron-3-super-120b-a12b-nvfp4
-schema_version: 3.0
+schema_version: 4.0
 title: NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4
 organization: organization/nvidia
 release_date: '2026-03-10'
@@ -64,11 +64,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: is a large language model (LLM) trained by NVIDIA
-  intended_use: It is intended to be used by developers designing AI Agent systems, chatbots, RAG systems, and other AI-powered applications.
-  what_sets_it_apart: The Super model is pre-trained using NVFP4 quantization — the first model in the Nemotron 3 family trained at this precision.
-  running_it: Use `temperature=1.0` and `top_p=0.95` across **all tasks and serving backends**
+provenance:
+  quotes:
+    summary:
+    - is a large language model (LLM) trained by NVIDIA
+    intended_use:
+    - It is intended to be used by developers designing AI Agent systems, chatbots, RAG systems, and other AI-powered applications.
+    what_sets_it_apart:
+    - The Super model is pre-trained using NVFP4 quantization — the first model in the Nemotron 3 family trained at this precision.
+    running_it:
+    - Use `temperature=1.0` and `top_p=0.95` across **all tasks and serving backends**
 locked:
 - context_window_tokens
 tags:

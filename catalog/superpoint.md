@@ -2,7 +2,7 @@
 id: model/superpoint
 type: model
 slug: superpoint
-schema_version: 3.0
+schema_version: 4.0
 title: superpoint
 organization: organization/magic-leap-community
 release_date: '2024-03-13'
@@ -82,10 +82,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This model is the result of a self-supervised training of a fully-convolutional network for interest point detection and description.
-  intended_use: The use of the model in its own is limited, but it can be used as a feature extractor for other tasks such as homography estimation, image matching, etc.
-  what_sets_it_apart: We introduce Homographic Adaptation, a multi-scale, multi-homography approach for boosting interest point detection repeatability
+provenance:
+  quotes:
+    summary:
+    - This model is the result of a self-supervised training of a fully-convolutional network for interest point detection and description.
+    intended_use:
+    - The use of the model in its own is limited, but it can be used as a feature extractor for other tasks such as homography estimation, image matching, etc.
+    what_sets_it_apart:
+    - We introduce Homographic Adaptation, a multi-scale, multi-homography approach for boosting interest point detection repeatability
 tags:
 - superpoint
 updated: '2026-11-23'

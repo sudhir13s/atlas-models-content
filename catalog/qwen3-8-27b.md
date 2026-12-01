@@ -2,7 +2,7 @@
 id: model/qwen3-8-27b
 type: model
 slug: qwen3-8-27b
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3.8-27B
 organization: organization/qwen
 release_date: '2026-08-05'
@@ -114,11 +114,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'Type: Causal Language Model with Vision Encoder'
-  intended_use: designed to carry complex, multi-step tasks through to completion with greater reliability.
-  what_sets_it_apart: Thinking mode is on by default and can be disabled per request
-  running_it: For production workloads or high-throughput scenarios, dedicated serving engines such as SGLang, vLLM, or TokenSpeed are recommended.
+provenance:
+  quotes:
+    summary:
+    - 'Type: Causal Language Model with Vision Encoder'
+    intended_use:
+    - designed to carry complex, multi-step tasks through to completion with greater reliability.
+    what_sets_it_apart:
+    - Thinking mode is on by default and can be disabled per request
+    running_it:
+    - For production workloads or high-throughput scenarios, dedicated serving engines such as SGLang, vLLM, or TokenSpeed are recommended.
 tags:
 - qwen3-5
 updated: '2026-11-23'

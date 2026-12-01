@@ -2,7 +2,7 @@
 id: model/hunyuan3d-2
 type: model
 slug: hunyuan3d-2
-schema_version: 3.0
+schema_version: 4.0
 title: Hunyuan3D-2
 organization: organization/tencent
 release_date: '2025-01-20'
@@ -107,11 +107,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: We present Hunyuan3D 2.0, an advanced large-scale 3D synthesis system for generating high-resolution textured 3D assets.
-  intended_use: also provides flexibility for texturing either generated or handcrafted meshes.
-  what_sets_it_apart: Hunyuan3D 2.0 features a two-stage generation pipeline, starting with the creation of a bare mesh, followed by the
-  running_it: We designed a diffusers-like API to use our shape generation model - Hunyuan3D-DiT and texture synthesis model -
+provenance:
+  quotes:
+    summary:
+    - We present Hunyuan3D 2.0, an advanced large-scale 3D synthesis system for generating high-resolution textured 3D assets.
+    intended_use:
+    - also provides flexibility for texturing either generated or handcrafted meshes.
+    what_sets_it_apart:
+    - Hunyuan3D 2.0 features a two-stage generation pipeline, starting with the creation of a bare mesh, followed by the
+    running_it:
+    - We designed a diffusers-like API to use our shape generation model - Hunyuan3D-DiT and texture synthesis model -
 tags: []
 updated: '2026-11-23'
 sources:

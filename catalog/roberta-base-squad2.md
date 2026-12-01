@@ -2,7 +2,7 @@
 id: model/roberta-base-squad2
 type: model
 slug: roberta-base-squad2
-schema_version: 3.0
+schema_version: 4.0
 title: roberta-base-squad2
 organization: organization/deepset
 license_note: cc-by-4.0
@@ -51,10 +51,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: It's been trained on question-answer pairs
-  intended_use: You can use this model in Haystack to do extractive question answering on documents.
-  what_sets_it_apart: including unanswerable questions, for the task of Extractive Question Answering
+provenance:
+  quotes:
+    summary:
+    - It's been trained on question-answer pairs
+    intended_use:
+    - You can use this model in Haystack to do extractive question answering on documents.
+    what_sets_it_apart:
+    - including unanswerable questions, for the task of Extractive Question Answering
 locked:
 - context_window_tokens
 tags:

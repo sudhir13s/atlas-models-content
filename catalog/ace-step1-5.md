@@ -2,7 +2,7 @@
 id: model/ace-step1-5
 type: model
 slug: ace-step1-5
-schema_version: 3.0
+schema_version: 4.0
 title: Ace-Step1.5
 organization: organization/ace-step
 release_date: '2026-01-23'
@@ -114,10 +114,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: a highly efficient open-source music foundation model designed to bring commercial-grade music generation to consumer hardware
-  intended_use: versatile editing capabilities—such as cover generation, repainting, and vocal-to-BGM conversion
-  what_sets_it_apart: the Language Model (LM) functions as an omni-capable planner
+provenance:
+  quotes:
+    summary:
+    - a highly efficient open-source music foundation model designed to bring commercial-grade music generation to consumer hardware
+    intended_use:
+    - versatile editing capabilities—such as cover generation, repainting, and vocal-to-BGM conversion
+    what_sets_it_apart:
+    - the Language Model (LM) functions as an omni-capable planner
 tags:
 - acestep
 updated: '2026-11-23'

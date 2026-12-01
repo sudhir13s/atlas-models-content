@@ -2,7 +2,7 @@
 id: model/pythia-160m
 type: model
 slug: pythia-160m
-schema_version: 3.0
+schema_version: 4.0
 title: pythia-160m
 organization: organization/eleutherai
 release_date: '2023-02-08'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The Pythia model suite was deliberately designed to promote scientific research on large language models, especially interpretability research.
-  intended_use: The primary intended use of Pythia is research on the behavior, functionality, and limitations of large language models.
-  what_sets_it_apart: All 8 model sizes are trained on the exact same data, in the exact same order.
-  limitations: Never rely on Pythia-160M to produce factually accurate output.
+provenance:
+  quotes:
+    summary:
+    - The Pythia model suite was deliberately designed to promote scientific research on large language models, especially interpretability research.
+    intended_use:
+    - The primary intended use of Pythia is research on the behavior, functionality, and limitations of large language models.
+    what_sets_it_apart:
+    - All 8 model sizes are trained on the exact same data, in the exact same order.
+    limitations:
+    - Never rely on Pythia-160M to produce factually accurate output.
 tags:
 - gpt-neox
 updated: '2026-11-23'

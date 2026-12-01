@@ -2,7 +2,7 @@
 id: model/mdeberta-v3-base-squad2
 type: model
 slug: mdeberta-v3-base-squad2
-schema_version: 3.0
+schema_version: 4.0
 title: mdeberta-v3-base-squad2
 organization: organization/timpal0l
 release_date: '2022-11-30'
@@ -52,10 +52,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: It has been finetuned for 3 epochs on [SQuAD2.0](https://rajpurkar.github.io/SQuAD-explorer/).
-  intended_use: This model can be used for Extractive QA
-  what_sets_it_apart: mDeBERTa is multilingual version of DeBERTa which use the same structure as DeBERTa and was trained with CC100 multilingual data.
+provenance:
+  quotes:
+    summary:
+    - It has been finetuned for 3 epochs on [SQuAD2.0](https://rajpurkar.github.io/SQuAD-explorer/).
+    intended_use:
+    - This model can be used for Extractive QA
+    what_sets_it_apart:
+    - mDeBERTa is multilingual version of DeBERTa which use the same structure as DeBERTa and was trained with CC100 multilingual data.
 tags:
 - deberta-v2
 updated: '2026-11-23'

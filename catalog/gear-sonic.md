@@ -2,7 +2,7 @@
 id: model/gear-sonic
 type: model
 slug: gear-sonic
-schema_version: 3.0
+schema_version: 4.0
 title: GEAR-SONIC
 organization: organization/nvidia
 release_date: '2026-02-12'
@@ -72,11 +72,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: (Supersizing Motion Tracking) is a humanoid behavior foundation model developed by NVIDIA
-  intended_use: General-purpose motion tracking, planning, and teleoperation.
-  what_sets_it_apart: Rather than building separate controllers for predefined motions, SONIC uses motion tracking as a scalable training task
-  running_it: 4 frames at 20 ms spacing, approximately 80 ms
+provenance:
+  quotes:
+    summary:
+    - (Supersizing Motion Tracking) is a humanoid behavior foundation model developed by NVIDIA
+    intended_use:
+    - General-purpose motion tracking, planning, and teleoperation.
+    what_sets_it_apart:
+    - Rather than building separate controllers for predefined motions, SONIC uses motion tracking as a scalable training task
+    running_it:
+    - 4 frames at 20 ms spacing, approximately 80 ms
 tags: []
 updated: '2026-11-23'
 sources:

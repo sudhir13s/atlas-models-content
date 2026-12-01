@@ -2,7 +2,7 @@
 id: model/mistral-7b-instruct-v0-2
 type: model
 slug: mistral-7b-instruct-v0-2
-schema_version: 3.0
+schema_version: 4.0
 title: Mistral-7B-Instruct-v0.2
 organization: organization/mistral-ai
 release_date: '2023-12-11'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The Mistral-7B-Instruct-v0.2 Large Language Model (LLM) is an instruct fine-tuned version of the Mistral-7B-v0.2.
-  what_sets_it_apart: 32k context window (vs 8k context in v0.1)
-  running_it: your prompt should be surrounded by `[INST]` and `[/INST]` tokens.
-  limitations: It does not have any moderation mechanisms.
+provenance:
+  quotes:
+    summary:
+    - The Mistral-7B-Instruct-v0.2 Large Language Model (LLM) is an instruct fine-tuned version of the Mistral-7B-v0.2.
+    what_sets_it_apart:
+    - 32k context window (vs 8k context in v0.1)
+    running_it:
+    - your prompt should be surrounded by `[INST]` and `[/INST]` tokens.
+    limitations:
+    - It does not have any moderation mechanisms.
 tags:
 - mistral
 updated: '2026-11-23'

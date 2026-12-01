@@ -2,7 +2,7 @@
 id: model/gpt-oss-120b
 type: model
 slug: gpt-oss-120b
-schema_version: 3.0
+schema_version: 4.0
 title: gpt-oss-120b
 organization: organization/openai
 release_date: '2025-08-04'
@@ -57,11 +57,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: (117B parameters with 5.1B active parameters)
-  intended_use: for production, general purpose, high reasoning use cases that fit into a single 80GB GPU
-  what_sets_it_apart: Easily adjust the reasoning effort (low, medium, high) based on your specific use case and latency needs.
-  running_it: should only be used with the harmony format as it will not work correctly otherwise.
+provenance:
+  quotes:
+    summary:
+    - (117B parameters with 5.1B active parameters)
+    intended_use:
+    - for production, general purpose, high reasoning use cases that fit into a single 80GB GPU
+    what_sets_it_apart:
+    - Easily adjust the reasoning effort (low, medium, high) based on your specific use case and latency needs.
+    running_it:
+    - should only be used with the harmony format as it will not work correctly otherwise.
 tags:
 - gpt-oss
 updated: '2026-11-23'

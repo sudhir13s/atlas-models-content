@@ -2,7 +2,7 @@
 id: model/granite-timeseries-ttm-r1
 type: model
 slug: granite-timeseries-ttm-r1
-schema_version: 3.0
+schema_version: 4.0
 title: granite-timeseries-ttm-r1
 organization: organization/ibm-granite
 release_date: '2024-04-05'
@@ -97,11 +97,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TinyTimeMixers (TTMs) are compact pre-trained models for Multivariate Time-Series Forecasting, open-sourced by IBM Research.
-  intended_use: The current open-source version supports point forecasting use-cases specifically ranging from minutely to hourly resolutions
-  what_sets_it_apart: TTM falls under the category of “focused pre-trained models”
-  running_it: Each pre-trained model will be released in a different branch name in this model card.
+provenance:
+  quotes:
+    summary:
+    - TinyTimeMixers (TTMs) are compact pre-trained models for Multivariate Time-Series Forecasting, open-sourced by IBM Research.
+    intended_use:
+    - The current open-source version supports point forecasting use-cases specifically ranging from minutely to hourly resolutions
+    what_sets_it_apart:
+    - TTM falls under the category of “focused pre-trained models”
+    running_it:
+    - Each pre-trained model will be released in a different branch name in this model card.
 tags:
 - tinytimemixer
 updated: '2026-11-23'

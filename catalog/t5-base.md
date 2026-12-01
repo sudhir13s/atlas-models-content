@@ -2,7 +2,7 @@
 id: model/t5-base
 type: model
 slug: t5-base
-schema_version: 3.0
+schema_version: 4.0
 title: t5-base
 organization: organization/google-t5
 license: license/apache-2-0
@@ -46,10 +46,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: T5-Base is the checkpoint with 220 million parameters.
-  intended_use: Our text-to-text framework allows us to use the same model, loss function, and hyperparameters on any NLP task, including machine translation, document summarization, question answering, and classification tasks (e.g., sentiment analysis).
-  what_sets_it_apart: With T5, we propose reframing all NLP tasks into a unified text-to-text-format where the input and output are always text strings
+provenance:
+  quotes:
+    summary:
+    - T5-Base is the checkpoint with 220 million parameters.
+    intended_use:
+    - Our text-to-text framework allows us to use the same model, loss function, and hyperparameters on any NLP task, including machine translation, document summarization, question answering, and classification tasks (e.g., sentiment analysis).
+    what_sets_it_apart:
+    - With T5, we propose reframing all NLP tasks into a unified text-to-text-format where the input and output are always text strings
 tags:
 - t5
 updated: '2026-11-23'

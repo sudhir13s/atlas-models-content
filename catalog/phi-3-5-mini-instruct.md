@@ -2,7 +2,7 @@
 id: model/phi-3-5-mini-instruct
 type: model
 slug: phi-3-5-mini-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Phi-3.5-mini-instruct
 organization: organization/microsoft
 release_date: '2024-08-16'
@@ -61,12 +61,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The model belongs to the Phi-3 model family and supports 128K token context length.
-  intended_use: The model is intended for commercial and research use in multiple languages.
-  what_sets_it_apart: The model underwent a rigorous enhancement process, incorporating both supervised fine-tuning, proximal policy optimization, and direct preference optimization
-  running_it: 'the Phi-3.5-mini-instruct model is best suited for prompts using the chat format as follows:'
-  limitations: Languages other than English will experience worse performance as well as performance disparities across non-English.
+provenance:
+  quotes:
+    summary:
+    - The model belongs to the Phi-3 model family and supports 128K token context length.
+    intended_use:
+    - The model is intended for commercial and research use in multiple languages.
+    what_sets_it_apart:
+    - The model underwent a rigorous enhancement process, incorporating both supervised fine-tuning, proximal policy optimization, and direct preference optimization
+    running_it:
+    - 'the Phi-3.5-mini-instruct model is best suited for prompts using the chat format as follows:'
+    limitations:
+    - Languages other than English will experience worse performance as well as performance disparities across non-English.
 tags:
 - phi3
 updated: '2026-11-23'

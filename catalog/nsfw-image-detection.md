@@ -2,7 +2,7 @@
 id: model/nsfw-image-detection
 type: model
 slug: nsfw-image-detection
-schema_version: 3.0
+schema_version: 4.0
 title: nsfw_image_detection
 organization: organization/falconsai
 release_date: '2023-10-13'
@@ -51,12 +51,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The model's training data includes a proprietary dataset comprising approximately 80,000 images.
-  intended_use: The primary intended use of this model is for the classification of NSFW (Not Safe for Work) images.
-  what_sets_it_apart: a learning rate of 5e-5 was employed
-  running_it: 'Here is how to use this model to classifiy an image based on 1 of 2 classes (normal,nsfw):'
-  limitations: its performance may vary when applied to other tasks.
+provenance:
+  quotes:
+    summary:
+    - The model's training data includes a proprietary dataset comprising approximately 80,000 images.
+    intended_use:
+    - The primary intended use of this model is for the classification of NSFW (Not Safe for Work) images.
+    what_sets_it_apart:
+    - a learning rate of 5e-5 was employed
+    running_it:
+    - 'Here is how to use this model to classifiy an image based on 1 of 2 classes (normal,nsfw):'
+    limitations:
+    - its performance may vary when applied to other tasks.
 tags:
 - vit
 updated: '2026-11-23'

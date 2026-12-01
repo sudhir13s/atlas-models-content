@@ -2,7 +2,7 @@
 id: model/mistral-7b-instruct-v0-3
 type: model
 slug: mistral-7b-instruct-v0-3
-schema_version: 3.0
+schema_version: 4.0
 title: Mistral 7B Instruct v0.3
 organization: organization/mistral-ai
 release_date: '2024-05-22'

@@ -2,7 +2,7 @@
 id: model/kimi-k3
 type: model
 slug: kimi-k3
-schema_version: 3.0
+schema_version: 4.0
 title: Kimi-K3
 organization: organization/moonshot-ai
 release_date: '2026-06-13'
@@ -96,11 +96,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Kimi K3 is an open-weight, native multimodal agentic model
-  intended_use: designed for frontier intelligence across long-horizon coding, knowledge work, and reasoning.
-  what_sets_it_apart: activates 16 out of 896 experts
-  running_it: 'Currently, Kimi K3 is recommended to run on the following inference engines:'
+provenance:
+  quotes:
+    summary:
+    - Kimi K3 is an open-weight, native multimodal agentic model
+    intended_use:
+    - designed for frontier intelligence across long-horizon coding, knowledge work, and reasoning.
+    what_sets_it_apart:
+    - activates 16 out of 896 experts
+    running_it:
+    - 'Currently, Kimi K3 is recommended to run on the following inference engines:'
 tags:
 - kimi-k3
 updated: '2026-11-23'

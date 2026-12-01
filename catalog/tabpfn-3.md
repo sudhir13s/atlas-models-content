@@ -2,7 +2,7 @@
 id: model/tabpfn-3
 type: model
 slug: tabpfn-3
-schema_version: 3.0
+schema_version: 4.0
 title: tabpfn_3
 organization: organization/prior-labs
 release_date: '2026-05-05'
@@ -103,11 +103,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TabPFN-3 is a transformer-based foundation model that uses in-context-learning to solve tabular prediction problems in a forward pass.
-  intended_use: Regression and classification tasks with up to 1M samples and ≤2000 features in structured tabular format.
-  what_sets_it_apart: TabPFN-3 is trained purely on synthetic tabular tasks.
-  limitations: Performance can degrade when applied to >1M data points and/or >2000 features.
+provenance:
+  quotes:
+    summary:
+    - TabPFN-3 is a transformer-based foundation model that uses in-context-learning to solve tabular prediction problems in a forward pass.
+    intended_use:
+    - Regression and classification tasks with up to 1M samples and ≤2000 features in structured tabular format.
+    what_sets_it_apart:
+    - TabPFN-3 is trained purely on synthetic tabular tasks.
+    limitations:
+    - Performance can degrade when applied to >1M data points and/or >2000 features.
 tags: []
 updated: '2026-11-23'
 sources:

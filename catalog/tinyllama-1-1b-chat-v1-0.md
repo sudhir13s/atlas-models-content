@@ -2,7 +2,7 @@
 id: model/tinyllama-1-1b-chat-v1-0
 type: model
 slug: tinyllama-1-1b-chat-v1-0
-schema_version: 3.0
+schema_version: 4.0
 title: TinyLlama-1.1B-Chat-v1.0
 organization: organization/tinyllama
 release_date: '2023-12-30'
@@ -52,10 +52,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This is the chat model finetuned on top of
-  intended_use: This compactness allows it to cater to a multitude of applications demanding a restricted computation and memory footprint.
-  what_sets_it_apart: We adopted exactly the same architecture and tokenizer as Llama 2.
+provenance:
+  quotes:
+    summary:
+    - This is the chat model finetuned on top of
+    intended_use:
+    - This compactness allows it to cater to a multitude of applications demanding a restricted computation and memory footprint.
+    what_sets_it_apart:
+    - We adopted exactly the same architecture and tokenizer as Llama 2.
 tags:
 - llama
 updated: '2026-11-23'

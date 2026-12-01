@@ -2,7 +2,7 @@
 id: model/rmbg-2-0
 type: model
 slug: rmbg-2-0
-schema_version: 3.0
+schema_version: 4.0
 title: RMBG-2.0
 organization: organization/briaai
 release_date: '2024-10-29'
@@ -78,10 +78,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: BRIA RMBG-2.0 is a dichotomous image segmentation model trained exclusively on a professional-grade dataset.
-  intended_use: The model is designed to effectively separate foreground from background in a range of categories and image types.
-  what_sets_it_apart: The model output includes a single-channel 8-bit grayscale alpha matte, where each pixel value indicates the opacity level of the corresponding pixel in the original image.
+provenance:
+  quotes:
+    summary:
+    - BRIA RMBG-2.0 is a dichotomous image segmentation model trained exclusively on a professional-grade dataset.
+    intended_use:
+    - The model is designed to effectively separate foreground from background in a range of categories and image types.
+    what_sets_it_apart:
+    - The model output includes a single-channel 8-bit grayscale alpha matte, where each pixel value indicates the opacity level of the corresponding pixel in the original image.
 tags: []
 updated: '2026-11-23'
 sources:

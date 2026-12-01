@@ -2,7 +2,7 @@
 id: model/yue2-3b
 type: model
 slug: yue2-3b
-schema_version: 3.0
+schema_version: 4.0
 title: YuE2-3B
 organization: organization/m-a-p
 release_date: '2026-09-09'
@@ -105,11 +105,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Turn lyrics and a style prompt into a complete song with vocals and accompaniment, then shape its melody and chords through an editable score.
-  intended_use: Start from an existing recording and give it a new arrangement.
-  what_sets_it_apart: One AR–NAR Mixture-of-Transformers backbone writes the score and semantic tokens, then generates acoustic latents through flow matching.
-  running_it: Linux · Python 3.10+ · 24GB NVIDIA GPU with BF16 support.
+provenance:
+  quotes:
+    summary:
+    - Turn lyrics and a style prompt into a complete song with vocals and accompaniment, then shape its melody and chords through an editable score.
+    intended_use:
+    - Start from an existing recording and give it a new arrangement.
+    what_sets_it_apart:
+    - One AR–NAR Mixture-of-Transformers backbone writes the score and semantic tokens, then generates acoustic latents through flow matching.
+    running_it:
+    - Linux · Python 3.10+ · 24GB NVIDIA GPU with BF16 support.
 tags:
 - yue2
 updated: '2026-11-23'

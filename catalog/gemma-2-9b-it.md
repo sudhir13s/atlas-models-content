@@ -2,7 +2,7 @@
 id: model/gemma-2-9b-it
 type: model
 slug: gemma-2-9b-it
-schema_version: 3.0
+schema_version: 4.0
 title: Gemma 2 9B IT
 organization: organization/google-deepmind
 release_date: '2024-06-27'

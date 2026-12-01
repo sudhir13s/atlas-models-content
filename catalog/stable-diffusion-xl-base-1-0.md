@@ -2,7 +2,7 @@
 id: model/stable-diffusion-xl-base-1-0
 type: model
 slug: stable-diffusion-xl-base-1-0
-schema_version: 3.0
+schema_version: 4.0
 title: stable-diffusion-xl-base-1.0
 organization: organization/stabilityai
 release_date: '2023-07-25'
@@ -83,11 +83,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Diffusion-based text-to-image generative model
-  intended_use: The model is intended for research purposes only.
-  what_sets_it_apart: In a first step, the base model is used to generate (noisy) latents,
-  running_it: 'Make sure to upgrade diffusers to >= 0.19.0:'
+provenance:
+  quotes:
+    summary:
+    - Diffusion-based text-to-image generative model
+    intended_use:
+    - The model is intended for research purposes only.
+    what_sets_it_apart:
+    - In a first step, the base model is used to generate (noisy) latents,
+    running_it:
+    - 'Make sure to upgrade diffusers to >= 0.19.0:'
 tags: []
 updated: '2026-11-23'
 sources:

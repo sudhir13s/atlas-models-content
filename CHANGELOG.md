@@ -5,6 +5,21 @@ All notable changes to `ai-models-content`. Grouped by schema version / release.
 
 ## [Unreleased]
 
+### Schema 4.0 for `model`: one `provenance` block for model-written text (breaking)
+
+All 188 `model` records were converted by a one-off script that only moved values: no prose
+changed and `updated` was left alone.
+
+- **Added** `provenance` to `schema/_shared.schema.json`, the same definition in every atlas
+  content repository: `quotes` (each written text field mapped to a list of source spans), and
+  `generated_by` (`job`, `run_id`) with `review` (`score`), stated together on text a job wrote.
+- **Changed** `model`: the top-level `quotes`, `review` and `generated_by` moved into
+  `provenance`; each quote became a one-span list. 181 records carry the block: 3 with
+  `generated_by` and `review`, 178 with `quotes` only (text written outside a job).
+- **Changed** `generated_by.job: backfill` to `models-sync` on the 3 records that named it; the
+  `backfill` job no longer exists.
+- **Consumers must** read the evidence of a passage from `provenance.quotes.<field>[0]`.
+
 ### Schema 3.1 for every type but `model`: strict schemas, real versions, no stored reverse link (breaking)
 
 All 254 records of the twelve other types were converted by the consumer's

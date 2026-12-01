@@ -2,7 +2,7 @@
 id: model/chronos-2
 type: model
 slug: chronos-2
-schema_version: 3.0
+schema_version: 4.0
 title: chronos-2
 organization: organization/amazon
 release_date: '2025-10-30'
@@ -113,10 +113,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: a 120M-parameter, encoder-only time series foundation model for zero-shot forecasting
-  intended_use: tasks within a single architecture
-  what_sets_it_apart: uses a group attention mechanism for efficient in-context learning across related series and covariates
+provenance:
+  quotes:
+    summary:
+    - a 120M-parameter, encoder-only time series foundation model for zero-shot forecasting
+    intended_use:
+    - tasks within a single architecture
+    what_sets_it_apart:
+    - uses a group attention mechanism for efficient in-context learning across related series and covariates
 tags:
 - t5
 updated: '2026-11-23'

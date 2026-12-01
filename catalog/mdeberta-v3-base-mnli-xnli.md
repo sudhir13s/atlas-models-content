@@ -2,7 +2,7 @@
 id: model/mdeberta-v3-base-mnli-xnli
 type: model
 slug: mdeberta-v3-base-mnli-xnli
-schema_version: 3.0
+schema_version: 4.0
 title: mDeBERTa-v3-base-mnli-xnli
 organization: organization/moritzlaurer
 license: license/mit
@@ -50,12 +50,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This multilingual model can perform natural language inference (NLI) on 100 languages
-  intended_use: multilingual NLI models are capable of classifying NLI texts without receiving NLI training data in the specific language (cross-lingual transfer)
-  what_sets_it_apart: this model was only trained on the professional translations from the XNLI development set and the original English MNLI training set
-  running_it: mDeBERTa currently does not support FP16
-  limitations: Please consult the original DeBERTa-V3 paper and literature on different NLI datasets for potential biases.
+provenance:
+  quotes:
+    summary:
+    - This multilingual model can perform natural language inference (NLI) on 100 languages
+    intended_use:
+    - multilingual NLI models are capable of classifying NLI texts without receiving NLI training data in the specific language (cross-lingual transfer)
+    what_sets_it_apart:
+    - this model was only trained on the professional translations from the XNLI development set and the original English MNLI training set
+    running_it:
+    - mDeBERTa currently does not support FP16
+    limitations:
+    - Please consult the original DeBERTa-V3 paper and literature on different NLI datasets for potential biases.
 tags:
 - deberta-v2
 updated: '2026-11-23'

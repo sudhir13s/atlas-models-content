@@ -2,7 +2,7 @@
 id: model/deepseek-coder-6-7b-instruct
 type: model
 slug: deepseek-coder-6-7b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: deepseek-coder-6.7b-instruct
 organization: organization/deepseek
 release_date: '2023-10-29'
@@ -51,13 +51,15 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: deepseek-coder-6.7b-instruct is a 6.7B parameter model initialized from deepseek-coder-6.7b-base and fine-tuned on 2B tokens of instruction data.
-review:
-  score: 10.0
-generated_by:
-  job: backfill
-  run_id: 7
+provenance:
+  generated_by:
+    job: models-sync
+    run_id: 7
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - deepseek-coder-6.7b-instruct is a 6.7B parameter model initialized from deepseek-coder-6.7b-base and fine-tuned on 2B tokens of instruction data.
 tags:
 - llama
 updated: '2026-11-22'

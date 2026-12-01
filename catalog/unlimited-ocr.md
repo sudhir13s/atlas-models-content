@@ -2,7 +2,7 @@
 id: model/unlimited-ocr
 type: model
 slug: unlimited-ocr
-schema_version: 3.0
+schema_version: 4.0
 title: Unlimited-OCR
 organization: organization/baidu
 release_date: '2026-06-19'
@@ -135,10 +135,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Unlimited OCR can transcribe dozens of pages of documents in a single forward pass under a standard maximum length of 32K.
-  intended_use: Multi page / PDF only uses base (image_size=1024)
-  what_sets_it_apart: we replace all attention layers in the decoder with our proposed Reference Sliding Window Attention (R-SWA)
+provenance:
+  quotes:
+    summary:
+    - Unlimited OCR can transcribe dozens of pages of documents in a single forward pass under a standard maximum length of 32K.
+    intended_use:
+    - Multi page / PDF only uses base (image_size=1024)
+    what_sets_it_apart:
+    - we replace all attention layers in the decoder with our proposed Reference Sliding Window Attention (R-SWA)
 tags:
 - unlimited-ocr
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/gpt2-medium
 type: model
 slug: gpt2-medium
-schema_version: 3.0
+schema_version: 4.0
 title: gpt2-medium
 organization: organization/openai
 license: license/mit
@@ -48,10 +48,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The model is a pretrained model on English language using a causal language modeling (CLM) objective.
-  intended_use: The primary intended users of these models are AI researchers and practitioners.
-  limitations: Because large-scale language models like GPT-2 do not distinguish fact from fiction, we don’t support use-cases that require the generated text to be true.
+provenance:
+  quotes:
+    summary:
+    - The model is a pretrained model on English language using a causal language modeling (CLM) objective.
+    intended_use:
+    - The primary intended users of these models are AI researchers and practitioners.
+    limitations:
+    - Because large-scale language models like GPT-2 do not distinguish fact from fiction, we don’t support use-cases that require the generated text to be true.
 tags:
 - gpt2
 updated: '2026-11-23'

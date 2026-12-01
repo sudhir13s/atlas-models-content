@@ -2,7 +2,7 @@
 id: model/embeddinggemma-300m
 type: model
 slug: embeddinggemma-300m
-schema_version: 3.0
+schema_version: 4.0
 title: embeddinggemma-300m
 organization: organization/google-deepmind
 release_date: '2025-07-17'
@@ -77,10 +77,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: EmbeddingGemma produces vector representations of text, making it well-suited for search and retrieval tasks, including classification, clustering, and semantic similarity search.
-  intended_use: The small size and on-device focus makes it possible to deploy in environments with limited resources such as mobile phones, laptops, or desktops
-  what_sets_it_apart: Output embedding dimension size of 768, with smaller options available (512, 256, or 128) via Matryoshka Representation Learning (MRL).
+provenance:
+  quotes:
+    summary:
+    - EmbeddingGemma produces vector representations of text, making it well-suited for search and retrieval tasks, including classification, clustering, and semantic similarity search.
+    intended_use:
+    - The small size and on-device focus makes it possible to deploy in environments with limited resources such as mobile phones, laptops, or desktops
+    what_sets_it_apart:
+    - Output embedding dimension size of 768, with smaller options available (512, 256, or 128) via Matryoshka Representation Learning (MRL).
 tags: []
 updated: '2026-11-23'
 sources:

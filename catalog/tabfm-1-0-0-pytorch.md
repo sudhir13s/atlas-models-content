@@ -2,7 +2,7 @@
 id: model/tabfm-1-0-0-pytorch
 type: model
 slug: tabfm-1-0-0-pytorch
-schema_version: 3.0
+schema_version: 4.0
 title: tabfm-1.0.0-pytorch
 organization: organization/google-deepmind
 release_date: '2026-06-29'
@@ -94,11 +94,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TabFM is a zero-shot tabular foundation model from Google Research.
-  intended_use: Binary and multiclass classification (up to 10 classes)
-  what_sets_it_apart: TabFM uses alternating row and column attention to capture both feature interactions
-  limitations: Memory usage scales with the number of training rows (all rows are passed as context)
+provenance:
+  quotes:
+    summary:
+    - TabFM is a zero-shot tabular foundation model from Google Research.
+    intended_use:
+    - Binary and multiclass classification (up to 10 classes)
+    what_sets_it_apart:
+    - TabFM uses alternating row and column attention to capture both feature interactions
+    limitations:
+    - Memory usage scales with the number of training rows (all rows are passed as context)
 tags:
 - tabfm
 updated: '2026-11-23'

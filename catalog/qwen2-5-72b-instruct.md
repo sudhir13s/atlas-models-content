@@ -2,7 +2,7 @@
 id: model/qwen2-5-72b-instruct
 type: model
 slug: qwen2-5-72b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen2.5 72B Instruct
 organization: organization/qwen
 release_date: '2024-09-19'

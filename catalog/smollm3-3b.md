@@ -2,7 +2,7 @@
 id: model/smollm3-3b
 type: model
 slug: smollm3-3b
-schema_version: 3.0
+schema_version: 4.0
 title: SmolLM3-3B
 organization: organization/hugging-face
 release_date: '2025-07-08'
@@ -55,10 +55,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: SmolLM3 is a 3B parameter language model designed to push the boundaries of small models.
-  what_sets_it_apart: The model is a decoder-only transformer using GQA and NoPE (with 3:1 ratio)
-  running_it: We recommend setting `temperature=0.6` and `top_p=0.95` in the sampling parameters.
+provenance:
+  quotes:
+    summary:
+    - SmolLM3 is a 3B parameter language model designed to push the boundaries of small models.
+    what_sets_it_apart:
+    - The model is a decoder-only transformer using GQA and NoPE (with 3:1 ratio)
+    running_it:
+    - We recommend setting `temperature=0.6` and `top_p=0.95` in the sampling parameters.
 tags:
 - smollm3
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/gemma-2-2b-it
 type: model
 slug: gemma-2-2b-it
-schema_version: 3.0
+schema_version: 4.0
 title: gemma-2-2b-it
 organization: organization/google-deepmind
 release_date: '2024-07-16'
@@ -53,10 +53,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: They are text-to-text, decoder-only large language models, available in English,
-  intended_use: 'Chatbots and Conversational AI: Power conversational interfaces for customer'
-  what_sets_it_apart: built from the same research and technology used to create the Gemini models.
+provenance:
+  quotes:
+    summary:
+    - They are text-to-text, decoder-only large language models, available in English,
+    intended_use:
+    - 'Chatbots and Conversational AI: Power conversational interfaces for customer'
+    what_sets_it_apart:
+    - built from the same research and technology used to create the Gemini models.
 tags: []
 updated: '2026-11-23'
 sources:

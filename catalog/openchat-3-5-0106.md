@@ -2,7 +2,7 @@
 id: model/openchat-3-5-0106
 type: model
 slug: openchat-3-5-0106
-schema_version: 3.0
+schema_version: 4.0
 title: openchat-3.5-0106
 organization: organization/openchat
 release_date: '2024-01-07'
@@ -54,11 +54,16 @@ lineage:
   parents:
   - model/mistral-7b-v0-1
   children: []
-quotes:
-  summary: Advancing Open-source Language Models with Mixed-Quality Data
-  intended_use: can run on a consumer GPU with 24GB RAM
-  what_sets_it_apart: '2 Modes: Coding + Generalist, Mathematical Reasoning'
-  limitations: OpenChat may sometimes generate information that does not exist or is not accurate
+provenance:
+  quotes:
+    summary:
+    - Advancing Open-source Language Models with Mixed-Quality Data
+    intended_use:
+    - can run on a consumer GPU with 24GB RAM
+    what_sets_it_apart:
+    - '2 Modes: Coding + Generalist, Mathematical Reasoning'
+    limitations:
+    - OpenChat may sometimes generate information that does not exist or is not accurate
 tags:
 - mistral
 updated: '2026-11-23'

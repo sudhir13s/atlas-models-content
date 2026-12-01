@@ -2,7 +2,7 @@
 id: model/vit-base-patch16-224
 type: model
 slug: vit-base-patch16-224
-schema_version: 3.0
+schema_version: 4.0
 title: vit-base-patch16-224
 organization: organization/google-deepmind
 license: license/apache-2-0
@@ -47,11 +47,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Vision Transformer (ViT) model pre-trained on ImageNet-21k (14 million images, 21,843 classes) at resolution 224x224, and fine-tuned on ImageNet 2012 (1 million images, 1,000 classes) at resolution 224x224.
-  intended_use: You can use the raw model for image classification.
-  what_sets_it_apart: Images are presented to the model as a sequence of fixed-size patches (resolution 16x16), which are linearly embedded.
-  running_it: Images are resized/rescaled to the same resolution (224x224) and normalized across the RGB channels with mean (0.5, 0.5, 0.5) and standard deviation (0.5, 0.5, 0.5).
+provenance:
+  quotes:
+    summary:
+    - Vision Transformer (ViT) model pre-trained on ImageNet-21k (14 million images, 21,843 classes) at resolution 224x224, and fine-tuned on ImageNet 2012 (1 million images, 1,000 classes) at resolution 224x224.
+    intended_use:
+    - You can use the raw model for image classification.
+    what_sets_it_apart:
+    - Images are presented to the model as a sequence of fixed-size patches (resolution 16x16), which are linearly embedded.
+    running_it:
+    - Images are resized/rescaled to the same resolution (224x224) and normalized across the RGB channels with mean (0.5, 0.5, 0.5) and standard deviation (0.5, 0.5, 0.5).
 tags:
 - vit
 updated: '2026-11-23'

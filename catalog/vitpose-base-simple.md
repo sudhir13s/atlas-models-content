@@ -2,7 +2,7 @@
 id: model/vitpose-base-simple
 type: model
 slug: vitpose-base-simple
-schema_version: 3.0
+schema_version: 4.0
 title: vitpose-base-simple
 organization: organization/usyd-community
 release_date: '2025-01-08'
@@ -75,10 +75,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: ViTPose employs plain and non-hierarchical vision transformers as backbones to extract features for a given person instance and a lightweight decoder for pose estimation.
-  intended_use: 'Human Pose Estimation: The model can be used to estimate the poses of humans in images or videos.'
-  what_sets_it_apart: It can be scaled up from 100M to 1B parameters by taking the advantages of the scalable model capacity and high parallelism of transformers
+provenance:
+  quotes:
+    summary:
+    - ViTPose employs plain and non-hierarchical vision transformers as backbones to extract features for a given person instance and a lightweight decoder for pose estimation.
+    intended_use:
+    - 'Human Pose Estimation: The model can be used to estimate the poses of humans in images or videos.'
+    what_sets_it_apart:
+    - It can be scaled up from 100M to 1B parameters by taking the advantages of the scalable model capacity and high parallelism of transformers
 tags:
 - vitpose
 updated: '2026-11-23'

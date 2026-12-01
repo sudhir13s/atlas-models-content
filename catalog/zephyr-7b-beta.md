@@ -2,7 +2,7 @@
 id: model/zephyr-7b-beta
 type: model
 slug: zephyr-7b-beta
-schema_version: 3.0
+schema_version: 4.0
 title: zephyr-7b-beta
 organization: organization/hugging-face
 release_date: '2023-10-26'
@@ -53,11 +53,16 @@ lineage:
   parents:
   - model/mistral-7b-v0-1
   children: []
-quotes:
-  summary: Zephyr is a series of language models that are trained to act as helpful assistants.
-  intended_use: As a result, the model can be used for chat and you can check out our
-  what_sets_it_apart: which contains 64k prompts and model completions that are ranked by GPT-4.
-  limitations: Zephyr-7B-β has not been aligned to human preferences for safety within the RLHF phase or deployed with in-the-loop filtering of responses like ChatGPT, so the model can produce problematic outputs (especially when prompted to do so).
+provenance:
+  quotes:
+    summary:
+    - Zephyr is a series of language models that are trained to act as helpful assistants.
+    intended_use:
+    - As a result, the model can be used for chat and you can check out our
+    what_sets_it_apart:
+    - which contains 64k prompts and model completions that are ranked by GPT-4.
+    limitations:
+    - Zephyr-7B-β has not been aligned to human preferences for safety within the RLHF phase or deployed with in-the-loop filtering of responses like ChatGPT, so the model can produce problematic outputs (especially when prompted to do so).
 tags:
 - mistral
 updated: '2026-11-23'

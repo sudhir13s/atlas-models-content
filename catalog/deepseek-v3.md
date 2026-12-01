@@ -2,7 +2,7 @@
 id: model/deepseek-v3
 type: model
 slug: deepseek-v3
-schema_version: 3.0
+schema_version: 4.0
 title: DeepSeek-V3
 organization: organization/deepseek
 release_date: '2024-12-26'

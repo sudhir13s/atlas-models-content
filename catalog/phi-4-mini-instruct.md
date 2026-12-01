@@ -2,7 +2,7 @@
 id: model/phi-4-mini-instruct
 type: model
 slug: phi-4-mini-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Phi-4-mini-instruct
 organization: organization/microsoft
 release_date: '2025-02-19'
@@ -52,10 +52,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Phi-4-mini-instruct is a lightweight open model built upon synthetic data and filtered publicly available websites
-  intended_use: The model is intended for broad multilingual commercial and research use.
-  what_sets_it_apart: The Phi-4-mini model employed new architecture for efficiency, larger vocabulary for multilingual support
+provenance:
+  quotes:
+    summary:
+    - Phi-4-mini-instruct is a lightweight open model built upon synthetic data and filtered publicly available websites
+    intended_use:
+    - The model is intended for broad multilingual commercial and research use.
+    what_sets_it_apart:
+    - The Phi-4-mini model employed new architecture for efficiency, larger vocabulary for multilingual support
 tags:
 - phi3
 updated: '2026-11-23'

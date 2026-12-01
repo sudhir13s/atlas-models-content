@@ -2,7 +2,7 @@
 id: model/depth-anything-v2-large
 type: model
 slug: depth-anything-v2-large
-schema_version: 3.0
+schema_version: 4.0
 title: Depth-Anything-V2-Large
 organization: organization/depth-anything
 release_date: '2024-06-13'
@@ -75,9 +75,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Depth Anything V2 is trained from 595K synthetic labeled images and 62M+ real unlabeled images
-  what_sets_it_apart: more efficient (10x faster) and more lightweight than SD-based models
+provenance:
+  quotes:
+    summary:
+    - Depth Anything V2 is trained from 595K synthetic labeled images and 62M+ real unlabeled images
+    what_sets_it_apart:
+    - more efficient (10x faster) and more lightweight than SD-based models
 tags: []
 updated: '2026-11-23'
 sources:

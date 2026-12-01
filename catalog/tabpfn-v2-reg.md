@@ -2,7 +2,7 @@
 id: model/tabpfn-v2-reg
 type: model
 slug: tabpfn-v2-reg
-schema_version: 3.0
+schema_version: 4.0
 title: TabPFN-v2-reg
 organization: organization/prior-labs
 release_date: '2025-01-04'
@@ -93,11 +93,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: TabPFN is a transformer-based foundation model for tabular data that leverages prior-data based learning
-  intended_use: Not designed for very large datasets
-  what_sets_it_apart: without requiring task-specific training.
-  running_it: 16GB+ RAM, CPU (GPU optional)
+provenance:
+  quotes:
+    summary:
+    - TabPFN is a transformer-based foundation model for tabular data that leverages prior-data based learning
+    intended_use:
+    - Not designed for very large datasets
+    what_sets_it_apart:
+    - without requiring task-specific training.
+    running_it:
+    - 16GB+ RAM, CPU (GPU optional)
 tags: []
 updated: '2026-11-23'
 sources:

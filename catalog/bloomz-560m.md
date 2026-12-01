@@ -2,7 +2,7 @@
 id: model/bloomz-560m
 type: model
 slug: bloomz-560m
-schema_version: 3.0
+schema_version: 4.0
 title: bloomz-560m
 organization: organization/bigscience
 release_date: '2022-10-08'
@@ -50,17 +50,23 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: We finetune BLOOM & mT5 pretrained multilingual language models on our crosslingual task mixture (xP3) and find the resulting models capable of crosslingual generalization to unseen tasks & languages.
-  intended_use: We recommend using the model to perform tasks expressed in natural language.
-  what_sets_it_apart: We present BLOOMZ & mT0, a family of models capable of following human instructions in dozens of languages zero-shot.
-  running_it: For BLOOMZ models, we recommend making it very clear when the input stops to avoid the model trying to continue it.
-  limitations: 'Prompt Engineering: The performance may vary depending on the prompt.'
-review:
-  score: 10.0
-generated_by:
-  job: backfill
-  run_id: 7
+provenance:
+  generated_by:
+    job: models-sync
+    run_id: 7
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We finetune BLOOM & mT5 pretrained multilingual language models on our crosslingual task mixture (xP3) and find the resulting models capable of crosslingual generalization to unseen tasks & languages.
+    intended_use:
+    - We recommend using the model to perform tasks expressed in natural language.
+    what_sets_it_apart:
+    - We present BLOOMZ & mT0, a family of models capable of following human instructions in dozens of languages zero-shot.
+    running_it:
+    - For BLOOMZ models, we recommend making it very clear when the input stops to avoid the model trying to continue it.
+    limitations:
+    - 'Prompt Engineering: The performance may vary depending on the prompt.'
 tags:
 - bloom
 updated: '2026-11-22'

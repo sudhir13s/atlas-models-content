@@ -2,7 +2,7 @@
 id: model/qwen3-4b-instruct-2507
 type: model
 slug: qwen3-4b-instruct-2507
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-4B-Instruct-2507
 organization: organization/qwen
 release_date: '2025-08-05'
@@ -51,10 +51,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'We introduce the updated version of the **Qwen3-4B non-thinking mode**, named **Qwen3-4B-Instruct-2507**, featuring the following key enhancements:'
-  what_sets_it_apart: This model supports only non-thinking mode and does not generate
-  running_it: We suggest using `Temperature=0.7`, `TopP=0.8`, `TopK=20`, and `MinP=0`.
+provenance:
+  quotes:
+    summary:
+    - 'We introduce the updated version of the **Qwen3-4B non-thinking mode**, named **Qwen3-4B-Instruct-2507**, featuring the following key enhancements:'
+    what_sets_it_apart:
+    - This model supports only non-thinking mode and does not generate
+    running_it:
+    - We suggest using `Temperature=0.7`, `TopP=0.8`, `TopK=20`, and `MinP=0`.
 tags:
 - qwen3
 updated: '2026-11-23'

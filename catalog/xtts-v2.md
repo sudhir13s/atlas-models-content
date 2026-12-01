@@ -2,7 +2,7 @@
 id: model/xtts-v2
 type: model
 slug: xtts-v2
-schema_version: 3.0
+schema_version: 4.0
 title: XTTS-v2
 organization: organization/coqui
 release_date: '2023-10-31'
@@ -118,10 +118,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: ⓍTTS is a Voice generation model that lets you clone voices into different languages by using just a quick 6-second audio clip.
-  intended_use: Emotion and style transfer by cloning.
-  what_sets_it_apart: Enables the use of multiple speaker references and interpolation between speakers.
+provenance:
+  quotes:
+    summary:
+    - ⓍTTS is a Voice generation model that lets you clone voices into different languages by using just a quick 6-second audio clip.
+    intended_use:
+    - Emotion and style transfer by cloning.
+    what_sets_it_apart:
+    - Enables the use of multiple speaker references and interpolation between speakers.
 tags: []
 updated: '2026-11-23'
 sources:

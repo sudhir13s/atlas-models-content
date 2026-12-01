@@ -2,7 +2,7 @@
 id: model/smollm2-1-7b-instruct
 type: model
 slug: smollm2-1-7b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: SmolLM2-1.7B-Instruct
 organization: organization/hugging-face
 release_date: '2024-10-31'
@@ -56,11 +56,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.'
-  intended_use: The instruct model additionally supports tasks such as text rewriting, summarization and function calling
-  what_sets_it_apart: We developed the instruct version through supervised fine-tuning (SFT) using a combination of public datasets and our own curated datasets.
-  limitations: SmolLM2 models primarily understand and generate content in English.
+provenance:
+  quotes:
+    summary:
+    - 'SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.'
+    intended_use:
+    - The instruct model additionally supports tasks such as text rewriting, summarization and function calling
+    what_sets_it_apart:
+    - We developed the instruct version through supervised fine-tuning (SFT) using a combination of public datasets and our own curated datasets.
+    limitations:
+    - SmolLM2 models primarily understand and generate content in English.
 tags:
 - llama
 updated: '2026-11-23'

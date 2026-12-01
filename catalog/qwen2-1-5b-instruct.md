@@ -2,7 +2,7 @@
 id: model/qwen2-1-5b-instruct
 type: model
 slug: qwen2-1-5b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen2-1.5B-Instruct
 organization: organization/qwen
 release_date: '2024-06-03'
@@ -51,9 +51,12 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This repo contains the instruction-tuned 1.5B Qwen2 model.
-  what_sets_it_apart: It is based on the Transformer architecture with SwiGLU activation, attention QKV bias, group query attention, etc.
+provenance:
+  quotes:
+    summary:
+    - This repo contains the instruction-tuned 1.5B Qwen2 model.
+    what_sets_it_apart:
+    - It is based on the Transformer architecture with SwiGLU activation, attention QKV bias, group query attention, etc.
 tags:
 - qwen2
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/stable-diffusion-v1-4
 type: model
 slug: stable-diffusion-v1-4
-schema_version: 3.0
+schema_version: 4.0
 title: stable-diffusion-v1-4
 organization: organization/compvis
 release_date: '2022-08-20'
@@ -83,11 +83,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: fine-tuned on 225k steps at resolution 512x512
-  intended_use: The model is intended for research purposes only.
-  what_sets_it_apart: 10% dropping of the text-conditioning to improve
-  limitations: The model cannot render legible text
+provenance:
+  quotes:
+    summary:
+    - fine-tuned on 225k steps at resolution 512x512
+    intended_use:
+    - The model is intended for research purposes only.
+    what_sets_it_apart:
+    - 10% dropping of the text-conditioning to improve
+    limitations:
+    - The model cannot render legible text
 tags: []
 updated: '2026-11-23'
 sources:

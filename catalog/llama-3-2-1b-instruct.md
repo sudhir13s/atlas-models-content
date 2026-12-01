@@ -2,7 +2,7 @@
 id: model/llama-3-2-1b-instruct
 type: model
 slug: llama-3-2-1b-instruct
-schema_version: 3.0
+schema_version: 4.0
 title: Llama-3.2-1B-Instruct
 organization: organization/meta
 release_date: '2024-09-18'
@@ -43,10 +43,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The Llama 3.2 collection of multilingual large language models (LLMs) is a collection of pretrained and instruction-tuned generative models in 1B and 3B sizes (text in/text out).
-  intended_use: Instruction tuned text only models are intended for assistant-like chat and agentic applications like knowledge retrieval and summarization, mobile AI powered writing assistants and query and prompt rewriting.
-  what_sets_it_apart: The tuned versions use supervised fine-tuning (SFT) and reinforcement learning with human feedback (RLHF) to align with human preferences for helpfulness and safety.
+provenance:
+  quotes:
+    summary:
+    - The Llama 3.2 collection of multilingual large language models (LLMs) is a collection of pretrained and instruction-tuned generative models in 1B and 3B sizes (text in/text out).
+    intended_use:
+    - Instruction tuned text only models are intended for assistant-like chat and agentic applications like knowledge retrieval and summarization, mobile AI powered writing assistants and query and prompt rewriting.
+    what_sets_it_apart:
+    - The tuned versions use supervised fine-tuning (SFT) and reinforcement learning with human feedback (RLHF) to align with human preferences for helpfulness and safety.
 tags: []
 updated: '2026-11-23'
 sources:

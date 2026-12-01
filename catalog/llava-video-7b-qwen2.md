@@ -2,7 +2,7 @@
 id: model/llava-video-7b-qwen2
 type: model
 slug: llava-video-7b-qwen2
-schema_version: 3.0
+schema_version: 4.0
 title: LLaVA-Video-7B-Qwen2
 organization: organization/lmms-lab
 release_date: '2024-09-02'
@@ -122,11 +122,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: based on Qwen2 language model with a context window of 32K tokens.
-  intended_use: having the ability to interact with images, multi-image and videos, but specific to videos.
-  what_sets_it_apart: A mixture of 1.6M single-image/multi-image/video data, 1 epoch, full model
-  running_it: This model support at most 64 frames.
+provenance:
+  quotes:
+    summary:
+    - based on Qwen2 language model with a context window of 32K tokens.
+    intended_use:
+    - having the ability to interact with images, multi-image and videos, but specific to videos.
+    what_sets_it_apart:
+    - A mixture of 1.6M single-image/multi-image/video data, 1 epoch, full model
+    running_it:
+    - This model support at most 64 frames.
 tags:
 - llava
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/bert-base-chinese
 type: model
 slug: bert-base-chinese
-schema_version: 3.0
+schema_version: 4.0
 title: bert-base-chinese
 organization: organization/google-bert
 license: license/apache-2-0
@@ -49,11 +49,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: This model has been pre-trained for Chinese
-  intended_use: This model can be used for masked language modeling
-  what_sets_it_apart: training and random input masking has been applied independently to word pieces (as in the original BERT paper)
-  limitations: can propagate historical and current stereotypes
+provenance:
+  quotes:
+    summary:
+    - This model has been pre-trained for Chinese
+    intended_use:
+    - This model can be used for masked language modeling
+    what_sets_it_apart:
+    - training and random input masking has been applied independently to word pieces (as in the original BERT paper)
+    limitations:
+    - can propagate historical and current stereotypes
 tags:
 - bert
 updated: '2026-11-23'

@@ -2,7 +2,7 @@
 id: model/nllb-200-distilled-600m
 type: model
 slug: nllb-200-distilled-600m
-schema_version: 3.0
+schema_version: 4.0
 title: nllb-200-distilled-600M
 organization: organization/meta
 release_date: '2022-07-08'
@@ -47,10 +47,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: NLLB-200 is a machine translation model primarily intended for research in machine translation
-  intended_use: NLLB-200 is a research model and is not released for production deployment.
-  what_sets_it_apart: many languages chosen for this study are low-resource languages, with a heavy emphasis on African languages.
+provenance:
+  quotes:
+    summary:
+    - NLLB-200 is a machine translation model primarily intended for research in machine translation
+    intended_use:
+    - NLLB-200 is a research model and is not released for production deployment.
+    what_sets_it_apart:
+    - many languages chosen for this study are low-resource languages, with a heavy emphasis on African languages.
 tags:
 - m2m-100
 updated: '2026-11-23'

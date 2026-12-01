@@ -2,7 +2,7 @@
 id: model/gpt2-large
 type: model
 slug: gpt2-large
-schema_version: 3.0
+schema_version: 4.0
 title: gpt2-large
 organization: organization/openai
 license: license/mit
@@ -49,11 +49,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: GPT-2 Large is the **774M parameter** version of GPT-2, a transformer-based language model created and released by OpenAI.
-  intended_use: The primary intended users of these models are AI researchers and practitioners.
-  what_sets_it_apart: We found no statistically significant difference in gender, race, and religious bias probes between 774M and 1.5B
-  limitations: We know it contains a lot of unfiltered content from the internet, which is far from neutral.
+provenance:
+  quotes:
+    summary:
+    - GPT-2 Large is the **774M parameter** version of GPT-2, a transformer-based language model created and released by OpenAI.
+    intended_use:
+    - The primary intended users of these models are AI researchers and practitioners.
+    what_sets_it_apart:
+    - We found no statistically significant difference in gender, race, and religious bias probes between 774M and 1.5B
+    limitations:
+    - We know it contains a lot of unfiltered content from the internet, which is far from neutral.
 tags:
 - gpt2
 updated: '2026-11-23'

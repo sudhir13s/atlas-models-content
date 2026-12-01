@@ -2,7 +2,7 @@
 id: model/detr-resnet-50
 type: model
 slug: detr-resnet-50
-schema_version: 3.0
+schema_version: 4.0
 title: detr-resnet-50
 organization: organization/meta
 license: license/apache-2-0
@@ -108,10 +108,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: DEtection TRansformer (DETR) model trained end-to-end on COCO 2017 object detection (118k annotated images).
-  intended_use: You can use the raw model for object detection.
-  what_sets_it_apart: Each object query looks for a particular object in the image.
+provenance:
+  quotes:
+    summary:
+    - DEtection TRansformer (DETR) model trained end-to-end on COCO 2017 object detection (118k annotated images).
+    intended_use:
+    - You can use the raw model for object detection.
+    what_sets_it_apart:
+    - Each object query looks for a particular object in the image.
 tags:
 - detr
 updated: '2026-11-23'

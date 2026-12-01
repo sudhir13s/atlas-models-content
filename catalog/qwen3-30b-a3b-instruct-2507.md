@@ -2,7 +2,7 @@
 id: model/qwen3-30b-a3b-instruct-2507
 type: model
 slug: qwen3-30b-a3b-instruct-2507
-schema_version: 3.0
+schema_version: 4.0
 title: Qwen3-30B-A3B-Instruct-2507
 organization: organization/qwen
 release_date: '2025-07-28'
@@ -53,10 +53,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'We introduce the updated version of the **Qwen3-30B-A3B non-thinking mode**, named **Qwen3-30B-A3B-Instruct-2507**, featuring the following key enhancements:'
-  what_sets_it_apart: '**Enhanced capabilities** in **256K long-context understanding**.'
-  running_it: We suggest using `Temperature=0.7`, `TopP=0.8`, `TopK=20`, and `MinP=0`.
+provenance:
+  quotes:
+    summary:
+    - 'We introduce the updated version of the **Qwen3-30B-A3B non-thinking mode**, named **Qwen3-30B-A3B-Instruct-2507**, featuring the following key enhancements:'
+    what_sets_it_apart:
+    - '**Enhanced capabilities** in **256K long-context understanding**.'
+    running_it:
+    - We suggest using `Temperature=0.7`, `TopP=0.8`, `TopK=20`, and `MinP=0`.
 tags:
 - qwen3-moe
 updated: '2026-11-23'

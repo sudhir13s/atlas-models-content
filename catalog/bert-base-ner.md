@@ -2,7 +2,7 @@
 id: model/bert-base-ner
 type: model
 slug: bert-base-ner
-schema_version: 3.0
+schema_version: 4.0
 title: bert-base-NER
 organization: organization/dslim
 license: license/mit
@@ -49,11 +49,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: 'It has been trained to recognize four types of entities: location (LOC), organizations (ORG), person (PER) and Miscellaneous (MISC).'
-  intended_use: 'As in the dataset, each token will be classified as one of the following classes:'
-  what_sets_it_apart: The training dataset distinguishes between the beginning and continuation of an entity so that if there are back-to-back entities of the same type, the model can output where the second entity begins.
-  limitations: This model is limited by its training dataset of entity-annotated news articles from a specific span of time.
+provenance:
+  quotes:
+    summary:
+    - 'It has been trained to recognize four types of entities: location (LOC), organizations (ORG), person (PER) and Miscellaneous (MISC).'
+    intended_use:
+    - 'As in the dataset, each token will be classified as one of the following classes:'
+    what_sets_it_apart:
+    - The training dataset distinguishes between the beginning and continuation of an entity so that if there are back-to-back entities of the same type, the model can output where the second entity begins.
+    limitations:
+    - This model is limited by its training dataset of entity-annotated news articles from a specific span of time.
 tags:
 - bert
 updated: '2026-11-23'

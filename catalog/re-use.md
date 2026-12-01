@@ -2,7 +2,7 @@
 id: model/re-use
 type: model
 slug: re-use
-schema_version: 3.0
+schema_version: 4.0
 title: RE-USE
 organization: organization/nvidia
 release_date: '2026-03-17'
@@ -90,11 +90,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: the goal is to restore the **quality** of diverse degraded speech
-  intended_use: This model is for research and development only.
-  what_sets_it_apart: our proposed single model achieves a good balance between these two objectives
-  running_it: You can also configure the `chunk_size_in_seconds` and `hop_length_portion` directly in the script.
+provenance:
+  quotes:
+    summary:
+    - the goal is to restore the **quality** of diverse degraded speech
+    intended_use:
+    - This model is for research and development only.
+    what_sets_it_apart:
+    - our proposed single model achieves a good balance between these two objectives
+    running_it:
+    - You can also configure the `chunk_size_in_seconds` and `hop_length_portion` directly in the script.
 tags: []
 updated: '2026-11-23'
 sources:

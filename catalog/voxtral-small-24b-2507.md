@@ -2,7 +2,7 @@
 id: model/voxtral-small-24b-2507
 type: model
 slug: voxtral-small-24b-2507
-schema_version: 3.0
+schema_version: 4.0
 title: Voxtral-Small-24B-2507
 organization: organization/mistral-ai
 release_date: '2025-07-01'
@@ -119,12 +119,18 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: With a 32k token context length, Voxtral handles audios up to 30 minutes for transcription, or 40 minutes for understanding
-  intended_use: Supports asking questions directly through audio.
-  what_sets_it_apart: Voxtral can operate in a pure speech transcription mode to maximize performance.
-  running_it: '`temperature=0.2` and `top_p=0.95` for chat completion (*e.g. Audio Understanding*) and `temperature=0.0` for transcription'
-  limitations: System prompts are not yet supported
+provenance:
+  quotes:
+    summary:
+    - With a 32k token context length, Voxtral handles audios up to 30 minutes for transcription, or 40 minutes for understanding
+    intended_use:
+    - Supports asking questions directly through audio.
+    what_sets_it_apart:
+    - Voxtral can operate in a pure speech transcription mode to maximize performance.
+    running_it:
+    - '`temperature=0.2` and `top_p=0.95` for chat completion (*e.g. Audio Understanding*) and `temperature=0.0` for transcription'
+    limitations:
+    - System prompts are not yet supported
 locked:
 - context_window_tokens
 tags:

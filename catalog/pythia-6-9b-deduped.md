@@ -2,7 +2,7 @@
 id: model/pythia-6-9b-deduped
 type: model
 slug: pythia-6-9b-deduped
-schema_version: 3.0
+schema_version: 4.0
 title: pythia-6.9b-deduped
 organization: organization/eleutherai
 release_date: '2023-02-25'
@@ -53,11 +53,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: The *Pythia Scaling Suite* is a collection of models developed to facilitate
-  intended_use: The primary intended use of Pythia is research on the behavior, functionality,
-  what_sets_it_apart: All 8 model sizes are trained on the exact
-  limitations: Never rely on Pythia-6.9B-deduped to produce factually accurate
+provenance:
+  quotes:
+    summary:
+    - The *Pythia Scaling Suite* is a collection of models developed to facilitate
+    intended_use:
+    - The primary intended use of Pythia is research on the behavior, functionality,
+    what_sets_it_apart:
+    - All 8 model sizes are trained on the exact
+    limitations:
+    - Never rely on Pythia-6.9B-deduped to produce factually accurate
 tags:
 - gpt-neox
 updated: '2026-11-23'

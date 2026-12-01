@@ -2,7 +2,7 @@
 id: model/flux-3-action-base
 type: model
 slug: flux-3-action-base
-schema_version: 3.0
+schema_version: 4.0
 title: flux-3-action-base
 organization: organization/black-forest-labs
 release_date: '2026-09-22'
@@ -98,11 +98,16 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: FLUX 3 Action is an open weights 7B world action model.
-  intended_use: This is an adaptation component, not a complete robot policy.
-  what_sets_it_apart: The text encoder is an unmodified copy of Qwen/Qwen3-VL-4B-Instruct;
-  running_it: the application must enforce those limits and keep a hardware stop within reach.
+provenance:
+  quotes:
+    summary:
+    - FLUX 3 Action is an open weights 7B world action model.
+    intended_use:
+    - This is an adaptation component, not a complete robot policy.
+    what_sets_it_apart:
+    - The text encoder is an unmodified copy of Qwen/Qwen3-VL-4B-Instruct;
+    running_it:
+    - the application must enforce those limits and keep a hardware stop within reach.
 tags: []
 updated: '2026-11-23'
 sources:

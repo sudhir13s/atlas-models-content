@@ -2,7 +2,7 @@
 id: model/bart-large-cnn
 type: model
 slug: bart-large-cnn
-schema_version: 3.0
+schema_version: 4.0
 title: bart-large-cnn
 organization: organization/meta
 license: license/mit
@@ -50,10 +50,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: BART model pre-trained on English language, and fine-tuned on
-  intended_use: You can use this model for text summarization.
-  what_sets_it_apart: a bidirectional (BERT-like) encoder and an autoregressive (GPT-like) decoder
+provenance:
+  quotes:
+    summary:
+    - BART model pre-trained on English language, and fine-tuned on
+    intended_use:
+    - You can use this model for text summarization.
+    what_sets_it_apart:
+    - a bidirectional (BERT-like) encoder and an autoregressive (GPT-like) decoder
 tags:
 - bart
 updated: '2026-11-23'

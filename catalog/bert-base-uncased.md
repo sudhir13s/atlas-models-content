@@ -2,7 +2,7 @@
 id: model/bert-base-uncased
 type: model
 slug: bert-base-uncased
-schema_version: 3.0
+schema_version: 4.0
 title: bert-base-uncased
 organization: organization/google-bert
 license: license/apache-2-0
@@ -49,10 +49,14 @@ aliases:
 lineage:
   parents: []
   children: []
-quotes:
-  summary: Pretrained model on English language using a masked language modeling (MLM) objective.
-  intended_use: You can use the raw model for either masked language modeling or next sentence prediction
-  what_sets_it_apart: the model randomly masks 15% of the words in the input
+provenance:
+  quotes:
+    summary:
+    - Pretrained model on English language using a masked language modeling (MLM) objective.
+    intended_use:
+    - You can use the raw model for either masked language modeling or next sentence prediction
+    what_sets_it_apart:
+    - the model randomly masks 15% of the words in the input
 tags:
 - bert
 updated: '2026-11-23'
